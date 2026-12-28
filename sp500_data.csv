@@ -1,505 +1,505 @@
 ticker,name,sector,industry,price_usd,change_pct,pe_ratio,div_yield_pct,mkt_cap_usd,52w_high,52w_low,52w_position,analyst_rating,beta,revenue_bn,profit_margin,price_to_book,debt_to_equity,roe_pct,earnings_growth
-MMM,3M Company,Industrials,Conglomerates,186.99,0.81,27.9,167.0,96623263744,196.9,139.34,82.8,Buy,1.02,25.2,14.0,23.41,303.5,72.97,69.7
-AOS,A.O. Smithoration,Industrials,Specialty Industrial Machinery,61.64,0.65,17.2,247.0,8280036864,81.87,54.16,27.0,Hold,1.01,3.8,13.0,4.54,39.22,26.97,-1.1
-ABT,Abbott Laboratories,Healthcare,Medical Devices,108.03,1.18,40.3,248.0,187101659136,129.46,81.97,54.9,Buy,0.53,48.2,9.7,3.67,60.9,9.14,-43.6
-ABBV,AbbVie,Healthcare,Drug Manufacturers - General,292.62,0.65,50.3,236.0,517239865344,302.98,190.75,90.8,Buy,0.2,66.0,15.7,,,,2282.1
-ACN,Accenture plc,Technology,Information Technology Services,225.76,0.84,15.4,303.0,133150834688,291.09,118.15,62.2,Buy,1.02,74.9,11.5,4.18,43.05,26.72,14.8
-ADBE,Adobe,Technology,Software - Application,209.3,2.07,11.5,0.0,81459560448,356.68,190.12,11.5,Hold,1.39,26.6,27.4,6.66,53.8,61.33,7.8
-AMD,"Advanced Micro Devices,",Technology,Semiconductors,481.1,-1.34,102.8,0.0,796252045312,658.52,188.22,62.3,Buy,2.57,45.4,16.8,11.54,13.47,11.96,93.8
+MMM,3M Company,Industrials,Conglomerates,189.06,1.11,28.2,167.0,97692893184,196.9,139.34,86.4,Buy,1.02,25.2,14.0,23.67,303.5,72.97,69.7
+AOS,A.O. Smithoration,Industrials,Specialty Industrial Machinery,61.7,0.11,17.2,247.0,8288768512,81.87,54.16,27.2,Hold,1.01,3.8,13.0,4.55,39.22,26.97,-1.1
+ABT,Abbott Laboratories,Healthcare,Medical Devices,107.95,-0.07,40.3,248.0,186963099648,129.46,81.97,54.7,Buy,0.53,48.2,9.7,3.66,60.9,9.14,-43.6
+ABBV,AbbVie,Healthcare,Drug Manufacturers - General,293.95,0.45,50.9,236.0,519592378368,302.98,190.75,92.0,Buy,0.2,66.0,15.7,,,,2282.1
+ACN,Accenture plc,Technology,Information Technology Services,227.92,0.96,16.2,303.0,134424780800,291.09,118.15,63.5,Buy,1.02,74.9,11.5,4.22,43.05,26.72,14.8
+ADBE,Adobe,Technology,Software - Application,207.34,-0.93,11.3,0.0,80698671104,356.68,190.12,10.3,Hold,1.39,26.6,27.4,6.6,53.8,61.33,7.8
+AMD,"Advanced Micro Devices,",Technology,Semiconductors,470.83,-2.13,100.6,0.0,779258626048,658.52,188.22,60.1,Buy,2.57,45.4,16.8,11.29,13.47,11.96,93.8
 AES,The AESoration,Utilities,Utilities - Diversified,15.04,0.0,6.0,1.69,10732012544,17.65,13.52,36.8,Hold,0.92,13.6,13.2,1.88,242.92,8.68,-14.4
-AFL,AFLACorporated,Financial Services,Insurance - Life,116.3,0.89,17.0,220.0,57522802688,131.19,105.76,41.4,Hold,0.54,16.6,21.2,1.97,54.23,12.16,-80.2
-A,"Agilent Technologies,",Healthcare,Diagnostics & Research,185.35,0.83,36.0,57.0,52240789504,188.99,108.35,95.5,Buy,1.21,7.6,19.3,6.69,49.38,20.03,4.8
-APD,"Air Products and Chemicals,",Basic Materials,Specialty Chemicals,296.16,0.91,123.9,244.0,65953112064,325.29,242.34,64.9,Buy,0.66,13.0,4.1,4.62,107.66,3.19,13005.4
-ABNB,"Airbnb,",Consumer Cyclical,Travel Services,184.62,0.56,34.6,0.0,110170546176,197.87,115.53,83.9,Buy,1.23,13.9,23.0,11.68,27.01,35.79,42.7
-AKAM,"Akamai Technologies,",Technology,Software - Infrastructure,118.59,0.94,46.1,0.0,17104136192,165.45,77.37,46.8,Buy,0.65,4.4,8.8,3.32,183.51,7.85,-20.6
-ALB,Albemarleoration,Basic Materials,Specialty Chemicals,82.71,0.21,21.1,198.0,9760593920,221.0,76.34,4.4,Buy,1.37,6.2,11.1,1.18,18.47,7.05,18.8
-ARE,Alexandria Real Estate Equities,Real Estate,REIT - Healthcare Facilities,40.16,1.93,,717.0,6994291200,59.76,37.4,12.3,Hold,1.14,2.8,-51.8,0.46,71.94,-6.25,-10.8
-ALGN,"Align Technology,",Healthcare,Medical Instruments & Supplies,147.23,0.53,21.5,0.0,10377808896,200.44,138.05,14.7,Buy,1.68,4.2,11.8,2.42,3.4,11.9,143.6
-ALLE,Allegion plc,Industrials,Security & Protection Services,182.76,1.02,22.6,120.0,15410584576,195.51,125.0,81.9,Buy,0.81,4.4,15.7,7.09,102.39,33.56,18.8
-LNT,Alliant Energyoration,Utilities,Utilities - Regulated Electric,71.31,1.29,19.9,300.0,18495078400,78.81,62.54,53.9,Buy,0.49,4.5,20.7,2.37,160.9,12.36,39.5
-ALL,Allstateoration (The),Financial Services,Insurance - Property & Casualty,264.27,1.29,6.0,163.0,65393479680,281.11,191.13,81.3,Buy,0.11,70.2,16.6,2.17,23.21,38.93,-42.4
-GOOGL,Alphabet,Communication Services,Internet Content & Information,292.91,1.21,15.3,30.0,3601035427840,408.61,259.0,22.7,Buy,1.2,471.1,50.0,5.46,22.19,44.29,-26.2
-GOOG,Alphabet,Communication Services,Internet Content & Information,289.2,1.3,15.1,30.0,3555424731136,404.47,255.825,22.5,Buy,1.2,471.1,50.0,5.39,22.19,44.29,-26.2
-MO,"Altria Group,",Consumer Defensive,Tobacco,77.42,0.77,16.0,573.0,128783286272,80.31,54.7,88.7,Hold,0.47,20.6,39.3,,,,6.7
-AMZN,"Amazon.com,",Consumer Cyclical,Internet Retail,274.21,0.35,22.2,0.0,2965070413824,287.2,196.0,85.8,Buy,1.46,797.5,16.9,4.83,49.68,27.42,-3.1
-AMCR,Amcor plc,Consumer Cyclical,Packaging & Containers,41.39,0.93,17.8,638.0,19115792384,50.94,36.25,35.0,Buy,0.54,23.9,4.5,1.63,133.99,9.25,-8.1
-AEE,Amerenoration,Utilities,Utilities - Regulated Electric,109.73,1.04,19.1,273.0,30388353024,118.32,97.89,58.0,Buy,0.41,8.6,18.6,2.14,157.04,11.77,3.0
-AAL,"American Airlines Group,",Industrials,Airlines,12.32,0.33,9.8,0.0,8163459072,18.79,10.09,25.6,Buy,1.42,61.0,-0.8,,,,19.3
-AEP,American Electric Power Company,Utilities,Utilities - Regulated Electric,126.73,1.01,20.7,306.0,69007826944,140.58,112.54,50.6,Buy,0.45,23.6,14.2,2.11,161.93,10.6,19.3
-AXP,American Express Company,Financial Services,Credit Services,306.66,1.36,17.3,124.0,205631471616,386.26,286.0,20.6,Buy,1.07,72.9,16.8,5.75,167.57,35.93,30.9
-AIG,"American International Group, I",Financial Services,Insurance - Diversified,77.43,1.24,12.5,258.0,40142721024,86.78,71.25,39.8,Buy,0.47,27.8,11.8,1.03,26.75,8.23,72.0
-AMT,American Toweroration (REI,Real Estate,REIT - Specialty,204.29,1.55,28.8,350.0,94742249472,204.29,160.06,100.0,Buy,0.83,11.0,30.1,26.97,463.81,32.96,-9.9
-AWK,"American Water Works Company, I",Utilities,Utilities - Regulated Water,153.79,0.99,26.6,233.0,30620303360,160.49,120.57,83.2,Hold,0.52,5.3,21.3,2.57,137.68,9.95,4.1
-AMP,"Ameriprise Financial,",Financial Services,Asset Management,484.98,1.33,10.8,140.0,42102312960,572.56,422.37,41.7,Hold,1.1,20.1,20.7,8.26,76.48,71.98,32.0
-AME,"AMETEK,",Industrials,Specialty Industrial Machinery,241.45,0.16,34.1,56.0,55368830976,261.16,205.1,64.8,Buy,0.97,8.2,19.9,4.73,59.56,14.68,15.6
-AMGN,Amgen,Healthcare,Drug Manufacturers - General,476.44,0.54,27.6,222.0,257711865856,488.53,318.21,92.9,Hold,0.42,38.9,24.1,17.96,376.3,78.35,19.4
-APH,Amphenoloration,Technology,Electronic Components,78.47,0.2,34.1,76.0,193762934784,89.93,59.005,62.9,Buy,1.27,33.0,18.0,11.31,103.47,40.08,61.2
-ADI,"Analog Devices,",Technology,Semiconductors,359.32,-0.91,35.2,122.0,173435289600,445.91,270.46,50.6,Buy,1.3,15.2,32.9,5.11,34.8,14.76,112.5
-ANSS,Leverage Shares 1X Short Anthro,Other,,7.68,-2.78,,0.0,0,17.81,7.44,2.3,N/A,,,0.0,,,,0.0
-AON,Aon plc,Financial Services,Insurance Brokers,328.8,1.48,18.0,100.0,69757280256,382.34,266.33,53.8,Buy,0.58,17.7,22.2,6.91,283.33,43.38,5.7
-APA,APAoration,Energy,Oil & Gas E&P,41.91,0.82,6.6,239.0,14071533568,52.96,23.25,62.8,Hold,0.32,9.2,23.5,1.98,42.23,33.32,250.9
-AAPL,Apple,Technology,Consumer Electronics,345.67,0.95,38.5,31.0,5023339642880,360.83,243.42,87.1,Buy,1.07,478.8,27.6,44.82,84.29,142.26,14.1
-AMAT,"Applied Materials,",Technology,Semiconductor Equipment & Materials,297.52,-1.52,23.6,71.0,234186178560,739.67,255.96,8.6,Buy,1.71,34.4,29.3,9.0,27.99,43.37,43.3
-APTV,Aptiv PLC,Consumer Cyclical,Auto Parts,37.58,0.72,10.5,0.0,7607322624,88.93,33.75,6.9,Buy,1.33,20.6,3.7,0.87,64.8,12.7,2.3
-ACGL,Arch Capital Group Ltd.,Financial Services,Insurance - Diversified,103.32,0.93,8.4,0.0,33633277952,113.63,87.05,61.2,Buy,0.19,18.8,23.3,1.52,18.64,18.74,-15.7
-ADM,Archer-Daniels-Midland Company,Consumer Defensive,Farm Products,61.89,0.88,12.1,336.0,29454639104,88.75,57.21,14.8,Hold,0.65,84.1,3.0,1.24,41.66,10.64,671.0
-ANET,"Arista Networks,",Technology,Computer Hardware,234.54,1.17,61.1,0.0,296318369792,236.23,115.42,98.6,Buy,1.6,11.9,40.0,18.02,,33.52,82.1
-AJG,Arthur J. Gallagher & Co.,Financial Services,Insurance Brokers,286.67,1.41,43.8,98.0,73506496512,297.22,190.75,90.1,Buy,0.45,15.8,10.8,3.06,56.04,7.21,49.0
-AIZ,"Assurant,",Financial Services,Insurance - Property & Casualty,305.41,0.54,14.4,126.0,14985507840,330.0,209.86,79.5,Buy,0.47,13.8,7.8,2.51,36.86,18.27,6.2
-T,AT&T,Communication Services,Telecom Services,24.44,1.08,13.1,454.0,164639424512,29.44,19.89,47.6,Buy,0.46,128.9,10.2,1.55,144.77,11.61,-90.4
-ATO,Atmos Energyoration,Utilities,Utilities - Regulated Gas,166.95,0.9,19.6,245.0,28416673792,192.51,154.72,32.4,Hold,0.55,5.0,28.6,1.84,70.52,9.84,9.2
-ADSK,"Autodesk,",Technology,Software - Application,218.67,1.33,24.8,0.0,45483360256,303.1,185.5,28.2,Buy,1.24,8.1,23.0,11.91,123.15,55.48,67.5
-ADP,"Automatic Data Processing,",Technology,Software - Application,317.59,1.63,28.2,239.0,125371645952,327.22,188.16,93.1,Hold,0.76,22.3,20.3,24.67,109.76,78.94,13.7
-AZO,"AutoZone,",Consumer Cyclical,Auto Parts,3055.06,2.56,19.2,0.0,48549580800,3887.03,2730.65,28.1,Buy,0.36,20.7,12.9,,,,20.8
+AFL,AFLACorporated,Financial Services,Insurance - Life,117.23,0.8,17.1,220.0,57982787584,131.19,105.76,45.1,Hold,0.54,16.6,21.2,1.98,54.23,12.16,-80.2
+A,"Agilent Technologies,",Healthcare,Diagnostics & Research,185.2,-0.08,36.0,57.0,52198510592,188.99,108.35,95.3,Buy,1.21,7.6,19.3,6.69,49.38,20.03,4.8
+APD,"Air Products and Chemicals,",Basic Materials,Specialty Chemicals,297.5,0.45,124.5,244.0,66251522048,325.29,242.34,66.5,Buy,0.66,13.0,4.1,4.64,107.66,3.19,13005.4
+ABNB,"Airbnb,",Consumer Cyclical,Travel Services,182.38,-1.21,34.2,0.0,108833849344,197.87,115.53,81.2,Buy,1.23,13.9,23.0,11.54,27.01,35.79,42.7
+AKAM,"Akamai Technologies,",Technology,Software - Infrastructure,116.7,-1.59,45.4,0.0,16831543296,165.45,77.37,44.7,Buy,0.65,4.4,8.8,3.27,183.51,7.85,-20.6
+ALB,Albemarleoration,Basic Materials,Specialty Chemicals,81.97,-0.89,19.7,198.0,9673267200,221.0,76.34,3.9,Buy,1.37,6.2,11.1,1.16,18.47,7.05,18.8
+ARE,Alexandria Real Estate Equities,Real Estate,REIT - Healthcare Facilities,40.38,0.56,,717.0,7033164288,59.76,37.4,13.3,Hold,1.14,2.8,-51.8,0.47,71.94,-6.25,-10.8
+ALGN,"Align Technology,",Healthcare,Medical Instruments & Supplies,146.5,-0.5,21.4,0.0,10326353920,200.44,138.05,13.5,Buy,1.68,4.2,11.8,2.41,3.4,11.9,143.6
+ALLE,Allegion plc,Industrials,Security & Protection Services,182.62,-0.07,23.0,120.0,15399201792,195.51,125.0,81.7,Buy,0.81,4.4,15.7,7.09,102.39,33.56,18.8
+LNT,Alliant Energyoration,Utilities,Utilities - Regulated Electric,71.69,0.54,20.0,300.0,18594932736,78.81,62.54,56.3,Buy,0.49,4.5,20.7,2.38,160.9,12.36,39.5
+ALL,Allstateoration (The),Financial Services,Insurance - Property & Casualty,264.39,0.05,6.0,163.0,65423179776,281.11,191.13,81.4,Buy,0.11,70.2,16.6,2.17,23.21,38.93,-42.4
+GOOGL,Alphabet,Communication Services,Internet Content & Information,289.5,-1.16,15.1,30.0,3559112835072,408.61,259.0,20.4,Buy,1.2,471.1,50.0,5.4,22.19,44.29,-26.2
+GOOG,Alphabet,Communication Services,Internet Content & Information,285.51,-1.27,14.9,30.0,3510121529344,404.47,255.825,20.0,Buy,1.2,471.1,50.0,5.32,22.19,44.29,-26.2
+MO,"Altria Group,",Consumer Defensive,Tobacco,77.75,1.89,16.0,573.0,129332224000,80.31,54.7,90.0,Hold,0.47,20.6,39.3,,,,6.7
+AMZN,"Amazon.com,",Consumer Cyclical,Internet Retail,273.42,-0.29,22.1,0.0,2956528189440,287.2,196.0,84.9,Buy,1.46,797.5,16.9,4.82,49.68,27.42,-3.1
+AMCR,Amcor plc,Consumer Cyclical,Packaging & Containers,41.38,-0.04,17.8,638.0,19108866048,50.94,36.25,34.9,Buy,0.54,23.9,4.5,1.63,133.99,9.25,-8.1
+AEE,Amerenoration,Utilities,Utilities - Regulated Electric,109.97,0.22,19.1,273.0,30456201216,118.32,97.89,59.2,Buy,0.41,8.6,18.6,2.14,157.04,11.77,3.0
+AAL,"American Airlines Group,",Industrials,Airlines,12.15,-1.35,10.9,0.0,8053265408,18.79,10.09,23.7,Buy,1.42,61.0,-0.8,,,,19.3
+AEP,American Electric Power Company,Utilities,Utilities - Regulated Electric,127.28,0.43,20.8,306.0,69307416576,140.58,112.54,52.6,Buy,0.45,23.6,14.2,2.11,161.93,10.6,19.3
+AXP,American Express Company,Financial Services,Credit Services,307.42,0.25,17.3,124.0,206141112320,386.26,286.0,21.4,Buy,1.07,72.9,16.8,5.76,167.57,35.93,30.9
+AIG,"American International Group, I",Financial Services,Insurance - Diversified,77.88,0.57,12.6,258.0,40373428224,86.78,71.25,42.7,Buy,0.47,27.8,11.8,1.04,26.75,8.23,72.0
+AMT,American Toweroration (REI,Real Estate,REIT - Specialty,205.25,0.47,28.9,350.0,95187468288,205.34,160.06,99.8,Buy,0.83,11.0,30.1,27.09,463.81,32.96,-9.9
+AWK,"American Water Works Company, I",Utilities,Utilities - Regulated Water,154.41,0.4,26.7,233.0,30742753280,160.49,120.57,84.8,Hold,0.52,5.3,21.3,2.58,137.68,9.95,4.1
+AMP,"Ameriprise Financial,",Financial Services,Asset Management,483.59,-0.29,10.8,140.0,41981644800,572.56,422.37,40.8,Hold,1.1,20.1,20.7,8.23,76.48,71.98,32.0
+AME,"AMETEK,",Industrials,Specialty Industrial Machinery,242.09,0.27,34.1,56.0,55515594752,261.16,205.1,66.0,Buy,0.97,8.2,19.9,4.75,59.56,14.68,15.6
+AMGN,Amgen,Healthcare,Drug Manufacturers - General,477.02,0.12,27.7,222.0,258025586688,488.53,318.21,93.2,Hold,0.42,38.9,24.1,17.98,376.3,78.35,19.4
+APH,Amphenoloration,Technology,Electronic Components,78.45,-0.03,34.1,76.0,193713537024,89.93,59.005,62.9,Buy,1.27,33.0,18.0,11.31,103.47,40.08,61.2
+ADI,"Analog Devices,",Technology,Semiconductors,359.2,-0.03,35.2,122.0,173377372160,445.91,270.46,50.6,Buy,1.3,15.2,32.9,5.11,34.8,14.76,112.5
+ANSS,Leverage Shares 1X Short Anthro,Other,,7.8,1.63,,0.0,0,17.81,7.44,3.5,N/A,,,0.0,,,,0.0
+AON,Aon plc,Financial Services,Insurance Brokers,330.91,0.64,18.1,100.0,70204932096,382.34,266.33,55.7,Buy,0.58,17.7,22.2,6.95,283.33,43.38,5.7
+APA,APAoration,Energy,Oil & Gas E&P,42.11,0.48,6.8,239.0,14138685440,52.96,23.25,63.5,Hold,0.32,9.2,23.5,1.99,42.23,33.32,250.9
+AAPL,Apple,Technology,Consumer Electronics,344.54,-0.33,38.4,31.0,5006772666368,360.83,243.42,86.1,Buy,1.07,478.8,27.6,44.67,84.29,142.26,14.1
+AMAT,"Applied Materials,",Technology,Semiconductor Equipment & Materials,299.74,0.75,23.8,71.0,235933597696,739.67,255.96,9.1,Buy,1.71,34.4,29.3,9.07,27.99,43.37,43.3
+APTV,Aptiv PLC,Consumer Cyclical,Auto Parts,37.37,-0.56,10.4,0.0,7564811776,88.93,33.75,6.6,Buy,1.33,20.6,3.7,0.87,64.8,12.7,2.3
+ACGL,Arch Capital Group Ltd.,Financial Services,Insurance - Diversified,104.08,0.74,8.5,0.0,33882304512,113.63,87.05,64.1,Buy,0.19,18.8,23.3,1.53,18.64,18.74,-15.7
+ADM,Archer-Daniels-Midland Company,Consumer Defensive,Farm Products,62.25,0.58,12.2,336.0,29625970688,88.75,57.21,16.0,Hold,0.65,84.1,3.0,1.25,41.66,10.64,671.0
+ANET,"Arista Networks,",Technology,Computer Hardware,234.16,-0.16,62.8,0.0,295843364864,236.23,115.42,98.3,Buy,1.6,11.9,40.0,17.99,,33.52,82.1
+AJG,Arthur J. Gallagher & Co.,Financial Services,Insurance Brokers,288.81,0.75,44.1,98.0,74056499200,297.22,190.75,92.1,Buy,0.45,15.8,10.8,3.08,56.04,7.21,49.0
+AIZ,"Assurant,",Financial Services,Insurance - Property & Casualty,305.97,0.18,14.4,126.0,15012984832,330.0,209.86,80.0,N/A,0.47,13.8,7.8,2.51,36.86,18.27,6.2
+T,AT&T,Communication Services,Telecom Services,24.66,0.88,13.2,454.0,166087753728,29.44,19.89,49.9,Buy,0.46,128.9,10.2,1.56,144.77,11.61,-90.4
+ATO,Atmos Energyoration,Utilities,Utilities - Regulated Gas,167.46,0.31,19.7,245.0,28503482368,192.51,154.72,33.7,Hold,0.55,5.0,28.6,1.84,70.52,9.84,9.2
+ADSK,"Autodesk,",Technology,Software - Application,217.41,-0.58,24.2,0.0,45221281792,303.1,185.5,27.1,Buy,1.24,8.1,23.0,11.84,123.15,55.48,67.5
+ADP,"Automatic Data Processing,",Technology,Software - Application,320.08,0.79,28.4,239.0,126356570112,327.22,188.16,94.9,Hold,0.76,22.3,20.3,24.87,109.76,78.94,13.7
+AZO,"AutoZone,",Consumer Cyclical,Auto Parts,3071.51,0.54,19.3,0.0,48810995712,3887.03,2730.65,29.5,Buy,0.36,20.7,12.9,,,,20.8
 AVB,"AvalonBay Communities,",Real Estate,REIT - Residential,184.06,0.0,25.2,3.87,26283393024,185.62,57.320084,98.8,Hold,0.77,3.1,33.3,2.17,75.13,8.49,-41.3
-AVY,Avery Dennisonoration,Consumer Cyclical,Packaging & Containers,176.04,1.42,19.1,227.0,13293033472,199.54,152.42,50.1,Buy,0.75,9.4,7.6,5.57,151.55,30.8,5.1
-AXON,"Axon Enterprise,",Industrials,Aerospace & Defense,440.53,3.92,141.6,0.0,35873554432,665.07,289.69,40.2,Buy,1.51,3.4,7.6,9.53,79.41,7.61,27.9
-BKR,Baker Hughes Company,Energy,Oil & Gas Equipment & Services,48.82,1.12,16.8,188.0,48482091008,70.41,43.34,20.2,Buy,1.09,28.7,10.1,2.41,88.83,15.06,-32.8
-BALL,Balloration,Consumer Cyclical,Packaging & Containers,64.78,1.25,32.6,123.0,16861685760,69.58,51.96,72.8,Buy,0.94,15.1,3.5,2.97,133.08,9.49,23.9
-BAC,Bank of Americaoration,Financial Services,Banks - Diversified,47.45,1.19,11.3,270.0,327414939648,65.23,43.55,18.0,Buy,1.19,114.9,28.1,1.21,,10.73,-12.5
+AVY,Avery Dennisonoration,Consumer Cyclical,Packaging & Containers,176.2,0.09,19.1,227.0,13305115648,199.54,152.42,50.5,Buy,0.75,9.4,7.6,5.58,151.55,30.8,5.1
+AXON,"Axon Enterprise,",Industrials,Aerospace & Defense,434.8,-1.3,139.8,0.0,35406942208,665.07,289.69,38.7,Buy,1.51,3.4,7.6,9.41,79.41,7.61,27.9
+BKR,Baker Hughes Company,Energy,Oil & Gas Equipment & Services,48.93,0.23,16.8,188.0,48591331328,70.41,43.34,20.7,Buy,1.09,28.7,10.1,2.41,88.83,15.06,-32.8
+BALL,Balloration,Consumer Cyclical,Packaging & Containers,65.32,0.83,33.2,123.0,17002243072,69.58,51.96,75.8,Buy,0.94,15.1,3.5,2.99,133.08,9.49,23.9
+BAC,Bank of Americaoration,Financial Services,Banks - Diversified,47.2,-0.54,11.3,270.0,325655363584,65.23,43.55,16.8,Buy,1.19,114.9,28.1,1.2,,10.73,-12.5
 BK,BK,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-BBWI,"Bath & Body Works,",Consumer Cyclical,Specialty Retail,13.55,-1.6,3.7,590.0,2680525312,24.94,13.35,1.7,Hold,1.37,7.2,10.3,,,,-48.9
-BAX,Baxter International,Healthcare,Medical Instruments & Supplies,26.43,0.11,12.9,15.0,13673512960,30.0,15.73,75.0,Hold,0.6,11.6,-6.2,2.1,136.01,-9.04,5.0
-BDX,"Becton, Dickinson and Company",Healthcare,Medical Instruments & Supplies,212.41,0.85,42.0,200.0,57691910144,222.78,140.11,87.5,Buy,0.24,19.5,5.9,2.34,68.4,5.66,48.6
-WRB,W.R. Berkleyoration,Financial Services,Insurance - Property & Casualty,74.86,1.19,15.8,53.0,27811672064,79.78,62.87,70.9,Hold,0.2,14.9,12.5,3.03,32.22,19.26,-10.9
-BBY,"Best Buy Co.,",Consumer Cyclical,Specialty Retail,92.65,0.19,13.2,414.0,19333492736,107.54,55.1,71.6,Hold,1.17,42.8,3.5,5.99,127.3,50.48,151.5
-BIO,"Bio-Rad Laboratories,",Healthcare,Medical Devices,353.23,0.95,9.4,0.0,9499395072,396.23,236.73,73.0,N/A,1.05,2.6,39.5,1.25,17.93,14.27,0.5
+BBWI,"Bath & Body Works,",Consumer Cyclical,Specialty Retail,13.84,2.17,3.8,590.0,2738804480,24.94,13.35,4.3,Hold,1.37,7.2,10.3,,,,-48.9
+BAX,Baxter International,Healthcare,Medical Instruments & Supplies,26.44,0.04,12.9,15.0,13678633984,30.0,15.73,75.1,Hold,0.6,11.6,-6.2,2.1,136.01,-9.04,5.0
+BDX,"Becton, Dickinson and Company",Healthcare,Medical Instruments & Supplies,214.11,0.8,42.3,200.0,58153668608,222.78,140.11,89.5,Buy,0.24,19.5,5.9,2.36,68.4,5.66,48.6
+WRB,W.R. Berkleyoration,Financial Services,Insurance - Property & Casualty,75.11,0.33,15.9,53.0,27904550912,79.78,62.87,72.4,Hold,0.2,14.9,12.5,3.04,32.22,19.26,-10.9
+BBY,"Best Buy Co.,",Consumer Cyclical,Specialty Retail,94.41,1.9,13.5,414.0,19701047296,107.54,55.1,75.0,Hold,1.17,42.8,3.5,6.1,127.3,50.48,151.5
+BIO,"Bio-Rad Laboratories,",Healthcare,Medical Devices,355.74,0.71,9.5,0.0,9566896128,396.23,236.73,74.6,N/A,1.05,2.6,39.5,1.26,17.93,14.27,0.5
 TECH,Bio-Techne,Healthcare,Biotechnology,72.99,0.0,67.0,0.44,11466051584,73.0,43.195,100.0,Hold,1.26,1.2,14.0,5.29,13.19,8.33,-25.0
-BIIB,Biogen,Healthcare,Drug Manufacturers - General,304.43,1.26,131.8,0.0,45000908800,310.84,160.36,95.7,Buy,0.08,10.3,3.4,2.38,41.23,1.87,10.6
-BLK,"BlackRock,",Financial Services,Asset Management,1142.03,1.09,26.0,201.0,176356179968,1242.12,917.39,69.2,Buy,1.36,28.5,24.2,3.04,22.11,11.61,25.4
-BX,Blackstone,Financial Services,Asset Management,115.67,1.88,25.8,437.0,142779973632,165.14,101.73,22.0,Buy,1.5,15.5,23.0,10.47,73.71,32.38,3.7
-BA,Boeing Company (The),Industrials,Aerospace & Defense,162.22,0.64,16.7,0.0,128551223296,254.35,147.97,13.4,Buy,1.31,94.9,8.1,19.64,738.52,,3.9
-BCH,Banco De Chile,Financial Services,Banks - Regional,37.4,0.27,14.3,585.0,18890194944,46.77,33.6,28.9,Hold,0.12,,45.1,0.66,,21.08,-2.1
-BKNG,Booking Holdings Common St,Consumer Cyclical,Travel Services,153.0,1.18,16.6,110.0,113786290176,220.7536,143.55,12.2,Buy,1.14,28.1,25.5,,,,6.8
-BWA,BorgWarner,Consumer Cyclical,Auto Parts,50.01,0.14,21.2,136.0,10042711040,78.82,45.04,14.7,Buy,1.17,14.2,3.4,1.77,54.53,8.95,47.9
-BSX,Boston Scientificoration,Healthcare,Medical Devices,47.05,1.12,19.9,0.0,68197715968,100.9,39.57,12.2,Buy,0.56,21.1,16.6,2.66,46.2,14.12,-21.5
-BMY,Bristol-Myers Squibb Company,Healthcare,Drug Manufacturers - General,56.53,0.77,12.5,449.0,115552174080,68.64,52.06,27.0,Buy,0.19,50.0,18.5,4.94,191.46,44.01,-2.8
-AVGO,Broadcom,Technology,Semiconductors,398.38,-0.32,42.8,72.0,1905840619520,495.0,278.0,55.5,Buy,1.5,106.5,42.7,16.94,51.9,46.92,84.5
-BR,"Broadridge Financial Solutions,",Technology,Information Technology Services,198.3,0.67,22.0,220.0,22428966912,229.77,133.83,67.2,Buy,0.88,7.6,13.9,8.56,139.13,40.15,-40.7
-BRO,"Brown & Brown,",Financial Services,Insurance Brokers,74.2,1.56,23.5,89.0,24611532800,81.47,53.81,73.7,Hold,0.48,6.8,17.9,1.93,64.24,9.8,-1.0
-BF-B,Brown Forman,Consumer Defensive,Beverages - Wineries & Distilleries,27.75,1.46,18.1,340.0,12733483008,31.64,22.61,56.9,Hold,0.31,3.9,18.4,3.08,62.25,17.36,2.1
-BLDR,"Builders FirstSource,",Industrials,Building Products & Equipment,46.97,0.15,126.9,0.0,5054268928,131.5,45.45,1.8,Hold,1.45,14.4,0.3,1.24,129.39,0.97,-49.1
-BG,Bunge Limited,Consumer Defensive,Farm Products,87.81,0.46,15.3,328.0,16872017920,134.87,83.6,8.2,Buy,0.7,93.5,1.2,1.04,104.74,6.92,94.7
-CDNS,"Cadence Design Systems,",Technology,Software - Application,279.62,0.34,55.6,0.0,76721856512,416.69,262.75,11.0,Buy,1.11,6.1,22.5,11.16,40.91,22.87,22.0
-CZR,"Caesars Entertainment,",Consumer Cyclical,Resorts & Casinos,29.7,0.64,533.5,0.0,6053071360,30.88,17.86,90.9,Hold,1.86,11.7,-4.5,1.85,748.96,-12.56,2.5
-CPT,Camden Property Trust,Real Estate,REIT - Residential,101.76,1.58,9.5,417.0,10183091200,119.81,94.9,27.5,Hold,0.77,1.6,71.1,2.28,91.9,24.45,771.3
-CPB,The Campbell's Company,Consumer Defensive,Packaged Foods,20.61,2.69,21.5,485.0,6161805312,29.99,18.6,17.6,Hold,0.01,9.7,3.2,1.59,177.53,7.79,-54.6
-COF,Capital One Financialorati,Financial Services,Credit Services,171.88,0.61,10.5,186.0,103391526912,259.64,162.32,9.8,Buy,1.11,48.9,22.2,0.98,,9.39,16.2
-CAH,"Cardinal Health,",Healthcare,Medical Distribution,278.85,0.27,35.4,74.0,64452456448,286.29,180.45,93.0,Buy,0.48,257.8,0.7,,,,26.6
-KMX,CarMax,Consumer Cyclical,Auto & Truck Dealerships,60.6,1.37,28.7,0.0,8540262912,65.28,35.17,84.5,Hold,1.23,30.4,1.0,1.36,280.65,5.03,35.7
-CCL,Carnivaloration Ltd.,Consumer Cyclical,Travel Services,30.51,0.36,12.6,262.0,40730853376,34.03,21.45,72.0,Buy,2.43,27.7,10.7,2.97,176.68,22.94,-39.4
-CARR,Carrier Globaloration,Industrials,Building Products & Equipment,50.98,0.83,16.2,196.0,41709805568,76.76,47.265,12.6,Buy,1.31,22.8,-7.9,4.15,113.96,-13.44,12.3
+BIIB,Biogen,Healthcare,Drug Manufacturers - General,304.12,-0.1,131.7,0.0,44954345472,310.84,160.36,95.5,Buy,0.08,10.3,3.4,2.38,41.23,1.87,10.6
+BLK,"BlackRock,",Financial Services,Asset Management,1139.16,-0.25,25.9,201.0,175912992768,1242.12,917.39,68.3,Buy,1.36,28.5,24.2,3.03,22.11,11.61,25.4
+BX,Blackstone,Financial Services,Asset Management,115.41,-0.22,25.7,437.0,142459043840,165.14,101.73,21.6,Buy,1.5,15.5,23.0,10.44,73.71,32.38,3.7
+BA,Boeing Company (The),Industrials,Aerospace & Defense,160.72,-0.92,16.6,0.0,127366520832,254.35,147.97,12.0,Buy,1.31,94.9,8.1,19.46,738.52,,3.9
+BCH,Banco De Chile,Financial Services,Banks - Regional,37.13,-0.71,14.2,585.0,18756345856,46.77,33.6,26.8,Hold,0.12,,45.1,0.66,,21.08,-2.1
+BKNG,Booking Holdings Common St,Consumer Cyclical,Travel Services,151.64,-0.89,16.4,110.0,112774856704,220.7536,143.55,10.5,Buy,1.14,28.1,25.5,,,,6.8
+BWA,BorgWarner,Consumer Cyclical,Auto Parts,49.71,-0.6,21.1,136.0,9982467072,78.82,45.04,13.8,Buy,1.17,14.2,3.4,1.76,54.53,8.95,47.9
+BSX,Boston Scientificoration,Healthcare,Medical Devices,47.08,0.05,19.9,0.0,68233957376,100.9,39.57,12.2,Buy,0.56,21.1,16.6,2.66,46.2,14.12,-21.5
+BMY,Bristol-Myers Squibb Company,Healthcare,Drug Manufacturers - General,56.77,0.42,12.6,449.0,116042760192,68.64,52.06,28.4,Buy,0.19,50.0,18.5,4.96,191.46,44.01,-2.8
+AVGO,Broadcom,Technology,Semiconductors,397.97,-0.1,42.7,72.0,1904022650880,495.0,278.0,55.3,Buy,1.5,106.5,42.7,16.93,51.9,46.92,84.5
+BR,"Broadridge Financial Solutions,",Technology,Information Technology Services,198.25,-0.03,22.0,220.0,22422745088,229.77,133.83,67.1,Buy,0.88,7.6,13.9,8.56,139.13,40.15,-40.7
+BRO,"Brown & Brown,",Financial Services,Insurance Brokers,74.77,0.77,23.7,89.0,24800598016,81.47,53.81,75.8,Hold,0.48,6.8,17.9,1.94,64.24,9.8,-1.0
+BF-B,Brown Forman,Consumer Defensive,Beverages - Wineries & Distilleries,27.6,-0.54,17.7,340.0,12664653824,31.64,22.61,55.3,Hold,0.31,3.9,18.4,3.06,62.25,17.36,2.1
+BLDR,"Builders FirstSource,",Industrials,Building Products & Equipment,46.42,-1.17,125.5,0.0,4995085312,131.5,45.45,1.1,Hold,1.45,14.4,0.3,1.22,129.39,0.97,-49.1
+BG,Bunge Limited,Consumer Defensive,Farm Products,88.53,0.81,15.2,328.0,17009400832,134.87,83.6,9.6,Buy,0.7,93.5,1.2,1.04,104.74,6.92,94.7
+CDNS,"Cadence Design Systems,",Technology,Software - Application,277.8,-0.65,55.2,0.0,76222488576,416.69,262.75,9.8,Buy,1.11,6.1,22.5,11.09,40.91,22.87,22.0
+CZR,"Caesars Entertainment,",Consumer Cyclical,Resorts & Casinos,29.77,0.22,534.7,0.0,6066318336,30.88,17.86,91.4,Hold,1.86,11.7,-4.5,1.85,748.96,-12.56,2.5
+CPT,Camden Property Trust,Real Estate,REIT - Residential,102.25,0.48,9.6,417.0,10232124416,119.81,94.9,29.5,Hold,0.77,1.6,71.1,2.29,91.9,24.45,771.3
+CPB,The Campbell's Company,Consumer Defensive,Packaged Foods,21.33,3.49,22.2,485.0,6377094144,29.99,18.6,24.0,Hold,0.01,9.7,3.2,1.65,177.53,7.79,-54.6
+COF,Capital One Financialorati,Financial Services,Credit Services,171.46,-0.24,10.5,186.0,103138885632,259.64,162.32,9.4,Buy,1.11,48.9,22.2,0.98,,9.39,16.2
+CAH,"Cardinal Health,",Healthcare,Medical Distribution,280.38,0.55,36.3,74.0,64804941824,286.29,180.45,94.4,Buy,0.48,257.8,0.7,,,,26.6
+KMX,CarMax,Consumer Cyclical,Auto & Truck Dealerships,60.88,0.46,28.2,0.0,8579723264,65.28,35.17,85.4,Hold,1.23,30.4,1.0,1.37,280.65,5.03,35.7
+CCL,Carnivaloration Ltd.,Consumer Cyclical,Travel Services,29.91,-1.97,13.8,262.0,39930253312,34.03,21.45,67.3,Buy,2.43,27.7,10.7,2.91,176.68,22.94,-39.4
+CARR,Carrier Globaloration,Industrials,Building Products & Equipment,50.72,-0.51,16.1,196.0,41497083904,76.76,47.265,11.7,Buy,1.31,22.8,-7.9,4.13,113.96,-13.44,12.3
 CTLT,CTLT,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-CAT,"Caterpillar,",Industrials,Farm & Heavy Construction Machinery,588.78,0.41,23.1,111.0,269422313472,1073.46,508.11,14.3,Buy,1.65,77.8,15.2,12.54,210.41,56.14,46.1
-CBOE,"Cboe Global Markets,",Financial Services,Financial Data & Stock Exchanges,373.37,0.07,26.6,92.0,38953779200,391.37,227.15,89.0,Hold,0.34,5.3,28.0,6.58,26.63,27.39,43.2
-CBRE,CBRE Group,Real Estate,Real Estate Services,139.8,1.49,29.9,0.0,40289837056,174.27,121.44,34.8,Buy,1.19,45.0,3.1,4.65,112.73,16.18,25.6
-CDW,CDWoration,Technology,Information Technology Services,188.06,1.73,21.2,145.0,23471640576,191.35,97.12,96.5,N/A,0.88,24.5,4.5,8.92,298.45,42.47,11.3
-CE,Celaneseoration,Basic Materials,Chemicals,44.53,-0.45,18.2,27.0,4887289856,70.7,40.39,13.7,Buy,0.71,9.8,2.7,1.16,257.69,6.37,5.7
-COR,"Cencora,",Healthcare,Medical Distribution,363.28,0.66,20.2,73.0,69161164800,376.92,244.82,89.7,Buy,0.55,337.4,1.0,19.88,365.66,129.01,5.5
-CNC,Centeneoration,Healthcare,Healthcare Plans,64.35,0.66,22.3,0.0,31857625088,78.08,31.63,70.4,N/A,1.08,180.4,0.8,1.43,69.67,6.74,0.2
-CNX,CNX Resourcesoration,Energy,Oil & Gas E&P,34.99,1.8,5.7,0.0,4998711296,43.62,30.78,32.8,Hold,0.6,2.1,43.4,1.04,50.24,20.39,-7.8
+CAT,"Caterpillar,",Industrials,Farm & Heavy Construction Machinery,586.69,-0.35,23.0,111.0,268465930240,1073.46,508.11,13.9,Buy,1.65,77.8,15.2,12.5,210.41,56.14,46.1
+CBOE,"Cboe Global Markets,",Financial Services,Financial Data & Stock Exchanges,376.84,0.93,26.8,92.0,39315804160,391.37,227.15,91.2,Hold,0.34,5.3,28.0,6.64,26.63,27.39,43.2
+CBRE,CBRE Group,Real Estate,Real Estate Services,139.87,0.05,30.0,0.0,40310009856,174.27,121.44,34.9,Buy,1.19,45.0,3.1,4.65,112.73,16.18,25.6
+CDW,CDWoration,Technology,Information Technology Services,188.32,0.14,22.1,145.0,23504715776,191.35,97.12,96.8,N/A,0.88,24.5,4.5,8.93,298.45,42.47,11.3
+CE,Celaneseoration,Basic Materials,Chemicals,44.69,0.36,18.1,27.0,4904850432,70.7,40.39,14.2,Buy,0.71,9.8,2.7,1.16,257.69,6.37,5.7
+COR,"Cencora,",Healthcare,Medical Distribution,366.29,0.83,20.4,73.0,69734211584,376.92,244.82,92.0,Buy,0.55,337.4,1.0,20.05,365.66,129.01,5.5
+CNC,Centeneoration,Healthcare,Healthcare Plans,64.19,-0.25,22.1,0.0,31778416640,78.08,31.63,70.1,N/A,1.08,180.4,0.8,1.43,69.67,6.74,0.2
+CNX,CNX Resourcesoration,Energy,Oil & Gas E&P,34.12,-2.49,5.7,0.0,4874421760,43.62,30.78,26.0,Hold,0.6,2.1,43.4,1.02,50.24,20.39,-7.8
 CDAY,CDAY,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-CF,"CF Industries Holdings,",Basic Materials,Agricultural Inputs,110.72,1.03,7.9,217.0,16196665344,141.96,75.87,52.7,Hold,0.55,7.9,27.5,2.87,41.08,30.86,31.1
-CRL,Charles River Laboratories Inte,Healthcare,Diagnostics & Research,360.28,2.14,391.6,0.0,17263706112,379.63,146.2,91.7,Buy,1.33,4.0,1.0,5.35,87.08,1.27,523.6
-SCHW,Charles Schwaboration (The,Financial Services,Capital Markets,95.54,0.22,16.3,134.0,164902780928,114.53,83.96,37.9,Buy,0.72,27.1,39.3,3.64,150.81,21.11,28.6
-CHTR,"Charter Communications,",Communication Services,Telecom Services,184.47,2.95,16.3,0.0,33029640192,254.11,101.11,54.5,Hold,0.6,55.6,2.5,1.92,368.64,7.02,9.1
-CVX,Chevronoration,Energy,Oil & Gas Integrated,209.73,0.59,15.4,339.0,409236406272,236.48,149.65,69.2,Buy,0.49,227.2,11.9,2.11,16.77,13.85,178.0
-CMG,"Chipotle Mexican Grill,",Consumer Cyclical,Restaurants,37.17,0.35,34.7,0.0,47019118592,41.42,27.31,69.9,Buy,0.92,12.7,10.8,19.15,228.05,48.52,-6.2
-CB,Chubb Limited,Financial Services,Insurance - Property & Casualty,362.98,0.7,12.7,112.0,138687119360,384.26,296.06,75.9,Hold,0.28,61.9,18.1,1.9,32.95,14.25,4.4
-CHD,"Church & Dwight Company,",Consumer Defensive,Household & Personal Products,110.75,0.51,34.0,111.0,26140549120,115.5,81.57,86.0,Buy,0.43,6.2,12.4,5.86,52.94,17.8,18.7
-CI,The Cigna Group,Healthcare,Healthcare Plans,264.71,0.74,11.7,236.0,69751758848,318.05,242.75,29.2,Buy,0.28,286.3,2.1,1.61,71.23,15.65,-21.6
-CINF,Cincinnati Financialoratio,Financial Services,Insurance - Property & Casualty,180.55,1.06,10.6,208.0,27716288512,195.72,153.4,64.2,N/A,0.46,13.3,20.1,1.71,5.41,16.87,-58.4
-CTAS,Cintasoration,Industrials,Specialty Business Services,228.32,1.42,43.7,91.0,90691903488,233.46,161.16,92.9,Buy,0.84,11.8,17.9,18.0,59.15,44.55,12.4
-CSCO,"Cisco Systems,",Technology,Communication Equipment,133.23,1.63,35.4,126.0,525252362240,133.97,72.8,98.8,Buy,1.01,67.0,22.3,10.16,60.97,30.38,58.3
-C,"Citigroup,",Financial Services,Banks - Diversified,112.22,0.66,10.9,239.0,185747046400,147.96,102.01,22.2,Buy,1.16,83.3,23.2,0.97,,9.35,53.4
-CFG,"Citizens Financial Group,",Financial Services,Banks - Regional,55.92,1.1,11.3,372.0,23441385472,75.33,52.525,14.9,Buy,1.09,8.4,27.0,1.03,,8.9,34.3
-CLX,Clorox Company (The),Consumer Defensive,Household & Personal Products,105.84,2.06,19.0,472.0,12822239232,128.9,79.12,53.7,Hold,0.48,7.2,9.4,,4623.14,534.36,113.8
-CME,CME Group,Financial Services,Financial Data & Stock Exchanges,321.96,0.72,25.8,162.0,115240394752,329.16,218.31,93.5,Buy,0.17,7.0,63.5,4.33,14.51,16.13,16.1
-CMS,CMS Energyoration,Utilities,Utilities - Regulated Electric,70.95,1.11,25.3,321.0,22251737088,80.36,62.29,47.9,Buy,0.29,9.0,9.7,2.34,196.28,5.31,-57.9
-KO,Coca-Cola Company (The),Consumer Defensive,Beverages - Non-Alcoholic,94.07,0.51,27.6,225.0,404679950336,100.56,67.27,80.5,Buy,0.26,51.1,28.7,10.83,107.45,40.59,8.3
-CTSH,Cognizant Technology Solutions ,Technology,Information Technology Services,60.64,1.54,11.1,218.0,27107926016,87.03,37.08,47.2,Buy,0.83,21.9,11.8,1.84,14.48,17.37,148.2
-CL,Colgate-Palmolive Company,Consumer Defensive,Household & Personal Products,96.31,0.52,37.5,220.0,76558794752,101.81,75.96,78.7,Buy,0.29,21.3,9.6,266.05,1205.62,231.74,3.3
-CMCSA,Comcastoration,Communication Services,Telecom Services,27.36,0.96,8.7,482.0,97155530752,32.86,20.48,55.6,Buy,0.66,123.0,9.2,1.05,94.28,11.43,7.8
+CF,"CF Industries Holdings,",Basic Materials,Agricultural Inputs,110.77,0.04,7.8,217.0,16203248640,141.96,75.87,52.8,Hold,0.55,7.9,27.5,2.87,41.08,30.86,31.1
+CRL,Charles River Laboratories Inte,Healthcare,Diagnostics & Research,362.49,0.61,394.0,0.0,17369362432,379.63,146.2,92.7,Buy,1.33,4.0,1.0,5.38,87.08,1.27,523.6
+SCHW,Charles Schwaboration (The,Financial Services,Capital Markets,95.38,-0.17,16.3,134.0,164626612224,114.53,83.96,37.4,Buy,0.72,27.1,39.3,3.64,150.81,21.11,28.6
+CHTR,"Charter Communications,",Communication Services,Telecom Services,186.23,0.95,17.5,0.0,33344770048,254.11,101.11,55.6,Hold,0.6,55.6,2.5,1.94,368.64,7.02,9.1
+CVX,Chevronoration,Energy,Oil & Gas Integrated,212.33,1.24,15.3,339.0,414309679104,236.48,150.09,72.0,Buy,0.49,227.2,11.9,2.13,16.77,13.85,178.0
+CMG,"Chipotle Mexican Grill,",Consumer Cyclical,Restaurants,37.17,0.0,34.7,0.0,47019118592,41.42,27.31,69.9,Buy,0.92,12.7,10.8,19.15,228.05,48.52,-6.2
+CB,Chubb Limited,Financial Services,Insurance - Property & Casualty,364.87,0.52,12.7,112.0,139409244160,384.26,296.06,78.0,Hold,0.28,61.9,18.1,1.91,32.95,14.25,4.4
+CHD,"Church & Dwight Company,",Consumer Defensive,Household & Personal Products,109.62,-1.02,33.6,111.0,25873833984,115.5,81.57,82.7,Buy,0.43,6.2,12.4,5.8,52.94,17.8,18.7
+CI,The Cigna Group,Healthcare,Healthcare Plans,265.79,0.41,11.7,236.0,70036348928,318.05,242.75,30.6,Buy,0.28,286.3,2.1,1.62,71.23,15.65,-21.6
+CINF,Cincinnati Financialoratio,Financial Services,Insurance - Property & Casualty,181.59,0.57,10.7,208.0,27875172352,195.72,153.4,66.6,N/A,0.46,13.3,20.1,1.72,5.41,16.87,-58.4
+CTAS,Cintasoration,Industrials,Specialty Business Services,230.37,0.9,44.1,91.0,91506188288,233.46,161.16,95.7,Buy,0.84,11.8,17.9,18.16,59.15,44.55,12.4
+CSCO,"Cisco Systems,",Technology,Communication Equipment,132.26,-0.73,35.2,126.0,521428172800,133.97,72.8,97.2,Buy,1.01,67.0,22.3,10.08,60.97,30.38,58.3
+C,"Citigroup,",Financial Services,Banks - Diversified,111.36,-0.77,10.9,239.0,184323571712,147.96,102.01,20.3,Buy,1.16,83.3,23.2,0.96,,9.35,53.4
+CFG,"Citizens Financial Group,",Financial Services,Banks - Regional,55.85,-0.13,11.3,372.0,23412041728,75.33,52.525,14.6,Buy,1.09,8.4,27.0,1.02,,8.9,34.3
+CLX,Clorox Company (The),Consumer Defensive,Household & Personal Products,103.99,-1.75,18.7,472.0,12598117376,128.9,79.12,50.0,Hold,0.48,7.2,9.4,,4623.14,534.36,113.8
+CME,CME Group,Financial Services,Financial Data & Stock Exchanges,322.3,0.1,25.9,162.0,115361374208,329.16,218.31,93.8,Buy,0.17,7.0,63.5,4.34,14.51,16.13,16.1
+CMS,CMS Energyoration,Utilities,Utilities - Regulated Electric,71.33,0.53,25.5,321.0,22369347584,80.36,62.29,50.0,Buy,0.29,9.0,9.7,2.35,196.28,5.31,-57.9
+KO,Coca-Cola Company (The),Consumer Defensive,Beverages - Non-Alcoholic,95.11,1.11,27.9,225.0,409153929216,100.56,67.27,83.6,Buy,0.26,51.1,28.7,10.95,107.45,40.59,8.3
+CTSH,Cognizant Technology Solutions ,Technology,Information Technology Services,60.98,0.55,11.1,218.0,27257679872,87.03,37.08,47.8,Buy,0.83,21.9,11.8,1.85,14.48,17.37,148.2
+CL,Colgate-Palmolive Company,Consumer Defensive,Household & Personal Products,96.56,0.26,37.6,220.0,76757524480,101.81,75.96,79.7,Buy,0.29,21.3,9.6,266.74,1205.62,231.74,3.3
+CMCSA,Comcastoration,Communication Services,Telecom Services,27.65,1.06,8.8,482.0,98185322496,32.86,20.48,57.9,Buy,0.66,123.0,9.2,1.06,94.28,11.43,7.8
 CMA,CMA,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-CAG,"ConAgra Brands,",Consumer Defensive,Packaged Foods,13.53,2.34,9.2,517.0,6459377664,20.32,12.53,12.8,Hold,-0.01,11.2,-17.0,1.01,121.16,-24.89,5.9
-COP,ConocoPhillips,Energy,Oil & Gas E&P,136.24,0.64,14.4,273.0,161081344000,154.28,90.75,71.6,Buy,0.2,69.0,16.8,2.44,35.25,17.66,141.9
-ED,"Consolidated Edison,",Utilities,Utilities - Regulated Electric,118.09,1.29,19.0,301.0,43833118720,122.75,96.96,81.9,Hold,0.22,18.1,12.7,1.67,106.44,9.1,8.4
-STZ,"Constellation Brands,",Consumer Defensive,Beverages - Brewers,133.89,-0.55,12.0,308.0,22657431552,168.6,110.6,40.2,Buy,0.38,9.2,20.9,2.65,116.18,24.01,25.3
-CEG,Constellation Energyoratio,Utilities,Utilities - Independent Power Producers,280.65,-0.36,22.6,61.0,98680684544,378.5,225.43,36.1,Buy,1.15,34.3,12.8,3.02,70.79,18.34,74.5
-COO,"The Cooper Companies,",Healthcare,Medical Instruments & Supplies,59.07,-0.12,18.9,0.0,11059616768,85.04,51.01,23.7,Hold,0.8,4.2,14.1,1.33,37.03,7.22,39.4
-CPRT,"Copart,",Industrials,Specialty Business Services,34.14,0.92,22.9,0.0,29779040256,41.79,25.72,52.4,Buy,0.97,4.7,29.8,3.52,1.54,15.28,-14.6
-GLW,Corningorporated,Technology,Electronic Components,107.11,-1.82,43.5,105.0,92264669184,271.78,83.95,12.3,Buy,1.26,17.7,12.1,7.1,64.19,17.88,56.0
-CPAY,"Corpay,",Technology,Software - Infrastructure,470.85,1.07,25.6,0.0,30121136128,479.53,281.16,95.6,Buy,0.87,5.2,23.7,9.2,310.6,32.21,44.8
-CTVA,"Corteva,",Basic Materials,Agricultural Inputs,7.73,0.78,6.1,763.0,5158406656,14.62,7.5,3.2,Buy,,7.9,4.4,0.51,30.85,,-5.8
-CSGP,"CoStar Group,",Real Estate,Real Estate Services,32.16,2.55,74.8,0.0,12939168768,70.57,25.89,14.0,Buy,0.73,3.7,4.9,1.62,14.66,2.15,14.1
-COST,Costco Wholesaleoration,Consumer Defensive,Discount Stores,1051.81,0.5,47.0,56.0,466765152256,1123.67,852.5,73.5,Buy,0.82,311.6,3.1,19.56,35.62,35.96,25.8
+CAG,"ConAgra Brands,",Consumer Defensive,Packaged Foods,13.73,1.52,9.3,517.0,6557246976,20.32,12.53,15.5,Hold,-0.01,11.2,-17.0,1.02,121.16,-24.89,5.9
+COP,ConocoPhillips,Energy,Oil & Gas E&P,137.4,0.85,14.2,273.0,162452832256,154.28,91.7,73.0,Buy,0.2,69.0,16.8,2.46,35.25,17.66,141.9
+ED,"Consolidated Edison,",Utilities,Utilities - Regulated Electric,118.47,0.32,19.0,301.0,43974168576,122.75,96.96,83.4,Hold,0.22,18.1,12.7,1.67,106.44,9.1,8.4
+STZ,"Constellation Brands,",Consumer Defensive,Beverages - Brewers,130.38,-2.62,11.7,308.0,22063454208,168.6,110.6,34.1,Buy,0.38,9.2,20.9,2.58,116.18,24.01,25.3
+CEG,Constellation Energyoratio,Utilities,Utilities - Independent Power Producers,274.84,-2.07,22.1,61.0,96636051456,378.5,225.43,32.3,Buy,1.15,34.3,12.8,2.95,70.79,18.34,74.5
+COO,"The Cooper Companies,",Healthcare,Medical Instruments & Supplies,58.83,-0.41,19.1,0.0,11014681600,85.04,51.01,23.0,Hold,0.8,4.2,14.1,1.33,37.03,7.22,39.4
+CPRT,"Copart,",Industrials,Specialty Business Services,34.02,-0.35,22.8,0.0,29674369024,41.79,25.72,51.6,Buy,0.97,4.7,29.8,3.51,1.54,15.28,-14.6
+GLW,Corningorporated,Technology,Electronic Components,106.25,-0.81,43.0,105.0,91520589824,271.78,83.95,11.9,N/A,1.26,17.7,12.1,7.04,64.19,17.88,56.0
+CPAY,"Corpay,",Technology,Software - Infrastructure,469.94,-0.19,25.8,0.0,30062921728,479.53,281.16,95.2,Buy,0.87,5.2,23.7,9.18,310.6,32.21,44.8
+CTVA,"Corteva,",Basic Materials,Agricultural Inputs,7.71,-0.32,5.9,763.0,5141723648,14.62,7.5,2.9,Buy,,7.9,4.4,0.5,30.85,,-5.8
+CSGP,"CoStar Group,",Real Estate,Real Estate Services,31.9,-0.81,74.2,0.0,12834561024,70.57,25.89,13.5,Buy,0.73,3.7,4.9,1.61,14.66,2.15,14.1
+COST,Costco Wholesaleoration,Consumer Defensive,Discount Stores,1055.02,0.31,48.1,56.0,468189675520,1123.67,852.5,74.7,Buy,0.82,311.6,3.1,19.62,35.62,35.96,25.8
 CTRA,CTRA,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-CCI,Crown Castle,Real Estate,REIT - Specialty,91.89,1.52,36.9,463.0,39097466880,95.07,65.32,89.3,Buy,0.91,4.1,20.1,,,,-10.5
-CSX,CSXoration,Industrials,Railroads,49.51,0.86,25.8,113.0,91266646016,53.6,34.79,78.3,Buy,1.1,14.9,24.0,6.34,135.17,26.39,53.8
-CMI,Cummins,Industrials,Specialty Industrial Machinery,456.52,0.94,19.0,193.0,62543237120,737.76,400.51,16.6,Buy,1.27,35.8,9.3,4.69,56.6,25.05,113.7
-CVS,CVS Healthoration,Healthcare,Healthcare Plans,80.43,1.37,9.3,331.0,102908108800,110.68,69.51,26.5,Buy,0.6,418.2,2.6,1.28,93.32,14.36,5.4
-DHI,"D.R. Horton,",Consumer Cyclical,Residential Construction,131.49,0.19,13.0,152.0,35148156928,170.79,127.78,8.6,Hold,1.34,33.0,8.7,1.54,26.06,12.12,-12.5
-DHR,Danaheroration,Healthcare,Diagnostics & Research,239.49,1.2,39.7,67.0,168488599552,242.8,160.93,96.0,Buy,0.8,25.6,16.9,3.14,51.8,8.19,37.8
-DRI,"Darden Restaurants,",Consumer Cyclical,Restaurants,244.86,0.62,23.8,265.0,27704250368,250.53,183.34,91.6,Buy,0.59,13.6,8.8,13.41,431.47,59.04,8.8
-DVA,DaVita,Healthcare,Medical Care Facilities,165.17,1.22,12.5,0.0,10389192704,247.49,101.0,43.8,Buy,0.89,14.2,6.5,,1189.57,96.79,66.7
+CCI,Crown Castle,Real Estate,REIT - Specialty,91.85,-0.04,36.9,463.0,39080448000,95.07,65.32,89.2,Buy,0.91,4.1,20.1,,,,-10.5
+CSX,CSXoration,Industrials,Railroads,49.87,0.73,26.4,113.0,91930271744,53.6,34.79,80.2,Buy,1.1,14.9,24.0,6.39,135.17,26.39,53.8
+CMI,Cummins,Industrials,Specialty Industrial Machinery,453.15,-0.74,18.9,193.0,62081548288,737.76,400.51,15.6,Buy,1.27,35.8,9.3,4.66,56.6,25.05,113.7
+CVS,CVS Healthoration,Healthcare,Healthcare Plans,80.22,-0.25,9.3,331.0,102645817344,110.68,69.51,26.0,Buy,0.6,418.2,2.6,1.28,93.32,14.36,5.4
+DHI,"D.R. Horton,",Consumer Cyclical,Residential Construction,131.05,-0.33,13.0,152.0,35030675456,170.79,127.78,7.6,Hold,1.34,33.0,8.7,1.54,26.06,12.12,-12.5
+DHR,Danaheroration,Healthcare,Diagnostics & Research,239.19,-0.13,39.6,67.0,168277540864,242.8,160.93,95.6,Buy,0.8,25.6,16.9,3.14,51.8,8.19,37.8
+DRI,"Darden Restaurants,",Consumer Cyclical,Restaurants,246.73,0.76,23.4,265.0,27915827200,250.53,183.34,94.3,Buy,0.59,13.6,8.8,13.95,431.47,59.04,8.8
+DVA,DaVita,Healthcare,Medical Care Facilities,166.18,0.61,12.6,0.0,10452407296,247.49,101.0,44.5,Buy,0.89,14.2,6.5,,1189.57,96.79,66.7
 DAY,DAY,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-DECK,Deckers Outdoororation,Consumer Cyclical,Footwear & Accessories,76.37,1.33,10.2,0.0,10193866752,122.29,71.44,9.7,Hold,1.09,5.6,19.0,4.4,23.24,44.27,27.0
-DE,Deere & Company,Industrials,Farm & Heavy Construction Machinery,641.24,0.5,35.2,106.0,172888178688,721.22,458.92,69.5,Buy,0.9,47.6,10.2,6.12,220.16,17.89,-0.9
-DAL,"Delta Air Lines,",Industrials,Airlines,84.25,0.78,16.8,102.0,55429120000,95.68,55.28,71.7,Buy,1.39,71.8,4.6,2.45,88.55,15.91,-47.0
-DVN,Devon Energyoration,Energy,Oil & Gas E&P,43.59,1.7,10.2,294.0,49680146432,52.71,34.23,50.6,Buy,0.53,22.1,16.3,1.18,26.66,12.55,-19.3
-DXCM,"DexCom,",Healthcare,Medical Devices,81.62,1.32,32.1,0.0,30440253440,92.59,56.72,69.4,Buy,1.42,5.1,19.4,12.01,54.94,37.67,2.6
-FANG,"Diamondback Energy,",Energy,Oil & Gas E&P,174.95,1.61,23.1,270.0,51562635264,216.9,139.41,45.9,Buy,0.51,17.7,11.6,1.25,29.31,4.86,62.1
-DLR,"Digital Realty Trust,",Real Estate,REIT - Specialty,174.65,0.51,73.7,279.0,67238653952,208.14,151.5,40.9,Buy,1.02,7.1,13.1,2.39,69.08,3.34,220.5
+DECK,Deckers Outdoororation,Consumer Cyclical,Footwear & Accessories,75.44,-1.22,10.0,0.0,10069062656,122.29,71.44,7.9,Hold,1.09,5.6,19.0,4.34,23.24,44.27,27.0
+DE,Deere & Company,Industrials,Farm & Heavy Construction Machinery,639.0,-0.35,35.6,106.0,172285591552,721.22,458.92,68.7,Buy,0.9,47.6,10.2,6.1,220.16,17.89,-0.9
+DAL,"Delta Air Lines,",Industrials,Airlines,83.63,-0.74,16.7,102.0,55021211648,95.68,55.28,70.2,Buy,1.39,71.8,4.6,2.43,88.55,15.91,-47.0
+DVN,Devon Energyoration,Energy,Oil & Gas E&P,43.47,-0.29,9.9,294.0,49537683456,52.71,34.23,50.0,Buy,0.53,22.1,16.3,1.18,26.66,12.55,-19.3
+DXCM,"DexCom,",Healthcare,Medical Devices,81.78,0.19,32.2,0.0,30498062336,92.59,56.72,69.8,Buy,1.42,5.1,19.4,12.03,54.94,37.67,2.6
+FANG,"Diamondback Energy,",Energy,Oil & Gas E&P,175.82,0.5,23.7,270.0,51820523520,216.9,139.41,47.0,Buy,0.51,17.7,11.6,1.26,29.31,4.86,62.1
+DLR,"Digital Realty Trust,",Real Estate,REIT - Specialty,174.74,0.05,73.7,279.0,67271380992,208.14,151.5,41.0,Buy,1.02,7.1,13.1,2.39,69.08,3.34,220.5
 DFS,DFS,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-DG,Dollar Generaloration,Consumer Defensive,Discount Stores,139.51,-0.81,17.5,169.0,30467420160,158.23,99.57,68.1,Buy,0.17,44.1,4.0,3.31,170.39,20.11,16.4
-DLTR,"Dollar Tree,",Consumer Defensive,Discount Stores,147.31,-0.51,17.8,0.0,27387803648,156.99,85.88,86.4,Hold,0.64,20.4,7.8,7.9,223.35,46.32,3.3
-D,"Dominion Energy,",Utilities,Utilities - Regulated Electric,66.98,0.51,21.9,399.0,58913337344,72.99,56.91,62.6,Buy,0.57,19.2,14.0,2.06,161.56,8.82,12.0
-DPZ,Domino's Pizza,Consumer Cyclical,Restaurants,378.61,1.74,20.5,210.0,12454774784,426.97,282.0,66.6,Buy,0.91,5.1,12.0,,,,12.7
-DOV,Doveroration,Industrials,Specialty Industrial Machinery,196.19,0.41,22.9,107.0,26094778368,237.54,184.0,22.8,Buy,1.09,8.6,13.6,3.42,42.75,15.2,12.9
-DOW,Dow,Basic Materials,Chemicals,26.06,1.28,14.7,537.0,18864361472,42.74,22.87,16.1,Hold,0.43,42.6,-2.1,1.17,107.57,-3.24,675.0
-DHR,Danaheroration,Healthcare,Diagnostics & Research,239.49,1.2,39.7,67.0,168488599552,242.8,160.93,96.0,Buy,0.8,25.6,16.9,3.14,51.8,8.19,37.8
-DTE,DTE Energy Company,Utilities,Utilities - Regulated Electric,137.79,1.22,21.2,344.0,28682790912,155.75,119.68,50.2,Buy,0.35,16.7,8.2,2.26,227.15,11.02,11.9
-DUK,Duke Energyoration (Holdin,Utilities,Utilities - Regulated Electric,129.14,1.21,18.9,336.0,100691525632,134.49,112.4,75.8,Buy,0.3,33.4,16.2,1.85,162.98,10.1,10.0
-DD,"DuPont de Nemours,",Basic Materials,Specialty Chemicals,151.87,0.5,52.9,158.0,20127684608,162.6,120.54,74.5,Buy,1.04,7.1,4.3,1.48,23.23,2.18,4.1
-EMN,Eastman Chemical Company,Basic Materials,Specialty Chemicals,55.85,0.27,9.9,609.0,6385141760,83.47,53.25,8.6,Buy,1.09,9.0,6.9,1.02,86.09,10.3,265.0
-ETN,"Eatonoration, PLC",Industrials,Specialty Industrial Machinery,335.28,-0.18,33.5,131.0,130256281600,478.0,301.43,19.2,Buy,1.17,32.0,12.2,6.21,99.52,19.55,7.0
-EBAY,eBay,Consumer Cyclical,Internet Retail,98.54,0.24,21.5,126.0,43259060224,127.74,78.03,41.3,Buy,1.29,12.4,16.9,9.83,163.4,46.04,-18.1
-ECL,Ecolab,Basic Materials,Specialty Chemicals,306.82,0.71,41.7,108.0,86053126144,318.93,243.15,84.0,Buy,0.84,17.4,12.0,8.26,133.33,20.77,-4.9
-EIX,Edison International,Utilities,Utilities - Regulated Electric,64.84,0.75,6.9,574.0,24949602304,81.62,51.1,45.0,Hold,0.52,18.6,19.6,1.4,219.57,18.76,-13.4
-EW,Edwards Lifesciencesoratio,Healthcare,Medical Devices,106.12,0.33,62.1,0.0,61019000832,108.94,74.66,91.8,Buy,0.77,6.7,15.3,5.62,6.43,9.33,6.7
+DG,Dollar Generaloration,Consumer Defensive,Discount Stores,142.86,2.4,18.1,169.0,31199023104,158.23,99.57,73.8,Buy,0.17,44.1,4.0,3.39,170.39,20.11,16.4
+DLTR,"Dollar Tree,",Consumer Defensive,Discount Stores,152.82,3.74,18.5,0.0,28412221440,156.99,85.88,94.1,Hold,0.64,20.4,7.8,8.19,223.35,46.32,3.3
+D,"Dominion Energy,",Utilities,Utilities - Regulated Electric,67.32,0.51,22.2,399.0,59212386304,72.99,56.91,64.7,Buy,0.57,19.2,14.0,2.07,161.56,8.82,12.0
+DPZ,Domino's Pizza,Consumer Cyclical,Restaurants,382.57,1.05,21.1,210.0,12585043968,426.0,282.0,69.8,Buy,0.91,5.1,12.0,,,,12.7
+DOV,Doveroration,Industrials,Specialty Industrial Machinery,196.66,0.24,22.9,107.0,26157291520,237.54,184.0,23.6,Buy,1.09,8.6,13.6,3.43,42.75,15.2,12.9
+DOW,Dow,Basic Materials,Chemicals,26.34,1.07,14.4,537.0,19067049984,42.74,22.98,17.0,Hold,0.43,42.6,-2.1,1.18,107.57,-3.24,675.0
+DHR,Danaheroration,Healthcare,Diagnostics & Research,239.18,-0.13,39.6,67.0,168270495744,242.8,160.93,95.6,Buy,0.8,25.6,16.9,3.14,51.8,8.19,37.8
+DTE,DTE Energy Company,Utilities,Utilities - Regulated Electric,138.41,0.45,21.0,344.0,28810811392,155.75,119.68,51.9,Buy,0.35,16.7,8.2,2.27,227.15,11.02,11.9
+DUK,Duke Energyoration (Holdin,Utilities,Utilities - Regulated Electric,129.85,0.55,19.0,336.0,101245124608,134.49,112.4,79.0,Buy,0.3,33.4,16.2,1.86,162.98,10.1,10.0
+DD,"DuPont de Nemours,",Basic Materials,Specialty Chemicals,153.58,1.13,53.5,158.0,20354316288,162.6,120.54,78.6,Buy,1.04,7.1,4.3,1.5,23.23,2.18,4.1
+EMN,Eastman Chemical Company,Basic Materials,Specialty Chemicals,56.26,0.73,10.0,609.0,6432015872,83.47,53.25,10.0,Buy,1.09,9.0,6.9,1.02,86.09,10.3,265.0
+ETN,"Eatonoration, PLC",Industrials,Specialty Industrial Machinery,335.62,0.1,33.5,131.0,130388369408,478.0,301.43,19.4,Buy,1.17,32.0,12.2,6.22,99.52,19.55,7.0
+EBAY,eBay,Consumer Cyclical,Internet Retail,98.05,-0.5,21.4,126.0,43043950592,127.74,78.03,40.3,Buy,1.29,12.4,16.9,9.78,163.4,46.04,-18.1
+ECL,Ecolab,Basic Materials,Specialty Chemicals,306.86,0.01,41.7,108.0,86064340992,318.93,243.15,84.1,Buy,0.84,17.4,12.0,8.26,133.33,20.77,-4.9
+EIX,Edison International,Utilities,Utilities - Regulated Electric,65.04,0.31,6.9,574.0,25026562048,81.62,51.1,45.7,Hold,0.52,18.6,19.6,1.41,219.57,18.76,-13.4
+EW,Edwards Lifesciencesoratio,Healthcare,Medical Devices,105.84,-0.26,61.5,0.0,60860874752,108.94,74.66,91.0,Buy,0.77,6.7,15.3,5.61,6.43,9.33,6.7
 EA,Electronic Arts,Communication Services,Electronic Gaming & Multimedia,209.7,0.0,59.7,0.36,52925640704,210.2,164.5,98.9,Hold,0.64,7.8,13.8,7.77,26.43,16.46,97.5
-ELV,"Elevance Health,",Healthcare,Healthcare Plans,387.53,1.08,16.5,178.0,83728138240,450.69,274.84,64.1,N/A,0.64,201.8,2.5,1.87,68.66,11.48,17.9
-LLY,Eli Lilly and Company,Healthcare,Drug Manufacturers - General,1349.81,1.55,43.8,59.0,1202336563200,1475.25,850.51,79.9,Buy,0.4,86.5,31.9,29.87,122.92,86.02,16.3
-EMR,Emerson Electric Company,Industrials,Specialty Industrial Machinery,164.39,-0.01,34.3,145.0,90256179200,172.29,122.64,84.1,Buy,1.2,19.0,14.2,4.42,62.0,13.12,23.8
-ENPH,"Enphase Energy,",Technology,Solar,21.76,1.4,32.5,0.0,2879158784,73.74,19.08,4.9,Hold,1.47,1.2,7.5,2.32,49.48,8.11,-65.2
-ETR,Entergyoration,Utilities,Utilities - Regulated Electric,106.73,1.24,24.4,255.0,50998493184,118.45,90.92,57.4,Buy,0.43,14.0,14.6,2.58,173.1,11.02,29.4
-EOG,"EOG Resources,",Energy,Oil & Gas E&P,147.72,0.92,9.5,298.0,76590489600,165.93,102.28,71.4,Buy,0.3,29.2,28.1,2.32,24.96,25.83,97.4
-EPAM,"EPAM Systems,",Technology,Information Technology Services,156.64,0.52,19.7,0.0,7992295424,222.53,73.06,55.9,Buy,1.19,5.6,7.5,2.22,4.07,11.61,32.5
-EQT,EQToration,Energy,Oil & Gas E&P,48.75,1.06,11.6,139.0,30495535104,68.24,45.33,14.9,Buy,0.69,9.1,29.0,1.2,19.13,10.49,-17.0
-EFX,"Equifax,",Industrials,Consulting Services,173.16,1.49,27.8,129.0,20262694912,228.67,137.01,39.4,Buy,1.27,6.6,11.3,4.53,112.84,15.44,38.8
-EQIX,"Equinix,",Real Estate,REIT - Specialty,1072.96,1.04,64.4,192.0,106210500608,1128.68,755.4,85.1,Buy,0.96,10.1,16.2,7.31,181.48,11.45,29.4
-EQR,Equity Residential,Real Estate,REIT - Residential,63.66,-3.5,28.7,4.26,24609972224,71.5,57.57,43.7,Buy,0.75,3.1,28.0,2.27,78.68,8.02,-39.9
-ESS,"Essex Property Trust,",Real Estate,REIT - Residential,282.1,1.38,52.3,367.0,19465453568,303.35,238.46,67.3,Hold,0.68,2.0,17.5,3.43,121.0,6.51,-40.5
-EL,"Estee Lauder Companies, (T",Consumer Defensive,Household & Personal Products,104.07,-0.85,104.1,135.0,37707730944,121.64,66.22,68.3,Buy,1.19,15.3,2.4,9.34,227.84,9.28,392.3
-ETSY,"Etsy,",Consumer Cyclical,Internet Retail,74.37,-0.05,19.8,0.0,6411131904,97.85,44.0,56.4,Buy,1.79,3.0,32.8,,,,2253.6
-EG,"Everest Group, Ltd.",Financial Services,Insurance - Reinsurance,403.25,1.39,8.5,198.0,14937587712,437.77,306.09,73.8,Buy,0.21,16.2,11.7,1.06,25.19,12.77,0.5
-EVRG,"Evergy,",Utilities,Utilities - Regulated Electric,84.62,0.98,18.8,342.0,19843106816,89.7,71.41,72.2,Buy,0.46,6.4,16.7,1.8,146.62,10.06,27.6
-ES,Eversource Energy (D/B/A),Utilities,Utilities - Regulated Electric,70.31,1.5,18.6,448.0,26484000768,76.57,62.72,54.8,Hold,0.64,13.8,10.4,1.61,176.04,8.76,-7.1
-EXC,Exelonoration,Utilities,Utilities - Regulated Electric,44.05,0.82,17.2,381.0,45587197952,50.65,39.73,39.6,Hold,0.33,25.9,10.2,1.51,176.53,9.06,-18.6
-EXPE,"Expedia Group,",Consumer Cyclical,Travel Services,235.88,1.2,13.8,81.0,27969306624,342.0,185.34,32.3,Buy,1.42,16.2,13.0,16.94,195.1,76.75,14.9
-EXPD,Expeditors International of Was,Industrials,Integrated Freight & Logistics,202.91,0.77,25.8,80.0,26197846016,209.38,129.59,91.9,Hold,1.06,13.2,7.9,11.23,24.57,45.08,61.6
-EXR,Extra Space Storage,Real Estate,REIT - Industrial,159.13,0.89,32.2,407.0,34714656768,163.74,127.65,87.2,Buy,1.05,3.5,29.5,2.59,102.98,7.7,50.3
-XOM,ExxonMobil Holdingsoration,Energy,Oil & Gas Integrated,160.16,0.62,16.2,267.0,653328318464,188.5,118.27,59.6,Buy,0.19,388.2,10.5,2.46,12.57,15.53,111.4
-FFIV,"F5,",Technology,Software - Infrastructure,450.1,0.46,35.0,0.0,25626933248,483.3,254.21,85.5,N/A,1.09,3.4,21.1,6.38,6.13,19.01,-1.0
-FDS,FactSet Research Systems,Financial Services,Financial Data & Stock Exchanges,310.44,2.41,21.3,149.0,10944766976,348.0,185.0,77.0,Hold,0.69,2.5,21.9,5.47,74.13,25.94,17.2
-FICO,Fair Isaacoration,Technology,Software - Application,635.17,1.59,17.5,0.0,13580523520,1779.01,586.05,4.1,Buy,1.33,2.5,32.9,,,,26.5
-FAST,Fastenal Company,Industrials,Industrial Distribution,52.43,0.71,42.6,198.0,60153016320,56.27,39.86,76.6,Hold,0.65,9.1,15.6,14.5,10.89,35.26,20.7
-FRT,Federal Realty Investment Trust,Real Estate,REIT - Retail,110.4,0.83,22.1,420.0,9554895872,128.21,98.33,40.4,Buy,0.93,1.4,32.6,3.08,141.6,12.94,6.9
-FDX,FedExoration,Industrials,Integrated Freight & Logistics,311.5,0.67,16.8,157.0,72953102336,345.37,231.86946,70.2,Buy,1.3,94.7,4.7,2.11,98.73,14.85,-68.9
-FIS,Fidelity National Information S,Technology,Information Technology Services,25.01,1.67,3.7,704.0,12891911168,68.37,22.41,5.7,Hold,0.93,12.9,26.8,0.8,128.43,23.04,38.0
-FITB,Fifth Third Bancorp,Financial Services,Banks - Regional,47.27,0.83,15.9,355.0,42715336704,59.5,42.94,26.1,Buy,0.99,11.2,23.0,1.38,,9.42,-1.1
-FSLR,"First Solar,",Technology,Solar,149.78,-0.62,8.7,0.0,16098527232,320.95,134.55,8.2,Buy,1.75,5.0,37.1,1.48,2.99,18.71,25.0
-FE,FirstEnergy,Utilities,Utilities - Regulated Electric,45.8,0.81,22.1,406.0,26803431424,52.34,42.67,32.4,Buy,0.37,16.0,7.5,2.04,207.27,10.04,26.3
+ELV,"Elevance Health,",Healthcare,Healthcare Plans,389.75,0.57,16.6,178.0,84208861184,450.69,274.84,65.3,N/A,0.64,201.8,2.5,1.89,68.66,11.48,17.9
+LLY,Eli Lilly and Company,Healthcare,Drug Manufacturers - General,1349.92,0.01,43.8,59.0,1202439061504,1475.25,850.51,79.9,Buy,0.4,86.5,31.9,29.87,122.92,86.02,16.3
+EMR,Emerson Electric Company,Industrials,Specialty Industrial Machinery,165.02,0.38,34.6,145.0,90602078208,172.29,122.64,85.4,Buy,1.2,19.0,14.2,4.43,62.0,13.12,23.8
+ENPH,"Enphase Energy,",Technology,Solar,21.92,0.74,32.7,0.0,2900328960,73.74,19.08,5.2,Hold,1.47,1.2,7.5,2.33,49.48,8.11,-65.2
+ETR,Entergyoration,Utilities,Utilities - Regulated Electric,106.99,0.24,24.5,255.0,51122724864,118.45,90.92,58.4,Buy,0.43,14.0,14.6,2.58,173.1,11.02,29.4
+EOG,"EOG Resources,",Energy,Oil & Gas E&P,148.57,0.58,9.4,298.0,77031202816,165.93,102.28,72.7,Buy,0.3,29.2,28.1,2.33,24.96,25.83,97.4
+EPAM,"EPAM Systems,",Technology,Information Technology Services,158.81,1.39,19.9,0.0,8103015936,222.53,73.06,57.4,Buy,1.19,5.6,7.5,2.25,4.07,11.61,32.5
+EQT,EQToration,Energy,Oil & Gas E&P,47.72,-2.12,11.3,139.0,29848090624,68.24,45.33,10.4,Buy,0.69,9.1,29.0,1.17,19.13,10.49,-17.0
+EFX,"Equifax,",Industrials,Consulting Services,174.22,0.61,28.2,129.0,20386732032,228.67,137.01,40.6,Buy,1.27,6.6,11.3,4.56,112.84,15.44,38.8
+EQIX,"Equinix,",Real Estate,REIT - Specialty,1075.76,0.26,65.6,192.0,106487177216,1128.68,755.4,85.8,Buy,0.96,10.1,16.2,7.33,181.48,11.45,29.4
+EQR,Equity Residential,Real Estate,REIT - Residential,63.66,-3.5,28.7,4.26,24611481600,71.5,57.57,43.7,Buy,0.75,3.1,28.0,2.27,78.68,8.02,-39.9
+ESS,"Essex Property Trust,",Real Estate,REIT - Residential,282.74,0.23,52.5,367.0,19509612544,303.35,238.46,68.2,Hold,0.68,2.0,17.5,3.43,121.0,6.51,-40.5
+EL,"Estee Lauder Companies, (T",Consumer Defensive,Household & Personal Products,102.43,-1.58,102.4,135.0,37113507840,121.64,66.22,65.3,Buy,1.19,15.3,2.4,9.19,227.84,9.28,392.3
+ETSY,"Etsy,",Consumer Cyclical,Internet Retail,74.78,0.55,19.9,0.0,6446476288,97.85,44.0,57.2,Buy,1.79,3.0,32.8,,,,2253.6
+EG,"Everest Group, Ltd.",Financial Services,Insurance - Reinsurance,406.73,0.86,8.5,198.0,15066498048,437.77,306.09,76.4,Buy,0.21,16.2,11.7,1.07,25.19,12.77,0.5
+EVRG,"Evergy,",Utilities,Utilities - Regulated Electric,85.03,0.49,18.9,342.0,19940423680,89.7,71.41,74.5,Buy,0.46,6.4,16.7,1.81,146.62,10.06,27.6
+ES,Eversource Energy (D/B/A),Utilities,Utilities - Regulated Electric,70.62,0.44,18.6,448.0,26600771584,76.57,62.72,57.0,Hold,0.64,13.8,10.4,1.62,176.04,8.76,-7.1
+EXC,Exelonoration,Utilities,Utilities - Regulated Electric,44.21,0.36,17.3,381.0,45752782848,50.65,39.73,41.0,Hold,0.33,25.9,10.2,1.52,176.53,9.06,-18.6
+EXPE,"Expedia Group,",Consumer Cyclical,Travel Services,232.17,-1.57,13.6,81.0,27529396224,342.0,185.34,29.9,Buy,1.42,16.2,13.0,16.67,195.1,76.75,14.9
+EXPD,Expeditors International of Was,Industrials,Integrated Freight & Logistics,204.32,0.69,25.8,80.0,26379892736,209.38,129.59,93.7,N/A,1.06,13.2,7.9,11.31,24.57,45.08,61.6
+EXR,Extra Space Storage,Real Estate,REIT - Industrial,159.28,0.1,32.4,407.0,34747924480,163.74,127.65,87.6,Buy,1.05,3.5,29.5,2.59,102.98,7.7,50.3
+XOM,ExxonMobil Holdingsoration,Energy,Oil & Gas Integrated,161.06,0.56,16.6,267.0,657000038400,188.5,118.27,60.9,Buy,0.19,388.2,10.5,2.47,12.57,15.53,111.4
+FFIV,"F5,",Technology,Software - Infrastructure,446.8,-0.73,34.6,0.0,25438760960,483.3,254.21,84.1,N/A,1.09,3.4,21.1,6.34,6.13,19.01,-1.0
+FDS,FactSet Research Systems,Financial Services,Financial Data & Stock Exchanges,314.21,1.21,20.6,149.0,11077680128,348.0,185.0,79.3,Hold,0.69,2.5,21.9,5.35,74.13,25.94,17.2
+FICO,Fair Isaacoration,Technology,Software - Application,637.57,0.38,17.2,0.0,13631838208,1779.01,586.05,4.3,Buy,1.33,2.5,32.9,,,,26.5
+FAST,Fastenal Company,Industrials,Industrial Distribution,52.55,0.23,42.7,198.0,60293562368,56.27,39.86,77.3,Hold,0.65,9.1,15.6,14.53,10.89,35.26,20.7
+FRT,Federal Realty Investment Trust,Real Estate,REIT - Retail,111.2,0.72,22.2,420.0,9624133632,128.21,98.33,43.1,Buy,0.93,1.4,32.6,3.1,141.6,12.94,6.9
+FDX,FedExoration,Industrials,Integrated Freight & Logistics,314.45,0.95,17.0,157.0,73643991040,345.37,231.86946,72.8,Buy,1.3,94.7,4.7,2.13,98.73,14.85,-68.9
+FIS,Fidelity National Information S,Technology,Information Technology Services,25.39,1.52,3.8,704.0,13087789056,68.37,22.41,6.5,Hold,0.93,12.9,26.8,0.81,128.43,23.04,38.0
+FITB,Fifth Third Bancorp,Financial Services,Banks - Regional,47.3,0.06,15.9,355.0,42742444032,59.5,42.94,26.3,Buy,0.99,11.2,23.0,1.38,,9.42,-1.1
+FSLR,"First Solar,",Technology,Solar,149.03,-0.5,8.6,0.0,16017915904,320.95,134.55,7.8,Buy,1.75,5.0,37.1,1.47,2.99,18.71,25.0
+FE,FirstEnergy,Utilities,Utilities - Regulated Electric,46.07,0.59,22.3,406.0,26961442816,52.34,42.67,35.2,Buy,0.37,16.0,7.5,2.06,207.27,10.04,26.3
 FI,FI,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-FMC,FMCoration,Basic Materials,Agricultural Inputs,3.39,3.04,4.1,0.0,527343008,18.29,3.21,1.2,Hold,0.6,2.8,-151.2,,45224.21,-218.93,-80.5
-F,Ford Motor Company,Consumer Cyclical,Auto Manufacturers,12.75,1.27,6.9,471.0,50913521664,17.78,11.05,25.3,Buy,1.88,187.0,-4.2,1.38,447.6,-18.43,-16.7
-FTNT,"Fortinet,",Technology,Software - Infrastructure,202.14,1.37,66.1,0.0,148514226176,204.5,73.55,98.2,Hold,1.01,7.9,29.0,66.08,24.95,153.08,38.7
-FTV,Fortiveoration,Technology,Scientific & Technical Instruments,65.05,0.57,30.8,43.0,19361771520,68.94,52.43,76.4,Hold,0.92,4.4,14.8,3.26,60.44,10.55,247.5
-FOXA,Foxoration,Communication Services,Entertainment,74.13,1.85,15.7,78.0,42098855936,76.39,48.34,91.9,Buy,0.6,18.0,11.3,2.51,59.88,16.57,66.7
-FOX,Foxoration,Communication Services,Entertainment,66.17,1.74,14.0,88.0,27910598656,68.175,44.08,91.7,N/A,0.6,18.0,11.3,2.24,59.88,16.57,66.7
-BEN,"Franklin Templeton,",Financial Services,Asset Management,31.39,0.48,16.0,433.0,16087374848,36.79,22.58,62.0,Hold,1.55,9.4,11.4,1.35,26.12,10.42,242.1
-FCX,"Freeport-McMoRan,",Basic Materials,Copper,51.18,-0.68,21.5,117.0,73440026624,80.24,45.39,16.6,Buy,1.42,26.4,13.0,3.5,30.81,15.72,76.1
-GRMN,Garmin Ltd.,Technology,Scientific & Technical Instruments,285.71,1.53,27.4,147.0,55054970880,314.28,197.61,75.5,Buy,0.87,7.9,25.6,5.77,2.35,22.38,34.6
-IT,"Gartner,",Technology,Information Technology Services,175.25,2.33,12.6,0.0,11055006720,255.64,124.25,38.8,Hold,0.97,6.4,14.8,,,365.75,612.8
-GE,GE Aerospace,Industrials,Aerospace & Defense,360.12,1.14,41.2,52.0,372130709504,388.84,268.91,76.1,Buy,1.36,52.6,17.3,21.24,115.99,50.17,8.9
-GEHC,GE HealthCare Technologies,Healthcare,Medical Devices,79.63,0.72,16.8,20.0,36003733504,89.77,58.75,67.3,Buy,0.68,21.6,10.0,3.1,87.71,20.01,39.0
-GEV,GE Vernova,Industrials,Specialty Industrial Machinery,813.74,-0.13,21.4,49.0,215378313216,1195.94,617.11,34.0,Buy,1.19,44.0,23.5,18.92,29.89,93.04,193.3
-GEN,Gen Digital,Technology,Software - Infrastructure,32.82,1.83,16.7,152.0,19471321088,33.07,17.78,98.4,Buy,1.21,5.2,23.1,7.1,296.1,46.4,128.6
-GNRC,Generac Holdlings,Industrials,Specialty Industrial Machinery,239.55,6.41,47.2,0.0,14130810880,296.44,136.25,64.5,Buy,1.78,4.6,6.5,4.69,47.19,10.64,63.4
-GD,General Dynamicsoration,Industrials,Aerospace & Defense,381.32,0.57,22.0,167.0,103041703936,400.0,306.77,80.0,Buy,0.3,56.5,8.2,3.77,33.09,18.01,15.7
-GIS,"General Mills,",Consumer Defensive,Packaged Foods,30.93,2.25,10.2,789.0,16544151552,49.59,29.49,7.2,Hold,-0.01,18.1,-2.6,1.96,154.73,-5.2,103.7
-GM,General Motors Company,Consumer Cyclical,Auto Manufacturers,91.67,1.17,19.7,79.0,77328179200,93.7,70.43,91.3,Buy,1.42,187.0,2.1,1.24,202.59,6.28,176.3
-GPC,Genuine Parts Company,Consumer Cyclical,Auto Parts,119.51,0.9,459.7,356.0,16476209152,151.57,90.78,47.3,Buy,0.65,25.3,0.1,3.54,146.47,0.66,4.2
-GILD,"Gilead Sciences,",Healthcare,Drug Manufacturers - General,163.33,0.84,16.1,201.0,202584506368,179.68,116.88,74.0,Buy,0.36,31.0,-12.5,15.54,202.46,-22.45,-20.2
-GPN,Global Payments,Industrials,Specialty Business Services,90.33,0.97,161.3,111.0,23904552960,102.91,61.16,69.9,Buy,0.81,11.5,-11.2,1.03,98.88,0.84,-59.9
-GL,Globe Life,Financial Services,Insurance - Life,142.88,0.77,9.6,92.0,10778829824,191.55,135.07,13.8,Buy,0.47,6.3,18.9,1.64,52.09,19.26,-2.3
-GDDY,GoDaddy,Technology,Software - Infrastructure,105.16,2.25,14.0,0.0,11968245760,127.61,71.59,59.9,Buy,0.97,5.2,18.6,,,,37.7
-GS,"Goldman Sachs Group, (The)",Financial Services,Capital Markets,819.19,0.44,11.8,244.0,236282740736,1153.99,770.09,12.8,Buy,1.28,71.0,31.2,2.23,756.01,17.71,38.8
-HAL,Halliburton Company,Energy,Oil & Gas Equipment & Services,31.01,1.64,13.0,219.0,25649188864,43.59,26.36,27.0,Buy,0.78,22.5,8.9,2.31,73.45,18.78,2400.0
-HIG,"The Hartford Insurance Group, I",Financial Services,Insurance - Diversified,129.28,1.19,8.7,207.0,34571202560,146.07,120.42,34.5,Buy,0.45,29.6,15.6,1.87,23.16,23.25,28.0
-HAS,"Hasbro,",Consumer Cyclical,Leisure,107.53,0.07,16.2,260.0,15039424512,124.62,75.19,65.4,Buy,0.38,5.2,18.4,16.49,410.35,139.78,68.9
-HCA,"HCA Healthcare,",Healthcare,Medical Care Facilities,515.47,1.19,17.1,61.0,107677810688,556.52,353.99,79.7,Buy,1.08,78.7,8.6,,,,4.5
-DOC,"Healthpeak Properties,",Real Estate,REIT - Healthcare Facilities,20.99,1.55,38.9,581.0,15239133184,22.95,15.7,73.0,Buy,0.94,3.1,12.3,1.84,89.5,4.42,16.3
-HSIC,"Henry Schein,",Healthcare,Medical Distribution,86.53,0.69,23.4,0.0,9564900352,92.18,68.7,75.9,Buy,0.84,13.7,3.1,3.03,82.25,9.2,26.2
-HSY,The Hershey Company,Consumer Defensive,Confectioners,174.74,1.59,19.8,332.0,35119312896,239.48,156.16,22.3,Hold,0.04,12.3,14.6,7.2,111.37,38.0,111.8
+FMC,FMCoration,Basic Materials,Agricultural Inputs,3.27,-3.69,3.8,0.0,507898208,18.29,3.1848,0.5,Hold,0.6,2.8,-151.2,,45224.21,-218.93,-80.5
+F,Ford Motor Company,Consumer Cyclical,Auto Manufacturers,12.52,-1.84,6.7,471.0,49975119872,17.78,11.05,21.8,Buy,1.88,187.0,-4.2,1.35,447.6,-18.43,-16.7
+FTNT,"Fortinet,",Technology,Software - Infrastructure,202.06,-0.04,66.0,0.0,148455456768,204.5,73.55,98.1,Hold,1.01,7.9,29.0,66.05,24.95,153.08,38.7
+FTV,Fortiveoration,Technology,Scientific & Technical Instruments,65.17,0.18,30.9,43.0,19397488640,68.94,52.43,77.2,Hold,0.92,4.4,14.8,3.27,60.44,10.55,247.5
+FOXA,Foxoration,Communication Services,Entertainment,74.25,0.16,15.8,78.0,42167005184,76.39,48.34,92.4,Buy,0.6,18.0,11.3,2.51,59.88,16.57,66.7
+FOX,Foxoration,Communication Services,Entertainment,66.23,0.09,14.1,88.0,27935907840,68.175,44.08,91.9,N/A,0.6,18.0,11.3,2.24,59.88,16.57,66.7
+BEN,"Franklin Templeton,",Financial Services,Asset Management,31.47,0.25,16.0,433.0,16128374784,36.79,22.58,62.6,Hold,1.55,9.4,11.4,1.36,26.12,10.42,242.1
+FCX,"Freeport-McMoRan,",Basic Materials,Copper,51.01,-0.33,21.4,117.0,73196085248,80.24,45.39,16.1,Buy,1.42,26.4,13.0,3.49,30.81,15.72,76.1
+GRMN,Garmin Ltd.,Technology,Scientific & Technical Instruments,285.76,0.02,27.5,147.0,55065575424,314.28,197.61,75.6,Buy,0.87,7.9,25.6,5.77,2.35,22.38,34.6
+IT,"Gartner,",Technology,Information Technology Services,174.35,-0.51,12.5,0.0,10998548480,255.64,124.25,38.1,Hold,0.97,6.4,14.8,,,365.75,612.8
+GE,GE Aerospace,Industrials,Aerospace & Defense,360.05,0.11,41.1,52.0,372058357760,388.84,268.91,76.0,Buy,1.36,52.6,17.3,21.23,115.99,50.17,8.9
+GEHC,GE HealthCare Technologies,Healthcare,Medical Devices,80.19,0.7,17.0,20.0,36256976896,89.77,58.75,69.1,Buy,0.68,21.6,10.0,3.12,87.71,20.01,39.0
+GEV,GE Vernova,Industrials,Specialty Industrial Machinery,808.2,-0.68,21.2,49.0,213912010752,1195.94,617.11,33.0,Buy,1.19,44.0,23.5,18.79,29.89,93.04,193.3
+GEN,Gen Digital,Technology,Software - Infrastructure,32.42,-1.22,16.5,152.0,19234009088,33.07,17.78,95.7,Buy,1.21,5.2,23.1,7.01,296.1,46.4,128.6
+GNRC,Generac Holdlings,Industrials,Specialty Industrial Machinery,240.42,0.36,46.4,0.0,14182131712,296.44,136.25,65.0,Buy,1.78,4.6,6.5,4.71,47.19,10.64,63.4
+GD,General Dynamicsoration,Industrials,Aerospace & Defense,381.84,0.14,22.0,167.0,103182196736,400.0,306.77,80.5,Buy,0.3,56.5,8.2,3.77,33.09,18.01,15.7
+GIS,"General Mills,",Consumer Defensive,Packaged Foods,31.45,1.67,10.3,789.0,16819619840,49.59,29.49,9.7,Hold,-0.01,18.1,-2.6,1.99,154.73,-5.2,103.7
+GM,General Motors Company,Consumer Cyclical,Auto Manufacturers,90.67,-1.09,19.8,79.0,76484624384,93.7,70.43,87.0,Buy,1.42,187.0,2.1,1.23,202.59,6.28,176.3
+GPC,Genuine Parts Company,Consumer Cyclical,Auto Parts,118.96,-0.46,457.5,356.0,16400382976,151.57,90.78,46.4,Buy,0.65,25.3,0.1,3.53,146.47,0.66,4.2
+GILD,"Gilead Sciences,",Healthcare,Drug Manufacturers - General,165.87,1.56,16.4,201.0,205734952960,179.68,116.88,78.0,Buy,0.36,31.0,-12.5,15.79,202.46,-22.45,-20.2
+GPN,Global Payments,Industrials,Specialty Business Services,90.42,0.1,161.5,111.0,23928369152,102.91,61.16,70.1,Buy,0.81,11.5,-11.2,1.03,98.88,0.84,-59.9
+GL,Globe Life,Financial Services,Insurance - Life,142.99,0.08,9.6,92.0,10787128320,191.55,135.07,14.0,Buy,0.47,6.3,18.9,1.64,52.09,19.26,-2.3
+GDDY,GoDaddy,Technology,Software - Infrastructure,104.03,-1.07,14.3,0.0,11839639552,127.61,71.59,57.9,Buy,0.97,5.2,18.6,,,,37.7
+GS,"Goldman Sachs Group, (The)",Financial Services,Capital Markets,816.09,-0.38,11.7,244.0,235388600320,1153.99,770.09,12.0,Buy,1.28,71.0,31.2,2.22,756.01,17.71,38.8
+HAL,Halliburton Company,Energy,Oil & Gas Equipment & Services,31.27,0.85,13.1,219.0,25868376064,43.59,26.36,28.5,Buy,0.78,22.5,8.9,2.33,73.45,18.78,2400.0
+HIG,"The Hartford Insurance Group, I",Financial Services,Insurance - Diversified,130.3,0.79,8.7,207.0,34844581888,146.07,120.42,38.5,Buy,0.45,29.6,15.6,1.89,23.16,23.25,28.0
+HAS,"Hasbro,",Consumer Cyclical,Leisure,108.19,0.61,16.1,260.0,15131734016,124.62,75.19,66.8,Buy,0.38,5.2,18.4,16.59,410.35,139.78,68.9
+HCA,"HCA Healthcare,",Healthcare,Medical Care Facilities,516.79,0.26,17.1,61.0,107953577984,556.52,353.99,80.4,Buy,1.08,78.7,8.6,,,,4.5
+DOC,"Healthpeak Properties,",Real Estate,REIT - Healthcare Facilities,21.0,0.05,38.9,581.0,15246393344,22.95,15.7,73.1,Buy,0.94,3.1,12.3,1.84,89.5,4.42,16.3
+HSIC,"Henry Schein,",Healthcare,Medical Distribution,86.15,-0.44,23.6,0.0,9522895872,92.18,68.7,74.3,Buy,0.84,13.7,3.1,3.01,82.25,9.2,26.2
+HSY,The Hershey Company,Consumer Defensive,Confectioners,180.83,3.49,20.5,332.0,36343283712,239.48,156.16,29.6,Hold,0.04,12.3,14.6,7.45,111.37,38.0,111.8
 HES,HES,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-HPE,Hewlett Packard Enterprise Comp,Technology,Communication Equipment,50.92,1.94,16.6,134.0,66887331840,73.56,19.84,57.9,Buy,1.52,46.7,9.5,2.43,74.44,16.93,1047.2
-HLT,Hilton Worldwide Holdings,Consumer Cyclical,Lodging,357.28,1.52,48.2,17.0,79496355840,381.34,285.11,75.0,Buy,1.05,5.2,32.8,,,,33.1
+HPE,Hewlett Packard Enterprise Comp,Technology,Communication Equipment,49.68,-2.44,16.2,134.0,65258496000,73.56,19.84,55.5,Buy,1.52,46.7,9.5,2.37,74.44,16.93,1047.2
+HLT,Hilton Worldwide Holdings,Consumer Cyclical,Lodging,357.22,-0.02,48.2,17.0,79483002880,381.34,285.11,74.9,Buy,1.05,5.2,32.8,,,,33.1
 HOLX,HOLX,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-HD,"Home Depot, (The)",Consumer Cyclical,Home Improvement Retail,332.4,0.3,23.1,280.0,331686084608,397.63,277.15,45.9,Buy,0.91,171.2,8.4,18.29,341.74,94.8,2.8
-HON,Honeywell International,Industrials,Conglomerates,234.48,1.15,11.3,119.0,74414227456,260.28317,196.98,59.2,Buy,0.85,37.7,18.7,3.32,76.1,44.39,-63.6
-HRL,Hormel Foodsoration,Consumer Defensive,Packaged Foods,18.73,1.24,30.2,630.0,10308619264,26.6,17.99,8.6,Hold,0.24,12.1,4.2,1.31,37.91,6.39,-2.6
-HST,"Host Hotels & Resorts,",Real Estate,REIT - Hotel & Motel,23.99,-0.21,17.8,333.0,16662345728,26.21,17.63,74.1,Buy,1.1,6.3,15.0,2.59,86.1,14.21,-56.5
-HWM,Howmet Aerospace,Industrials,Aerospace & Defense,249.84,0.9,48.7,22.0,99351494656,310.0,183.52,52.4,Buy,1.25,9.7,21.1,17.24,80.2,37.65,49.5
-HPQ,HP,Technology,Computer Hardware,32.94,2.87,12.2,376.0,29178697728,36.23,17.56,82.4,Sell,1.17,60.5,4.0,55.55,1975.9,2679.56,0.5
-HUBB,Hubbell,Industrials,Electrical Equipment & Parts,444.82,0.4,26.1,137.0,23502082048,565.4999,401.54,26.4,Buy,0.82,6.6,13.8,5.72,128.87,23.43,3.6
-HUM,Humana,Healthcare,Healthcare Plans,435.11,0.28,42.4,81.0,52258123776,462.87,163.11,90.7,Buy,0.64,154.2,0.8,2.78,70.81,6.74,-17.9
-HBAN,Huntington Bancsharesorpora,Financial Services,Banks - Regional,13.59,1.49,11.2,456.0,27389112320,19.46,12.54,15.2,Buy,0.99,9.8,25.4,0.93,,9.19,-19.5
-HII,"Huntington Ingalls Industries, ",Industrials,Aerospace & Defense,322.18,1.54,17.3,175.0,12695843840,460.0,255.36,32.7,Buy,0.16,13.5,5.4,2.31,53.33,13.99,48.9
-IBM,International Business Machines,Technology,Information Technology Services,284.53,1.59,24.3,238.0,268915228672,332.46,199.19,64.0,Buy,0.78,69.9,16.0,7.57,185.44,34.77,25.0
-IEX,IDEXoration,Industrials,Specialty Industrial Machinery,231.42,0.57,32.1,126.0,16998447104,243.8,177.29,81.4,Buy,0.94,3.7,14.6,4.25,44.3,13.35,14.7
-IDXX,"IDEXX Laboratories,",Healthcare,Diagnostics & Research,732.14,1.06,49.3,0.0,57682575360,734.13,500.61,99.1,Buy,1.42,4.7,25.4,30.86,52.05,68.93,17.9
-ITW,Illinois Tool Works,Industrials,Specialty Industrial Machinery,281.11,0.83,25.1,245.0,79891456000,303.16,242.05,63.9,Hold,0.93,16.6,19.4,25.44,298.28,101.65,6.8
-INCY,Incyteoration,Healthcare,Biotechnology,114.94,0.58,58.6,0.0,23428507648,132.6,89.25,59.3,Buy,0.78,6.0,6.7,4.16,0.66,7.84,14.0
-IR,Ingersoll Rand,Industrials,Specialty Industrial Machinery,85.41,0.22,24.2,9.0,32799129600,100.96,68.07,52.7,Buy,1.12,8.1,17.2,3.12,46.41,13.41,183.6
-PODD,Insuletoration,Healthcare,Medical Devices,143.9,1.45,23.0,0.0,9982492672,299.8,126.4,10.1,Buy,1.06,3.2,13.4,6.32,65.76,28.93,63.7
-INTC,Inteloration,Technology,Semiconductors,57.07,-1.6,31.8,0.0,303327051776,142.35,35.82,19.9,Buy,2.44,59.9,-20.1,2.64,38.11,-9.62,-32.7
-ICE,Intercontinental Exchange,Financial Services,Financial Data & Stock Exchanges,181.88,0.9,24.8,114.0,101645172736,184.95,121.79,95.1,Buy,0.82,10.9,38.1,3.39,80.03,14.4,17.6
-IFF,International Flavors & Fragran,Basic Materials,Specialty Chemicals,78.81,0.38,225.2,203.0,19733338112,95.27,65.49,44.7,Buy,0.89,10.9,1.7,1.49,51.38,-7.36,3.9
-IP,International Paper Company,Consumer Cyclical,Packaging & Containers,30.1,1.86,10.9,615.0,15941036032,50.25,28.42,7.7,Buy,0.96,24.2,-14.3,1.21,78.75,-22.3,-0.4
+HD,"Home Depot, (The)",Consumer Cyclical,Home Improvement Retail,331.56,-0.25,23.3,280.0,330847879168,397.63,277.15,45.2,Buy,0.91,171.2,8.4,18.25,341.74,94.8,2.8
+HON,Honeywell International,Industrials,Conglomerates,235.93,0.62,11.4,119.0,74874363904,260.28317,196.98,61.5,Buy,0.85,37.7,18.7,3.34,76.1,44.39,-63.6
+HRL,Hormel Foodsoration,Consumer Defensive,Packaged Foods,18.93,1.09,30.5,630.0,10421446656,26.6,17.99,11.0,Hold,0.24,12.1,4.2,1.33,37.91,6.39,-2.6
+HST,"Host Hotels & Resorts,",Real Estate,REIT - Hotel & Motel,24.11,0.48,17.7,333.0,16742218752,26.21,17.63,75.5,Buy,1.1,6.3,15.0,2.6,86.1,14.21,-56.5
+HWM,Howmet Aerospace,Industrials,Aerospace & Defense,249.18,-0.26,48.9,22.0,99089039360,310.0,183.52,51.9,Buy,1.25,9.7,21.1,17.2,80.2,37.65,49.5
+HPQ,HP,Technology,Computer Hardware,32.16,-2.37,12.3,376.0,28487763968,36.23,17.56,78.2,Sell,1.17,60.5,4.0,54.23,1975.9,2679.56,0.5
+HUBB,Hubbell,Industrials,Electrical Equipment & Parts,447.69,0.65,26.3,137.0,23653982208,565.4999,401.54,28.2,Buy,0.82,6.6,13.8,5.76,128.87,23.43,3.6
+HUM,Humana,Healthcare,Healthcare Plans,438.19,0.71,42.8,81.0,52628041728,462.87,163.11,91.8,Buy,0.64,154.2,0.8,2.8,70.81,6.74,-17.9
+HBAN,Huntington Bancsharesorpora,Financial Services,Banks - Regional,13.52,-0.55,11.1,456.0,27237959680,19.46,12.54,14.1,Buy,0.99,9.8,25.4,0.93,,9.19,-19.5
+HII,"Huntington Ingalls Industries, ",Industrials,Aerospace & Defense,321.44,-0.23,17.3,175.0,12666881024,460.0,255.36,32.3,Buy,0.16,13.5,5.4,2.31,53.33,13.99,48.9
+IBM,International Business Machines,Technology,Information Technology Services,281.77,-0.97,24.0,238.0,266306682880,332.46,199.19,62.0,Buy,0.78,69.9,16.0,7.49,185.44,34.77,25.0
+IEX,IDEXoration,Industrials,Specialty Industrial Machinery,230.64,-0.34,32.0,126.0,16941153280,243.8,177.29,80.2,Buy,0.94,3.7,14.6,4.23,44.3,13.35,14.7
+IDXX,"IDEXX Laboratories,",Healthcare,Diagnostics & Research,734.49,0.32,49.5,0.0,57867329536,735.0,500.61,99.8,Buy,1.42,4.7,25.4,30.96,52.05,68.93,17.9
+ITW,Illinois Tool Works,Industrials,Specialty Industrial Machinery,283.18,0.74,25.3,245.0,80479756288,303.16,242.05,67.3,Hold,0.93,16.6,19.4,25.62,298.28,101.65,6.8
+INCY,Incyteoration,Healthcare,Biotechnology,114.15,-0.69,57.4,0.0,23267479552,132.6,89.25,57.4,Buy,0.78,6.0,6.7,4.13,0.66,7.84,14.0
+IR,Ingersoll Rand,Industrials,Specialty Industrial Machinery,85.23,-0.21,24.1,9.0,32730007552,100.96,68.07,52.2,Buy,1.12,8.1,17.2,3.12,46.41,13.41,183.6
+PODD,Insuletoration,Healthcare,Medical Devices,143.74,-0.11,23.5,0.0,9971046400,299.8,126.4,10.0,Buy,1.06,3.2,13.4,6.31,65.76,28.93,63.7
+INTC,Inteloration,Technology,Semiconductors,57.06,-0.01,31.8,0.0,303300444160,142.35,35.82,19.9,Buy,2.44,59.9,-20.1,2.64,38.11,-9.62,-32.7
+ICE,Intercontinental Exchange,Financial Services,Financial Data & Stock Exchanges,182.28,0.22,24.8,114.0,101868716032,184.95,121.79,95.8,Buy,0.82,10.9,38.1,3.4,80.03,14.4,17.6
+IFF,International Flavors & Fragran,Basic Materials,Specialty Chemicals,78.52,-0.37,224.3,203.0,19659472896,95.27,65.49,43.7,Buy,0.89,10.9,1.7,1.48,51.38,-7.36,3.9
+IP,International Paper Company,Consumer Cyclical,Packaging & Containers,30.11,0.05,12.1,615.0,15948980224,50.25,28.42,7.8,Buy,0.96,24.2,-14.3,1.21,78.75,-22.3,-0.4
 IPG,IPG,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-INTU,Intuit,Technology,Software - Application,284.41,1.94,16.2,194.0,74933321728,678.57,252.84,7.4,Buy,0.98,21.9,22.0,4.13,42.29,25.64,62.9
-ISRG,"Intuitive Surgical,",Healthcare,Medical Instruments & Supplies,438.28,0.52,53.0,0.0,151927013376,603.88,328.57,39.8,Buy,1.43,11.6,25.5,9.5,,17.93,-23.6
-IVZ,Invesco Ltd,Financial Services,Asset Management,28.3,1.07,8.8,304.0,12438668288,33.66,21.82,54.7,Buy,1.61,7.1,-1.1,1.23,9.4,-0.58,-1.5
-INVH,Invitation Homes,Real Estate,REIT - Residential,28.29,1.95,24.8,438.0,16361552896,30.893,24.25,60.8,Buy,0.79,2.9,23.9,1.87,99.41,7.4,21.9
-IQV,"IQVIA Holdings,",Healthcare,Diagnostics & Research,276.67,1.6,33.7,0.0,45595217920,284.5,154.5,94.0,Buy,1.17,17.3,8.1,6.85,240.23,21.39,8.8
-IRM,Iron Mountainorporated (Del,Real Estate,REIT - Specialty,115.56,0.43,75.5,344.0,34417672192,134.68,80.72,64.6,Buy,1.22,7.8,5.9,,,,46.4
+INTU,Intuit,Technology,Software - Application,279.48,-1.73,15.9,194.0,73634422784,678.57,252.84,6.3,Buy,0.98,21.9,22.0,4.05,42.29,25.64,62.9
+ISRG,"Intuitive Surgical,",Healthcare,Medical Instruments & Supplies,438.67,0.09,53.0,0.0,152063131648,603.88,328.57,40.0,Buy,1.43,11.6,25.5,9.51,,17.93,-23.6
+IVZ,Invesco Ltd,Financial Services,Asset Management,28.05,-0.9,8.7,304.0,12326588416,33.66,21.82,52.6,Buy,1.61,7.1,-1.1,1.22,9.4,-0.58,-1.5
+INVH,Invitation Homes,Real Estate,REIT - Residential,28.24,-0.18,24.8,438.0,16332635136,30.893,24.25,60.1,Buy,0.79,2.9,23.9,1.86,99.41,7.4,21.9
+IQV,"IQVIA Holdings,",Healthcare,Diagnostics & Research,277.27,0.22,33.7,0.0,45694095360,284.5,154.5,94.4,Buy,1.17,17.3,8.1,6.86,240.23,21.39,8.8
+IRM,Iron Mountainorporated (Del,Real Estate,REIT - Specialty,114.77,-0.68,75.0,344.0,34182383616,134.68,81.74,62.4,Buy,1.22,7.8,5.9,,,,46.4
 JBAL,JBAL,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-JKHY,"Jack Henry & Associates,",Technology,Information Technology Services,158.8,1.83,21.4,154.0,11055452160,193.39,121.04,52.2,Buy,0.5,2.6,20.0,5.27,5.75,24.3,15.7
-J,Jacobs Solutions,Industrials,Engineering & Construction,147.57,1.0,43.8,98.0,17118162944,162.0,105.68,74.4,Buy,0.68,15.8,2.4,5.14,122.02,8.75,51.8
-JBL,Jabil,Technology,Electronic Components,300.94,-0.57,24.5,11.0,30889009152,428.93,213.22,40.7,Buy,1.37,40.2,3.2,24.15,313.1,98.45,187.4
+JKHY,"Jack Henry & Associates,",Technology,Information Technology Services,160.53,1.09,22.1,154.0,11175891968,193.39,121.04,54.6,Buy,0.5,2.6,20.0,5.33,5.75,24.3,15.7
+J,Jacobs Solutions,Industrials,Engineering & Construction,147.77,0.14,44.0,98.0,17141362688,162.0,105.68,74.7,Buy,0.68,15.8,2.4,5.14,122.02,8.75,51.8
+JBL,Jabil,Technology,Electronic Components,298.52,-0.8,24.3,11.0,30641127424,428.93,213.22,39.5,Buy,1.37,40.2,3.2,23.96,313.1,98.45,187.4
 JNPR,JNPR,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-JPM,JP Morgan Chase & Co.,Financial Services,Banks - Diversified,311.5,0.81,13.1,212.0,827222392832,366.5,279.1,37.1,Buy,1.03,190.7,34.6,2.35,,18.01,9.9
+JPM,JP Morgan Chase & Co.,Financial Services,Banks - Diversified,311.29,-0.07,13.1,212.0,826664747008,366.5,279.1,36.8,Buy,1.03,190.7,34.6,2.35,,18.01,9.9
 JNPR,JNPR,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
 K,K,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
 KVUE,Kenvue,Consumer Defensive,Household & Personal Products,19.31,-1.28,21.9,4.35,37109346304,20.13,15.94,80.4,Hold,0.4,15.5,10.9,3.65,82.08,16.25,6.0
-KDP,Keurig Dr Pepper,Consumer Defensive,Beverages - Non-Alcoholic,33.41,0.75,30.1,275.0,47696617472,38.29,24.88,63.6,Buy,0.37,23.1,7.1,1.79,94.97,6.01,21.1
-KEY,KeyCorp,Financial Services,Banks - Regional,18.17,0.66,10.0,451.0,19187152896,24.07,17.16,14.6,Buy,1.07,7.6,28.0,1.21,,11.17,24.4
-KEYS,Keysight Technologies,Technology,Scientific & Technical Instruments,307.63,-1.67,34.6,0.0,52407975936,389.93,203.08,56.0,Buy,1.22,7.2,21.1,7.52,39.66,23.59,112.1
-KMB,Kimberly-Clarkoration,Consumer Defensive,Household & Personal Products,103.35,1.8,19.7,495.0,63423344640,116.82,92.42,44.8,Buy,0.27,16.6,19.9,11.72,211.87,78.38,300.7
-KIM,Kimco Realtyoration (HC),Real Estate,REIT - Retail,25.04,0.76,23.4,447.0,16638795776,26.65,19.97,75.9,Buy,0.91,2.2,34.1,1.64,83.24,7.2,113.7
-KMI,"Kinder Morgan,",Energy,Oil & Gas Midstream,34.06,1.43,21.0,349.0,75875983360,34.81,26.59,90.9,Buy,0.59,18.3,19.6,2.4,101.74,11.43,21.6
-KLAC,KLAoration,Technology,Semiconductor Equipment & Materials,138.6,-1.4,34.4,66.0,180590608384,307.37,121.409,9.2,Buy,1.51,14.5,36.2,27.69,91.86,91.38,38.8
-KHC,The Kraft Heinz Company,Consumer Defensive,Packaged Foods,24.57,2.8,12.1,651.0,29086676992,28.09,21.035,50.1,Hold,0.09,24.8,-14.0,0.81,49.88,-8.95,-11.7
-KR,Kroger Company (The),Consumer Defensive,Grocery Stores,69.17,1.3,14.0,226.0,40318889984,76.58,54.15,67.0,Buy,0.35,150.3,2.0,7.32,449.7,48.89,3.0
-LHX,"L3Harris Technologies,",Industrials,Aerospace & Defense,274.75,0.12,25.6,182.0,51158650880,379.23,232.34,28.9,Buy,0.46,23.3,8.8,2.53,51.8,10.03,33.3
-LH,Labcorp Holdings,Healthcare,Diagnostics & Research,381.27,0.41,31.3,76.0,30959122432,388.81,245.0,94.8,Buy,0.82,14.6,6.9,3.5,77.25,11.44,3.2
-LRCX,Lam Researchoration,Technology,Semiconductor Equipment & Materials,179.05,-1.23,26.7,74.0,223664062464,438.5,170.76,3.1,Buy,2.05,26.1,32.3,16.08,26.86,70.12,76.6
-LW,"Lamb Weston Holdings,",Consumer Defensive,Packaged Foods,50.11,0.5,27.4,303.0,6904178176,57.62,37.62,62.5,Buy,0.48,6.6,3.8,3.82,219.0,14.17,-54.3
-LVS,Las Vegas Sands,Consumer Cyclical,Resorts & Casinos,36.61,3.98,15.3,328.0,21988642816,66.67,33.9,8.3,Buy,0.73,13.6,11.8,,,207.08,-22.0
-LDOS,"Leidos Holdings,",Technology,Information Technology Services,139.63,0.14,12.1,129.0,17034120192,205.0,98.86,38.4,Buy,0.57,17.8,8.0,3.29,125.63,28.27,16.3
-LEN,Lennaroration,Consumer Cyclical,Residential Construction,63.16,-0.25,18.4,317.0,15025778688,124.16,61.26,3.0,Sell,1.38,30.3,2.8,0.69,29.02,3.85,-96.9
-LIN,Linde plc,Basic Materials,Specialty Chemicals,508.25,0.7,33.7,126.0,233329328128,548.2,422.08,68.3,Buy,0.66,36.2,19.3,5.92,65.14,17.72,-10.5
-LYV,"Live Nation Entertainment,",Communication Services,Entertainment,197.5,0.82,104.2,0.0,46550069248,198.03,136.42,99.1,Buy,1.14,27.9,0.5,99.95,510.0,21.01,131.2
-LKQ,LKQoration,Consumer Cyclical,Auto Parts,19.26,1.32,18.9,623.0,4861187072,37.13,16.85,11.9,N/A,0.82,13.5,1.9,0.77,80.37,4.05,-5.1
-LMT,Lockheed Martinoration,Industrials,Aerospace & Defense,624.79,0.68,22.2,230.0,144329392128,692.0,476.54,68.8,Buy,0.1,79.1,8.2,14.28,203.7,80.19,14.7
-L,Loewsoration,Financial Services,Insurance - Property & Casualty,106.36,0.86,14.7,24.0,21508675584,121.01,101.08,26.5,N/A,0.49,18.8,7.9,1.18,46.69,8.21,-38.4
-LOW,"Lowe's Companies,",Consumer Cyclical,Home Improvement Retail,219.4,0.58,18.4,228.0,123093917696,293.06,178.45,35.7,Buy,0.76,92.4,7.3,,,,3.4
-LULU,lululemon athletica inc.,Consumer Cyclical,Apparel Retail,96.18,0.74,8.5,0.0,10379512832,217.22,87.81,6.5,Hold,0.84,10.9,12.0,2.23,46.18,28.26,-32.8
-LYB,LyondellBasell Industries NV,Basic Materials,Specialty Chemicals,47.13,0.71,11.4,586.0,15234418688,83.94,42.61,10.9,Hold,0.37,32.0,4.1,1.35,120.55,12.18,10.0
-MTB,M&T Bankoration,Financial Services,Banks - Regional,192.07,0.81,10.0,375.0,27549452288,255.95,183.48,11.9,Hold,0.65,9.5,31.9,1.1,,10.6,4.6
+KDP,Keurig Dr Pepper,Consumer Defensive,Beverages - Non-Alcoholic,33.52,0.34,30.2,275.0,47860793344,38.29,24.88,64.5,Buy,0.37,23.1,7.1,1.79,94.97,6.01,21.1
+KEY,KeyCorp,Financial Services,Banks - Regional,18.16,-0.03,10.0,451.0,19181873152,24.07,17.16,14.5,Buy,1.07,7.6,28.0,1.21,,11.17,24.4
+KEYS,Keysight Technologies,Technology,Scientific & Technical Instruments,305.32,-0.75,34.3,0.0,52014444544,389.93,203.08,54.7,Buy,1.22,7.2,21.1,7.46,39.66,23.59,112.1
+KMB,Kimberly-Clarkoration,Consumer Defensive,Household & Personal Products,103.7,0.34,19.8,495.0,63638130688,116.82,92.42,46.2,Buy,0.27,16.6,19.9,11.76,211.87,78.38,300.7
+KIM,Kimco Realtyoration (HC),Real Estate,REIT - Retail,25.21,0.68,23.6,447.0,16751824896,26.65,19.97,78.4,Buy,0.91,2.2,34.1,1.65,83.24,7.2,113.7
+KMI,"Kinder Morgan,",Energy,Oil & Gas Midstream,34.04,-0.05,21.0,349.0,75834769408,34.81,26.59,90.7,Buy,0.59,18.3,19.6,2.4,101.74,11.43,21.6
+KLAC,KLAoration,Technology,Semiconductor Equipment & Materials,138.72,0.09,34.9,66.0,180753465344,307.37,121.409,9.3,Buy,1.51,14.5,36.2,27.72,91.86,91.38,38.8
+KHC,The Kraft Heinz Company,Consumer Defensive,Packaged Foods,24.75,0.73,12.2,651.0,29299767296,28.09,21.035,52.7,Hold,0.09,24.8,-14.0,0.81,49.88,-8.95,-11.7
+KR,Kroger Company (The),Consumer Defensive,Grocery Stores,69.94,1.11,14.2,226.0,40767721472,76.58,54.15,70.4,Buy,0.35,150.3,2.0,7.4,449.7,48.89,3.0
+LHX,"L3Harris Technologies,",Industrials,Aerospace & Defense,274.01,-0.27,25.5,182.0,51021332480,379.23,232.34,28.4,Buy,0.46,23.3,8.8,2.52,51.8,10.03,33.3
+LH,Labcorp Holdings,Healthcare,Diagnostics & Research,383.41,0.56,31.4,76.0,31132893184,388.81,245.0,96.2,Buy,0.82,14.6,6.9,3.52,77.25,11.44,3.2
+LRCX,Lam Researchoration,Technology,Semiconductor Equipment & Materials,181.56,1.4,27.1,74.0,226799468544,438.5,170.76,4.0,Buy,2.05,26.1,32.3,16.31,26.86,70.12,76.6
+LW,"Lamb Weston Holdings,",Consumer Defensive,Packaged Foods,50.73,1.23,27.7,303.0,6988913152,57.62,37.62,65.5,Buy,0.48,6.6,3.8,3.87,219.0,14.17,-54.3
+LVS,Las Vegas Sands,Consumer Cyclical,Resorts & Casinos,36.53,-0.22,15.0,328.0,21940592640,66.08,33.9,8.2,Buy,0.73,13.6,11.8,,,207.08,-22.0
+LDOS,"Leidos Holdings,",Technology,Information Technology Services,139.02,-0.44,12.4,129.0,16959703040,205.0,98.86,37.8,Buy,0.57,17.8,8.0,3.28,125.63,28.27,16.3
+LEN,Lennaroration,Consumer Cyclical,Residential Construction,63.85,1.09,12.2,317.0,15189929984,124.16,61.26,4.1,Sell,1.38,30.3,2.8,0.7,29.02,3.85,-96.9
+LIN,Linde plc,Basic Materials,Specialty Chemicals,510.75,0.49,33.9,126.0,234479337472,548.2,422.08,70.3,Buy,0.66,36.2,19.3,5.95,65.14,17.72,-10.5
+LYV,"Live Nation Entertainment,",Communication Services,Entertainment,196.15,-0.68,103.5,0.0,46231875584,198.03,136.42,96.9,Buy,1.14,27.9,0.5,99.27,510.0,21.01,131.2
+LKQ,LKQoration,Consumer Cyclical,Auto Parts,19.2,-0.31,18.8,623.0,4846043136,37.13,16.85,11.6,N/A,0.82,13.5,1.9,0.77,80.37,4.05,-5.1
+LMT,Lockheed Martinoration,Industrials,Aerospace & Defense,625.69,0.14,22.2,230.0,144537288704,692.0,476.54,69.2,Buy,0.1,79.1,8.2,14.3,203.7,80.19,14.7
+L,Loewsoration,Financial Services,Insurance - Property & Casualty,106.61,0.24,14.7,24.0,21559232512,121.01,101.08,27.7,N/A,0.49,18.8,7.9,1.18,46.69,8.21,-38.4
+LOW,"Lowe's Companies,",Consumer Cyclical,Home Improvement Retail,219.46,0.03,18.4,228.0,123127586816,293.06,178.45,35.8,Buy,0.76,92.4,7.3,,,,3.4
+LULU,lululemon athletica inc.,Consumer Cyclical,Apparel Retail,98.05,1.94,8.7,0.0,10581318656,217.22,87.81,7.9,Hold,0.84,10.9,12.0,2.27,46.18,28.26,-32.8
+LYB,LyondellBasell Industries NV,Basic Materials,Specialty Chemicals,47.3,0.36,11.5,586.0,15289369600,83.94,42.61,11.3,Hold,0.37,32.0,4.1,1.36,120.55,12.18,10.0
+MTB,M&T Bankoration,Financial Services,Banks - Regional,192.31,0.12,10.0,375.0,27583875072,255.95,183.48,12.2,Hold,0.65,9.5,31.9,1.1,,10.6,4.6
 MRO,MRO,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-MPC,Marathon Petroleumoration,Energy,Oil & Gas Refining & Marketing,366.14,0.39,7.3,120.0,99693436928,493.98,161.93,61.5,Buy,0.57,175.4,8.3,4.34,115.42,60.46,489.6
+MPC,Marathon Petroleumoration,Energy,Oil & Gas Refining & Marketing,363.64,-0.68,7.2,120.0,99012730880,493.98,161.93,60.7,Buy,0.57,175.4,8.3,4.31,115.42,60.46,489.6
 MKTX,"MarketAxess Holdings,",Financial Services,Capital Markets,167.12,0.0,20.5,187.0,5883405312,195.965,108.75,66.9,Hold,0.79,0.9,33.5,4.61,11.87,21.85,-16.9
-MAR,Marriott International,Consumer Cyclical,Lodging,403.45,1.1,41.3,72.0,103890149376,435.5,308.31,74.8,Buy,1.11,7.6,35.0,,,,13.9
+MAR,Marriott International,Consumer Cyclical,Lodging,404.72,0.31,40.4,72.0,104217182208,435.5,308.31,75.8,Buy,1.11,7.6,35.0,,,,13.9
 MMC,MMC,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-MLM,"Martin Marietta Materials,",Basic Materials,Building Materials,566.03,0.41,42.2,59.0,40255201280,710.97,464.92,41.1,Buy,1.02,7.2,31.9,2.28,75.02,6.02,-42.5
-MAS,Mascooration,Industrials,Building Products & Equipment,77.62,0.58,16.9,165.0,14962738176,88.6,58.16,63.9,Hold,1.17,7.7,12.1,,,,30.0
-MA,Mastercardorporated,Financial Services,Credit Services,685.49,1.8,35.9,58.0,597182513152,685.49,464.52,100.0,Buy,0.75,36.3,46.7,88.53,355.16,231.37,21.7
-MTCH,"Match Group,",Communication Services,Internet Content & Information,43.28,2.0,14.8,185.0,9847475200,46.67,28.81,81.0,N/A,1.43,3.5,20.7,,,,16.9
-MKC,"McCormick & Company,orporat",Consumer Defensive,Packaged Foods,48.09,1.22,8.7,424.0,12939311104,72.41,43.25,16.6,Buy,0.65,7.7,19.4,1.85,66.14,22.62,-57.1
-MCD,McDonald'soration,Consumer Cyclical,Restaurants,287.03,0.77,22.7,269.0,202581393408,341.75,229.2,51.4,Buy,0.4,27.8,32.4,,,,10.4
-MCK,McKessonoration,Healthcare,Medical Distribution,1092.86,0.59,28.2,34.0,126177968128,1121.5,723.68,92.8,Buy,0.26,418.8,1.1,,,,17.0
-MDT,Medtronic plc.,Healthcare,Medical Devices,94.26,0.99,18.2,306.0,115600031744,106.2,73.31,63.7,Buy,0.57,37.9,17.5,2.45,57.62,13.91,105.6
-MRK,"Merck & Company,",Healthcare,Drug Manufacturers - General,138.86,0.71,140.3,253.0,342324019200,156.92,104.43,65.6,Buy,0.14,67.4,3.6,7.63,119.93,5.06,-12.0
-META,"Meta Platforms,",Communication Services,Internet Content & Information,736.89,0.91,25.1,29.0,1883668611072,779.82,520.26,83.5,Buy,1.26,241.6,31.1,6.91,42.16,32.26,264.8
-MET,"MetLife,",Financial Services,Insurance - Life,92.18,0.97,11.9,257.0,57929793536,106.72,67.33,63.1,Buy,0.76,82.6,6.2,2.62,223.77,19.92,200.8
-MTD,"Mettler-Toledo International, I",Healthcare,Diagnostics & Research,1692.52,1.3,36.6,0.0,33664907264,1806.58,1023.05,85.4,Buy,1.15,4.2,22.2,433.53,2605.79,,16.3
-MGM,MGM Resorts International,Consumer Cyclical,Resorts & Casinos,33.26,1.19,12.8,0.0,8415130112,51.59,26.71,26.3,Buy,1.25,17.7,3.9,3.34,880.33,26.93,-0.9
-MCHP,Microchip Technologyorporat,Technology,Semiconductors,67.3,0.68,50.6,270.0,36626251776,105.91,53.42,26.4,Buy,1.9,5.6,15.0,5.52,83.65,12.57,2541.8
-MU,"Micron Technology,",Technology,Semiconductors,760.19,-1.41,6.9,8.0,859512700928,1255.0,278.5,49.3,Buy,2.46,183.2,69.3,4.68,2.58,104.48,795.4
-MSFT,Microsoftoration,Technology,Software - Infrastructure,466.63,1.4,24.4,84.0,3465285206016,559.15,349.2,55.9,Buy,1.06,346.4,41.2,7.37,28.46,34.22,32.3
-MAA,Mid-America Apartment Communiti,Real Estate,REIT - Residential,123.54,1.78,37.4,497.0,14691773440,144.41,111.71,36.2,Hold,0.7,2.2,17.4,2.71,108.0,6.91,-14.9
-MRNA,"Moderna,",Healthcare,Biotechnology,250.86,-0.5,,0.0,101503213568,282.5,29.06,87.5,Hold,1.12,2.5,-110.5,14.82,61.85,-34.5,29.2
-MHK,"Mohawk Industries,",Consumer Cyclical,"Furnishings, Fixtures & Appliances",135.54,0.1,15.9,0.0,7879409152,158.81,92.99,64.6,Buy,1.14,11.2,4.6,0.96,26.6,6.23,55.4
-MOH,Molina Healthcare,Healthcare,Healthcare Plans,228.87,2.89,23.7,0.0,11947014144,244.89,121.06,87.1,Hold,0.73,42.1,-0.1,2.86,95.07,-1.15,-51.5
-TAP,Molson Coors Beverage Company,Consumer Defensive,Beverages - Brewers,36.72,1.05,8.0,523.0,6806184448,54.82,35.52,6.2,Hold,0.45,11.0,8.1,0.67,58.86,7.99,-1.6
-MDLZ,"Mondelez International,",Consumer Defensive,Confectioners,63.89,0.98,20.0,326.0,80874414080,68.92,51.2,71.6,Buy,0.34,39.9,10.2,3.05,83.78,15.48,78.9
-MPWR,"Monolithic Power Systems,",Technology,Semiconductors,1435.27,-0.99,78.7,56.0,69995249664,1714.09,906.33,65.5,N/A,1.68,3.7,23.9,18.76,0.57,24.47,47.3
-MNST,Monster Beverageoration,Consumer Defensive,Beverages - Non-Alcoholic,44.52,0.27,40.5,0.0,87148429312,50.17,35.43,61.7,Buy,0.55,9.6,22.7,8.86,0.92,24.7,8.0
-MCO,Moody'soration,Financial Services,Financial Data & Stock Exchanges,485.5,0.73,29.2,85.0,83711893504,546.88,402.28,57.6,Buy,1.29,8.2,35.3,25.62,223.27,76.74,17.8
-MS,Morgan Stanley,Financial Services,Capital Markets,168.66,0.56,13.4,273.0,263622983680,232.25,152.8,20.0,Buy,1.23,79.8,25.6,2.46,489.76,18.04,8.2
-MOS,Mosaic Company (The),Basic Materials,Agricultural Inputs,22.42,-0.44,18.3,393.0,7127399936,32.25,16.99,35.6,Buy,0.8,11.9,-9.4,0.63,53.37,-9.04,-10.2
-MSI,"Motorola Solutions,",Technology,Communication Equipment,568.7,0.73,45.6,94.0,94025408512,574.52,375.0,97.1,Buy,0.82,12.6,16.5,30.67,345.59,76.98,-8.1
-MSCI,MSCI,Financial Services,Financial Data & Stock Exchanges,654.05,1.63,34.3,125.0,46764572672,681.04,501.08,85.0,Buy,1.17,3.4,40.3,,,,14.4
-NDAQ,"Nasdaq,",Financial Services,Financial Data & Stock Exchanges,115.11,0.76,31.5,104.0,63881760768,117.92,76.55,93.2,Buy,0.94,5.8,36.1,5.36,77.44,17.33,31.5
-NTAP,"NetApp,",Technology,Software - Infrastructure,206.18,1.65,26.3,101.0,40297336832,240.87,93.69,76.4,Buy,1.55,8.0,19.6,24.43,153.14,118.64,50.3
-NFLX,"Netflix,",Communication Services,Entertainment,65.59,1.3,19.0,0.0,269333905408,108.95,56.56,17.2,Buy,1.59,49.7,29.7,9.2,59.86,53.46,47.5
-NEM,Newmontoration,Basic Materials,Gold,108.69,0.83,12.6,96.0,112949911552,135.29,88.75,42.8,Buy,0.57,26.6,34.7,3.18,15.58,27.26,40.7
-NWSA,Newsoration,Communication Services,Entertainment,26.87,0.79,24.0,74.0,14391995392,31.66,22.2,49.4,N/A,1.04,9.2,6.8,1.71,31.83,8.72,46.3
-NWS,Newsoration,Communication Services,Entertainment,30.42,0.93,27.2,66.0,16293431296,35.76,25.49,48.0,N/A,1.04,9.2,6.8,1.93,31.83,8.72,46.3
-NEE,"NextEra Energy,",Utilities,Utilities - Regulated Electric,83.95,0.5,15.0,297.0,176068837376,98.75,74.41,39.2,Buy,0.59,28.8,40.4,2.86,153.25,14.06,93.2
-NKE,"Nike,",Consumer Cyclical,Footwear & Accessories,33.29,0.85,17.4,493.0,49445933056,68.49,31.33,5.3,Hold,1.03,44.5,6.4,3.18,63.57,19.19,-31.1
-NI,NiSource,Utilities,Utilities - Regulated Gas,43.65,1.09,22.4,275.0,20937537536,49.21,38.42,48.5,Buy,0.53,7.0,13.5,2.19,153.1,8.71,34.6
-NDSN,Nordsonoration,Industrials,Specialty Industrial Machinery,326.45,0.59,31.3,115.0,18096791552,340.68,239.25,86.0,Buy,0.98,3.1,19.0,5.47,57.05,18.38,19.9
-NSC,Norfolk Southernoration,Industrials,Railroads,332.45,0.81,27.9,162.0,74673823744,358.6,277.8,67.6,Hold,1.18,13.0,20.7,4.46,102.49,16.84,6.7
-NTRS,Northern Trustoration,Financial Services,Asset Management,156.54,0.51,12.3,225.0,28352180224,195.78,132.77,37.7,Hold,1.2,9.3,26.0,2.27,,18.44,48.5
-NOC,Northrop Grummanoration,Industrials,Aerospace & Defense,582.24,0.63,18.4,170.0,82715631616,774.0,470.06,36.9,Buy,-0.13,43.6,10.4,4.43,93.13,26.07,2.9
-NCLH,Norwegian Cruise Line Holdings ,Consumer Cyclical,Travel Services,18.45,-0.16,10.2,0.0,8473632768,25.13,13.63,41.9,Buy,1.94,10.2,8.2,2.69,508.96,31.18,24.3
-NRG,"NRG Energy,",Utilities,Utilities - Independent Power Producers,109.45,0.61,19.1,174.0,22986827776,189.96,79.65,27.0,Buy,1.19,35.0,3.6,4.97,438.73,34.74,275.4
-NUE,Nucororation,Basic Materials,Steel,275.76,0.61,17.7,84.0,62030606336,287.7,155.14,91.0,Buy,1.82,38.8,9.3,2.72,29.44,17.58,120.5
-NVDA,NVIDIAoration,Technology,Semiconductors,141.83,0.72,15.2,71.0,3403919917056,243.37,118.25,18.8,Buy,2.32,361.8,62.5,12.8,14.52,117.36,107.7
-NVR,"NVR,",Consumer Cyclical,Residential Construction,4857.21,0.59,13.4,0.0,12851147776,8200.0,4741.74,3.3,Hold,0.93,9.4,11.1,3.74,32.17,28.3,-20.4
-NXPI,NXP Semiconductors N.V.,Technology,Semiconductors,267.52,-0.82,21.0,152.0,67429212160,339.95,184.68,53.4,Buy,1.84,13.8,23.4,5.58,88.07,28.67,40.3
-ORLY,"O'Reilly Automotive,",Consumer Cyclical,Auto Parts,89.67,1.15,27.0,0.0,71919706112,102.11,82.59,36.3,Buy,0.53,19.0,14.3,,,,14.1
-OXY,Occidental Petroleumoratio,Energy,Oil & Gas E&P,52.54,1.17,11.5,213.0,52534468608,67.45,39.45,46.7,Buy,0.2,25.0,33.0,1.51,28.8,13.18,149.4
-ODFL,"Old Dominion Freight Line,",Industrials,Trucking,172.2,0.1,30.9,67.0,35480068096,252.03,156.0,16.9,Buy,1.13,5.8,20.1,7.62,0.43,26.01,28.9
-OMC,Omnicom Group,Communication Services,Advertising Agencies,91.25,1.93,92.2,351.0,24897331200,96.6,66.33,82.3,Buy,0.69,24.8,2.8,2.5,107.25,9.94,36.0
-ON,ON Semiconductororation,Technology,Semiconductors,68.99,-0.48,42.1,0.0,26856734720,134.92,53.5,19.0,Buy,2.14,6.4,10.8,3.55,62.1,8.91,26.1
-OKE,"ONEOK,",Energy,Oil & Gas Midstream,94.9,1.78,14.5,451.0,59829747712,99.85,70.41,83.2,Buy,0.77,43.2,9.4,2.57,87.73,15.02,43.0
-ORCL,Oracleoration,Technology,Software - Infrastructure,120.04,1.88,20.5,167.0,376859230208,250.25,92.27,17.6,Buy,1.81,77.8,22.8,4.94,229.9,31.64,-24.8
-OTIS,Otis Worldwideoration,Industrials,Specialty Industrial Machinery,71.34,0.32,17.7,247.0,27159887872,94.565,63.575,25.1,Buy,0.84,15.1,10.3,,,,13.7
-PCAR,PACCAR,Industrials,Farm & Heavy Construction Machinery,107.53,1.18,20.5,130.0,56615120896,139.24,100.07,19.0,Buy,0.93,29.1,9.5,2.7,72.15,13.71,43.6
-PKG,Packagingoration of Americ,Consumer Cyclical,Packaging & Containers,232.89,1.16,28.7,258.0,20749256704,262.59,201.25,51.6,Buy,0.77,9.8,7.4,4.29,91.71,15.21,16.7
-PANW,"Palo Alto Networks,",Technology,Software - Infrastructure,500.95,0.88,878.9,0.0,411279949824,506.91,139.57,98.4,Buy,0.93,12.5,3.7,14.31,9.46,2.44,21.3
-PH,Parker-Hannifinoration,Industrials,Specialty Industrial Machinery,955.7,0.16,32.8,84.0,120510701568,1099.94,815.01,49.4,Buy,1.13,22.4,16.6,7.55,108.76,24.95,10.0
-PAYX,"Paychex,",Technology,Software - Application,112.92,1.91,22.3,422.0,40197316608,127.98,85.45,64.6,Hold,0.78,6.7,27.2,11.01,126.52,48.11,2.4
-PAYC,"Paycom Software,",Technology,Software - Application,245.56,0.45,23.5,61.0,11058742272,275.22,104.9,82.6,Hold,0.75,2.2,23.3,15.13,116.43,42.22,52.6
-PYPL,"PayPal Holdings,",Financial Services,Credit Services,57.17,1.33,10.9,98.0,47488733184,62.73,38.46,77.1,Hold,1.28,34.3,13.8,2.46,73.15,23.82,-3.8
-PNR,Pentair plc.,Industrials,Specialty Industrial Machinery,66.57,1.2,18.1,171.0,10628212736,109.09,51.13,26.6,Buy,0.97,4.0,15.4,2.75,42.47,15.6,-18.8
-PEP,"Pepsico,",Consumer Defensive,Beverages - Non-Alcoholic,141.93,1.6,17.9,417.0,193413840896,171.48,123.47,38.5,Hold,0.3,98.2,11.1,8.68,230.72,52.19,17.4
-PFE,"Pfizer,",Healthcare,Drug Manufacturers - General,26.71,0.98,38.2,644.0,152243093504,31.44,23.62,39.5,Buy,0.31,63.6,6.3,1.71,71.01,4.47,-9.7
-PCG,Pacific Gas & Electric Co.,Utilities,Utilities - Regulated Electric,15.01,1.49,11.1,200.0,33058469888,19.16,11.77,43.8,Buy,0.15,25.8,11.6,1.0,188.02,8.89,-8.9
-PM,Philip Morris International,Consumer Defensive,Tobacco,184.37,1.15,26.9,347.0,287369330688,214.35,151.63,52.2,Buy,0.39,43.1,24.8,,,,-4.8
-PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,252.81,0.42,8.1,210.0,98614190080,299.39,127.16,73.0,Buy,0.72,168.2,7.5,2.87,52.19,39.84,4299.0
-PNW,Pinnacle West Capitalorati,Utilities,Utilities - Regulated Electric,99.77,0.99,18.8,371.0,12092243968,111.16,86.33,54.1,Buy,0.48,5.7,11.6,1.62,225.58,9.09,3.0
+MLM,"Martin Marietta Materials,",Basic Materials,Building Materials,565.66,-0.07,42.2,59.0,40228880384,710.97,464.92,40.9,Buy,1.02,7.2,31.9,2.28,75.02,6.02,-42.5
+MAS,Mascooration,Industrials,Building Products & Equipment,77.16,-0.59,16.7,165.0,14874064896,88.6,58.16,62.4,Hold,1.17,7.7,12.1,,,,30.0
+MA,Mastercardorporated,Financial Services,Credit Services,684.42,-0.16,35.8,58.0,596254720000,686.0,464.52,99.3,Buy,0.75,36.3,46.7,88.39,355.16,231.37,21.7
+MTCH,"Match Group,",Communication Services,Internet Content & Information,43.04,-0.55,14.7,185.0,9792868352,46.67,28.81,79.7,N/A,1.43,3.5,20.7,,,,16.9
+MKC,"McCormick & Company,orporat",Consumer Defensive,Packaged Foods,48.11,1.11,8.7,424.0,12944692224,72.41,43.25,16.7,Buy,0.65,7.7,19.4,1.85,66.14,22.62,-57.1
+MCD,McDonald'soration,Consumer Cyclical,Restaurants,289.33,0.8,22.9,269.0,204204703744,341.75,229.2,53.4,Buy,0.4,27.8,32.4,,,,10.4
+MCK,McKessonoration,Healthcare,Medical Distribution,1097.7,0.44,28.6,34.0,126736777216,1121.5,723.68,94.0,Buy,0.26,418.8,1.1,,,,17.0
+MDT,Medtronic plc.,Healthcare,Medical Devices,94.26,0.0,18.3,306.0,115600031744,106.2,73.31,63.7,Buy,0.57,37.9,17.5,2.45,57.62,13.91,105.6
+MRK,"Merck & Company,",Healthcare,Drug Manufacturers - General,138.31,-0.4,138.3,253.0,340955791360,156.92,104.43,64.5,Buy,0.14,67.4,3.6,7.6,119.93,5.06,-12.0
+META,"Meta Platforms,",Communication Services,Internet Content & Information,728.09,-1.19,24.8,29.0,1861173641216,779.82,520.26,80.1,Buy,1.26,241.6,31.1,6.83,42.16,32.26,264.8
+MET,"MetLife,",Financial Services,Insurance - Life,92.73,0.6,12.1,257.0,58275438592,106.72,67.33,64.5,Buy,0.76,82.6,6.2,2.63,223.77,19.92,200.8
+MTD,"Mettler-Toledo International, I",Healthcare,Diagnostics & Research,1692.68,0.01,36.4,0.0,33668089856,1806.58,1023.05,85.5,Buy,1.15,4.2,22.2,433.58,2605.79,,16.3
+MGM,MGM Resorts International,Consumer Cyclical,Resorts & Casinos,33.01,-0.75,12.7,0.0,8351877632,51.59,26.71,25.3,Buy,1.25,17.7,3.9,3.32,880.33,26.93,-0.9
+MCHP,Microchip Technologyorporat,Technology,Semiconductors,67.12,-0.26,48.6,270.0,36531011584,105.91,53.42,26.1,Buy,1.9,5.6,15.0,5.5,83.65,12.57,2541.8
+MU,"Micron Technology,",Technology,Semiconductors,739.51,-2.7,6.7,8.0,836135026688,1255.0,278.5,47.2,Buy,2.46,183.2,69.3,4.56,2.58,104.48,795.4
+MSFT,Microsoftoration,Technology,Software - Infrastructure,465.12,-0.32,24.3,84.0,3454071472128,559.15,349.2,55.2,Buy,1.06,346.4,41.2,7.34,28.46,34.22,32.3
+MAA,Mid-America Apartment Communiti,Real Estate,REIT - Residential,123.54,-0.0,37.4,497.0,14691284992,144.41,111.71,36.2,Hold,0.7,2.2,17.4,2.71,108.0,6.91,-14.9
+MRNA,"Moderna,",Healthcare,Biotechnology,229.87,-8.37,,0.0,93010214912,282.5,29.06,79.2,Hold,1.12,2.5,-110.5,13.58,61.85,-34.5,29.2
+MHK,"Mohawk Industries,",Consumer Cyclical,"Furnishings, Fixtures & Appliances",135.68,0.1,16.1,0.0,7887547904,158.81,92.99,64.9,N/A,1.14,11.2,4.6,0.96,26.6,6.23,55.4
+MOH,Molina Healthcare,Healthcare,Healthcare Plans,229.84,0.42,23.8,0.0,11997647872,244.89,121.06,87.8,Hold,0.73,42.1,-0.1,2.88,95.07,-1.15,-51.5
+TAP,Molson Coors Beverage Company,Consumer Defensive,Beverages - Brewers,36.77,0.14,8.0,523.0,6815452160,54.82,35.52,6.5,Hold,0.45,11.0,8.1,0.67,58.86,7.99,-1.6
+MDLZ,"Mondelez International,",Consumer Defensive,Confectioners,64.5,0.96,20.2,326.0,81652899840,68.92,51.2,75.1,Buy,0.34,39.9,10.2,3.08,83.78,15.48,78.9
+MPWR,"Monolithic Power Systems,",Technology,Semiconductors,1419.5,-1.1,78.3,56.0,69226176512,1714.09,906.33,63.5,N/A,1.68,3.7,23.9,18.55,0.57,24.47,47.3
+MNST,Monster Beverageoration,Consumer Defensive,Beverages - Non-Alcoholic,44.38,-0.33,40.3,0.0,86864592896,50.17,35.43,60.7,Buy,0.55,9.6,22.7,8.83,0.92,24.7,8.0
+MCO,Moody'soration,Financial Services,Financial Data & Stock Exchanges,487.26,0.36,31.4,85.0,84016218112,546.88,402.28,58.8,Buy,1.29,8.2,35.3,25.71,223.27,76.74,17.8
+MS,Morgan Stanley,Financial Services,Capital Markets,167.63,-0.61,13.3,273.0,262013042688,232.25,152.8,18.7,Buy,1.23,79.8,25.6,2.44,489.76,18.04,8.2
+MOS,Mosaic Company (The),Basic Materials,Agricultural Inputs,21.73,-3.1,19.2,393.0,6906457088,32.25,16.99,31.0,Hold,0.8,11.9,-9.4,0.61,53.37,-9.04,-10.2
+MSI,"Motorola Solutions,",Technology,Communication Equipment,570.87,0.38,45.9,94.0,94384185344,574.52,375.1,98.2,Buy,0.82,12.6,16.5,30.78,345.59,76.98,-8.1
+MSCI,MSCI,Financial Services,Financial Data & Stock Exchanges,653.42,-0.1,34.3,125.0,46719885312,681.04,501.08,84.7,Buy,1.17,3.4,40.3,,,,14.4
+NDAQ,"Nasdaq,",Financial Services,Financial Data & Stock Exchanges,114.83,-0.25,31.4,104.0,63723597824,117.92,76.55,92.5,Buy,0.94,5.8,36.1,5.34,77.44,17.33,31.5
+NTAP,"NetApp,",Technology,Software - Infrastructure,201.02,-2.5,25.6,101.0,39288827904,240.87,93.69,72.9,Buy,1.55,8.0,19.6,23.82,153.14,118.64,50.3
+NFLX,"Netflix,",Communication Services,Entertainment,64.78,-1.24,18.7,0.0,265987276800,108.95,56.56,15.7,Buy,1.59,49.7,29.7,9.08,59.86,53.46,47.5
+NEM,Newmontoration,Basic Materials,Gold,107.42,-1.17,12.5,96.0,111624937472,135.29,88.75,40.1,Buy,0.57,26.6,34.7,3.14,15.58,27.26,40.7
+NWSA,Newsoration,Communication Services,Entertainment,27.05,0.65,24.1,74.0,14485728256,31.66,22.2,51.2,N/A,1.04,9.2,6.8,1.72,31.83,8.72,46.3
+NWS,Newsoration,Communication Services,Entertainment,30.61,0.62,27.3,66.0,16395198464,35.76,25.49,49.9,N/A,1.04,9.2,6.8,1.94,31.83,8.72,46.3
+NEE,"NextEra Energy,",Utilities,Utilities - Regulated Electric,84.31,0.43,15.2,297.0,176823877632,98.75,74.41,40.7,Buy,0.59,28.8,40.4,2.88,153.25,14.06,93.2
+NKE,"Nike,",Consumer Cyclical,Footwear & Accessories,33.42,0.39,18.8,493.0,49639018496,68.49,31.33,5.6,Hold,1.03,44.5,6.4,3.19,63.57,19.19,-31.1
+NI,NiSource,Utilities,Utilities - Regulated Gas,43.72,0.15,22.4,275.0,20968714240,49.21,38.42,49.1,Buy,0.53,7.0,13.5,2.19,153.1,8.71,34.6
+NDSN,Nordsonoration,Industrials,Specialty Industrial Machinery,325.5,-0.29,31.2,115.0,18044127232,340.68,239.25,85.0,Buy,0.98,3.1,19.0,5.46,57.05,18.38,19.9
+NSC,Norfolk Southernoration,Industrials,Railroads,334.53,0.63,28.0,162.0,75141021696,358.6,277.8,70.2,Hold,1.18,13.0,20.7,4.49,102.49,16.84,6.7
+NTRS,Northern Trustoration,Financial Services,Asset Management,157.51,0.62,12.3,225.0,28528771072,195.78,132.77,39.3,Hold,1.2,9.3,26.0,2.29,,18.44,48.5
+NOC,Northrop Grummanoration,Industrials,Aerospace & Defense,583.21,0.17,18.0,170.0,82853437440,774.0,470.06,37.2,Buy,-0.13,43.6,10.4,4.43,93.13,26.07,2.9
+NCLH,Norwegian Cruise Line Holdings ,Consumer Cyclical,Travel Services,17.89,-3.06,9.9,0.0,8214141440,25.13,13.63,37.0,Buy,1.94,10.2,8.2,2.61,508.96,31.18,24.3
+NRG,"NRG Energy,",Utilities,Utilities - Independent Power Producers,108.01,-1.32,18.9,174.0,22684399616,189.96,79.65,25.7,Buy,1.19,35.0,3.6,4.91,438.73,34.74,275.4
+NUE,Nucororation,Basic Materials,Steel,277.74,0.72,17.7,84.0,62474866688,287.7,155.14,92.5,Buy,1.82,38.8,9.3,2.74,29.44,17.58,120.5
+NVDA,NVIDIAoration,Technology,Semiconductors,140.06,-1.25,15.0,71.0,3361440006144,243.37,118.25,17.4,Buy,2.32,361.8,62.5,12.64,14.52,117.36,107.7
+NVR,"NVR,",Consumer Cyclical,Residential Construction,4825.04,-0.66,13.3,0.0,12766032896,8200.0,4741.74,2.4,Hold,0.93,9.4,11.1,3.71,32.17,28.3,-20.4
+NXPI,NXP Semiconductors N.V.,Technology,Semiconductors,267.77,0.09,21.0,152.0,67492225024,339.95,184.68,53.5,Buy,1.84,13.8,23.4,5.58,88.07,28.67,40.3
+ORLY,"O'Reilly Automotive,",Consumer Cyclical,Auto Parts,90.39,0.8,27.7,0.0,72497184768,102.11,82.59,40.0,Buy,0.53,19.0,14.3,,,,14.1
+OXY,Occidental Petroleumoratio,Energy,Oil & Gas E&P,52.95,0.78,11.8,213.0,52944424960,67.45,39.9,47.4,Buy,0.2,25.0,33.0,1.52,28.8,13.18,149.4
+ODFL,"Old Dominion Freight Line,",Industrials,Trucking,172.43,0.13,31.0,67.0,35527454720,252.03,156.0,17.1,N/A,1.13,5.8,20.1,7.63,0.43,26.01,28.9
+OMC,Omnicom Group,Communication Services,Advertising Agencies,91.12,-0.14,92.0,351.0,24861861888,96.6,66.33,81.9,Buy,0.69,24.8,2.8,2.5,107.25,9.94,36.0
+ON,ON Semiconductororation,Technology,Semiconductors,68.0,-1.43,40.2,0.0,26471344128,134.92,53.5,17.8,Buy,2.14,6.4,10.8,3.5,62.1,8.91,26.1
+OKE,"ONEOK,",Energy,Oil & Gas Midstream,95.22,0.34,14.8,451.0,60034392064,99.85,70.41,84.3,Buy,0.77,43.2,9.4,2.57,87.73,15.02,43.0
+ORCL,Oracleoration,Technology,Software - Infrastructure,116.44,-3.0,19.9,167.0,365557219328,250.25,92.27,15.3,Buy,1.81,77.8,22.8,4.79,229.9,31.64,-24.8
+OTIS,Otis Worldwideoration,Industrials,Specialty Industrial Machinery,71.59,0.35,17.8,247.0,27255064576,94.565,63.575,25.9,Buy,0.84,15.1,10.3,,,,13.7
+PCAR,PACCAR,Industrials,Farm & Heavy Construction Machinery,107.49,-0.04,20.5,130.0,56594059264,139.24,100.07,18.9,Buy,0.93,29.1,9.5,2.7,72.15,13.71,43.6
+PKG,Packagingoration of Americ,Consumer Cyclical,Packaging & Containers,231.88,0.21,28.6,258.0,20659271680,262.59,201.25,49.9,Buy,0.77,9.8,7.4,4.27,91.71,15.21,16.7
+PANW,"Palo Alto Networks,",Technology,Software - Infrastructure,499.03,-0.38,875.5,0.0,409705676800,506.91,139.57,97.9,Buy,0.93,12.5,3.7,14.26,9.46,2.44,21.3
+PH,Parker-Hannifinoration,Industrials,Specialty Industrial Machinery,959.15,0.36,32.9,84.0,120946368512,1099.94,815.01,50.6,Buy,1.13,22.4,16.6,7.57,108.76,24.95,10.0
+PAYX,"Paychex,",Technology,Software - Application,114.23,1.16,22.6,422.0,40663650304,127.98,85.45,67.7,Hold,0.78,6.7,27.2,11.14,126.52,48.11,2.4
+PAYC,"Paycom Software,",Technology,Software - Application,249.23,1.49,23.4,61.0,11224015872,275.22,104.9,84.7,Hold,0.75,2.2,23.3,15.35,116.43,42.22,52.6
+PYPL,"PayPal Holdings,",Financial Services,Credit Services,56.88,-0.51,10.9,98.0,47247843328,62.73,38.46,75.9,Hold,1.28,34.3,13.8,2.44,73.15,23.82,-3.8
+PNR,Pentair plc.,Industrials,Specialty Industrial Machinery,66.72,0.22,18.2,171.0,10651362304,109.09,51.13,26.9,Buy,0.97,4.0,15.4,2.76,42.47,15.6,-18.8
+PEP,"Pepsico,",Consumer Defensive,Beverages - Non-Alcoholic,142.41,0.33,17.9,417.0,194061139968,171.48,123.47,39.4,Hold,0.3,98.2,11.1,8.71,230.72,52.19,17.4
+PFE,"Pfizer,",Healthcare,Drug Manufacturers - General,26.73,0.07,38.7,644.0,152357093376,31.44,23.62,39.8,Buy,0.31,63.6,6.3,1.71,71.01,4.47,-9.7
+PCG,Pacific Gas & Electric Co.,Utilities,Utilities - Regulated Electric,14.99,-0.13,11.1,200.0,33014421504,19.16,11.77,43.6,Buy,0.15,25.8,11.6,1.0,188.02,8.89,-8.9
+PM,Philip Morris International,Consumer Defensive,Tobacco,186.31,1.05,27.2,347.0,290393128960,214.35,151.63,55.3,Buy,0.39,43.1,24.8,,,,-4.8
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,253.71,0.36,8.1,210.0,98965258240,299.39,127.16,73.5,Buy,0.72,168.2,7.5,2.88,52.19,39.84,4299.0
+PNW,Pinnacle West Capitalorati,Utilities,Utilities - Regulated Electric,100.5,0.73,18.9,371.0,12180115456,111.16,86.33,57.0,Buy,0.48,5.7,11.6,1.63,225.58,9.09,3.0
 PXD,PXD,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-PNC,"PNC Financial Services Group, I",Financial Services,Banks - Regional,203.0,0.76,10.8,394.0,80545939456,258.96,188.7,20.4,Buy,0.91,24.9,31.7,1.43,,13.1,14.3
-POOL,Pooloration,Industrials,Industrial Distribution,200.71,1.16,18.4,259.0,7169782784,278.17,152.7,38.3,N/A,0.91,5.4,7.3,5.84,123.76,30.38,3.7
-PPG,"PPG Industries,",Basic Materials,Specialty Chemicals,116.98,0.81,16.4,253.0,25840883712,133.43,96.06,56.0,Buy,0.96,16.7,9.4,3.05,86.61,19.49,1.1
-PPL,PPLoration,Utilities,Utilities - Regulated Electric,33.46,0.69,19.2,341.0,25186942976,40.11,31.56,22.2,Buy,0.56,9.7,13.6,1.66,137.69,8.88,13.1
-PFG,Principal Financial Group,Financial Services,Asset Management,99.48,1.59,11.1,342.0,21127211008,121.18,84.95,40.1,Hold,0.88,16.6,11.9,1.79,39.48,16.11,206.3
-PG,Procter & Gamble Company (The),Consumer Defensive,Household & Personal Products,176.49,0.78,26.6,247.0,409065553920,178.24,137.62,95.7,Buy,0.33,87.9,18.2,7.53,70.34,29.61,0.8
-PGR,Progressiveoration (The),Financial Services,Insurance - Property & Casualty,230.46,1.31,11.6,603.0,133044551680,241.02,189.2,79.6,Hold,0.21,91.7,12.7,3.87,24.33,33.24,-1.8
-PRU,"Prudential Financial,",Financial Services,Insurance - Life,111.3,1.14,10.1,503.0,38175899648,128.78,91.89,52.6,Hold,0.8,61.8,6.3,1.3,175.9,11.85,-1.2
-PEG,Public Service Enterprise Group,Utilities,Utilities - Regulated Electric,75.58,0.75,21.1,355.0,37677797376,87.63,66.15,43.9,Buy,0.48,12.3,14.3,2.17,148.4,10.28,-39.1
-PTC,PTC,Technology,Software - Application,196.94,0.26,22.1,0.0,21471518720,197.15,108.5,99.8,Hold,0.9,2.7,37.8,6.27,52.66,28.55,-50.0
-PSA,Public Storage,Real Estate,REIT - Industrial,327.18,0.45,34.4,367.0,61131440128,345.89,256.54,79.1,Hold,0.85,5.0,37.7,6.25,80.11,15.6,-35.4
-PHM,"PulteGroup,",Consumer Cyclical,Residential Construction,113.93,0.77,12.7,95.0,20973002752,144.5,107.16,18.1,Buy,1.16,16.0,11.2,1.61,18.43,13.86,-14.5
-QRVO,"Qorvo,",Technology,Semiconductors,114.17,0.0,26.5,0.0,10071849984,121.09,74.92,85.0,Hold,1.42,3.6,11.0,2.9,44.62,11.56,255.6
-PWR,"Quanta Services,",Industrials,Engineering & Construction,667.85,0.45,60.4,8.0,100629733376,788.75,408.36,68.2,Buy,1.29,37.3,4.5,9.55,70.72,18.02,103.1
-QCOM,QUALCOMMorporated,Technology,Semiconductors,164.86,0.41,13.0,223.0,176400203776,259.92,121.99,31.1,Hold,1.73,43.1,31.6,5.81,52.6,52.81,-8.4
-DGX,Quest Diagnosticsorporated,Healthcare,Diagnostics & Research,271.21,0.27,27.0,127.0,29838272512,274.88,171.18,96.5,Buy,0.53,11.8,9.5,3.91,79.65,15.32,28.7
-RL,Ralph Laurenoration,Consumer Cyclical,Apparel Manufacturing,380.82,0.46,21.9,105.0,22507112448,421.6,317.23,60.9,Buy,1.29,8.5,12.6,8.24,110.0,40.36,46.7
-RJF,"Raymond James Financial,",Financial Services,Asset Management,154.88,0.75,13.0,155.0,29601933312,182.73,138.82,36.6,Buy,0.92,15.8,15.0,2.27,46.31,18.42,15.1
-RTX,RTXoration,Industrials,Aerospace & Defense,211.38,0.95,34.4,138.0,285244751872,226.88,170.78,72.4,Buy,0.29,96.0,8.8,4.12,54.76,12.85,34.0
-O,Realtyomeoration,Real Estate,REIT - Retail,59.93,1.4,41.3,550.0,57153974272,67.94,53.15,45.8,Hold,0.62,6.2,21.8,1.44,75.24,3.48,23.8
-REG,Regency Centersoration,Real Estate,REIT - Retail,73.57,0.85,26.4,435.0,13754887168,83.66,67.35,38.1,Buy,0.81,1.7,30.6,2.04,72.25,7.67,-29.3
-REGN,"Regeneron Pharmaceuticals,",Healthcare,Biotechnology,1049.51,0.59,23.2,36.0,108569559040,1068.0,591.52,96.1,Buy,0.08,16.9,28.5,3.14,8.08,14.95,35.5
-RF,Regions Financialoration,Financial Services,Banks - Regional,24.55,0.86,9.6,489.0,20839202816,32.47,23.17,14.8,Hold,1.02,7.3,31.3,1.27,,12.38,16.4
-RSG,"Republic Services,",Industrials,Waste Management,248.44,0.82,34.4,108.0,75684675584,256.79,196.41,86.2,Buy,0.31,17.2,12.9,6.19,116.61,18.48,9.7
-RMD,ResMed,Healthcare,Medical Instruments & Supplies,243.21,0.58,22.2,109.0,34209208320,277.67,180.27,64.6,Buy,0.74,5.7,27.8,5.75,10.27,26.4,23.2
-RVTY,"Revvity,",Healthcare,Diagnostics & Research,158.55,0.46,70.5,18.0,17700325376,171.74,81.22,85.4,Buy,1.08,2.9,8.6,2.43,38.03,3.45,37.8
-ROK,"Rockwell Automation,",Industrials,Specialty Industrial Machinery,404.33,0.36,32.2,143.0,44378722304,497.36,347.53,37.9,Buy,1.53,9.0,15.7,12.51,102.39,38.73,152.0
-ROL,"Rollins,",Consumer Cyclical,Personal Services,38.67,0.97,35.5,207.0,18486009856,66.14,29.29,25.5,Buy,0.68,4.0,13.2,13.29,80.96,36.0,-2.3
-ROP,"Roper Technologies,",Technology,Software - Application,452.13,1.23,17.9,88.0,44777340928,507.24,305.96,72.6,Buy,0.64,8.4,30.7,2.33,50.7,13.23,32.6
-ROST,"Ross Stores,",Consumer Cyclical,Apparel Retail,193.74,-1.23,22.8,92.0,61617426432,257.0,179.02,18.9,Buy,0.86,25.2,10.9,8.91,71.07,43.01,20.9
-RCL,Royal Caribbean Cruises Ltd.,Consumer Cyclical,Travel Services,309.44,0.43,18.4,194.0,82766200832,356.39,222.22,65.0,Buy,1.84,19.1,23.8,7.07,194.49,41.29,12.4
-SPGI,S&P Global,Financial Services,Financial Data & Stock Exchanges,470.15,0.3,28.1,83.0,136296480768,522.46924,361.03122,67.6,Buy,1.02,16.3,30.6,6.92,53.95,17.88,10.1
-CRM,"Salesforce,",Technology,Software - Application,156.67,1.87,14.0,112.0,124709314560,269.11,146.32,8.4,Buy,1.27,45.3,21.2,3.04,103.17,19.03,12.8
-SBAC,SBA Communicationsoration,Real Estate,REIT - Specialty,192.57,1.86,20.8,260.0,20109699072,224.46,156.6,53.0,Buy,0.97,2.9,34.5,,,,-0.5
-SLB,SLB Limited,Energy,Oil & Gas Equipment & Services,47.03,1.4,22.1,251.0,69417672704,60.46,37.54,41.4,Buy,0.81,36.9,8.4,2.66,47.08,11.66,-2.0
-STX,Seagate Technology Holdings PLC,Technology,Computer Hardware,601.03,-0.84,31.5,51.0,137973121024,1145.0,274.27,37.5,Buy,2.23,13.8,31.9,39.98,77.38,259.35,212.3
-SRE,DBA Sempra,Utilities,Utilities - Diversified,79.34,0.72,17.0,331.0,51897847808,101.04,75.97,13.4,Buy,0.57,13.6,22.5,1.56,84.83,8.73,1036.3
-NOW,"ServiceNow,",Technology,Software - Application,80.26,2.79,57.7,0.0,83303219200,159.5,74.24,7.1,Buy,1.02,15.4,9.4,6.36,64.26,11.85,-44.2
-SHW,Sherwin-Williams Company (The),Basic Materials,Specialty Chemicals,346.83,0.74,31.9,92.0,83789987840,377.77,289.86,64.8,Buy,1.01,24.9,10.7,20.95,372.16,63.7,0.9
-SPG,"Simon Property Group,",Real Estate,REIT - Retail,223.62,0.56,16.1,411.0,84647813120,238.5,177.88,75.5,Buy,1.27,7.2,63.1,17.83,540.11,125.2,-17.1
-SWKS,"Skyworks Solutions,",Technology,Semiconductors,78.44,0.41,68.8,0.0,18421997568,93.24,51.93,64.2,Hold,1.48,4.0,4.3,2.05,46.38,3.0,-84.1
-SJM,The J.M. Smucker Company,Consumer Defensive,Packaged Foods,129.93,1.71,59.1,345.0,13896187904,138.68,88.25,82.6,Buy,0.25,9.1,2.6,2.35,117.18,3.96,2.7
-SNA,Snap-Onorporated,Industrials,Tools & Accessories,352.31,0.67,18.2,286.0,18172583936,423.02,328.86,24.9,N/A,0.74,5.3,19.2,2.98,21.38,17.32,-7.6
-SOLV,Solventumoration,Healthcare,Medical Instruments & Supplies,90.23,1.64,101.4,0.0,15335211008,94.16,62.38,87.6,Buy,0.66,8.2,1.9,3.19,110.18,3.19,-7.0
-SO,Southern Company (The),Utilities,Utilities - Regulated Electric,94.38,1.02,21.5,322.0,109882949632,99.58,81.69,70.9,Hold,0.28,31.2,16.0,2.61,168.49,11.9,14.3
-LUV,Southwest Airlines Company,Industrials,Airlines,43.65,1.49,21.3,165.0,21371144192,55.11,35.73,40.9,Buy,1.17,31.5,3.3,2.92,93.75,13.94,450.0
-SWK,"Stanley Black & Decker,",Industrials,Tools & Accessories,102.17,0.84,18.3,329.0,15192293376,122.68,65.76,64.0,Hold,1.12,15.2,5.5,1.72,58.25,9.44,438.8
-SBUX,Starbucksoration,Consumer Cyclical,Restaurants,106.66,1.2,47.2,236.0,121603063808,112.12,83.02,81.2,Buy,0.98,37.9,6.7,,,,405.3
-STT,State Streetoration,Financial Services,Asset Management,158.82,0.83,13.0,232.0,43211436032,195.93,116.15,53.5,Buy,1.37,15.5,23.8,1.76,,13.08,32.7
-STLD,"Steel Dynamics,",Basic Materials,Steel,222.76,0.17,16.5,95.0,31680366592,288.74,162.16,47.9,Buy,1.48,22.2,8.8,3.22,45.12,20.81,92.0
-STE,STERIS plc (Ireland),Healthcare,Medical Devices,252.4,0.76,29.9,109.0,24509812736,269.44,195.14,77.1,Buy,0.8,6.2,13.4,3.38,28.19,11.61,12.9
-SYK,Strykeroration,Healthcare,Medical Devices,298.98,1.2,31.8,123.0,113819000832,389.33,267.0,26.1,Buy,0.72,26.3,13.8,4.85,65.79,16.02,-11.7
-SMCI,"Super Micro Computer,",Technology,Computer Hardware,27.68,1.02,6.0,0.0,18247413760,51.4,19.48,25.7,Hold,2.27,54.0,6.8,1.54,57.12,32.37,581.3
-SYF,Synchrony Financial,Financial Services,Credit Services,64.11,0.98,6.7,212.0,19964166144,88.77,58.81,17.7,Buy,1.41,9.8,34.1,1.34,,19.83,-6.3
-SNPS,"Synopsys,",Technology,Software - Infrastructure,425.73,0.79,103.6,0.0,81011638272,539.48,362.55,35.7,Buy,1.2,9.8,8.1,2.65,35.36,2.68,-64.9
-SYY,Sysco Holdingsoration,Consumer Defensive,Food Distribution,78.58,0.37,20.9,280.0,38682636288,91.85,68.19,43.9,Buy,0.65,85.1,2.1,9.56,382.58,58.74,10.1
-TMUS,"T-Mobile US,",Communication Services,Telecom Services,172.89,2.01,16.7,271.0,183137632256,224.75,143.75,36.0,Buy,0.35,93.8,12.0,3.26,211.32,19.35,33.6
-TROW,"T. Rowe Price Group,",Financial Services,Asset Management,95.12,1.22,9.6,547.0,20291563520,122.0,85.22,26.9,Hold,1.42,7.7,28.4,1.78,6.67,18.2,-2.8
-TTWO,"Take-Two Interactive Software, ",Communication Services,Electronic Gaming & Multimedia,211.25,-0.02,20.3,0.0,39548850176,265.94,183.86,33.4,Buy,0.82,6.4,-3.8,10.76,79.25,-6.77,-15.6
-TPR,"Tapestry,",Consumer Cyclical,Luxury Goods,129.87,5.79,16.7,142.0,25521596416,164.8,109.13,37.3,Buy,1.41,8.2,19.7,74.68,1236.63,433.81,37.5
-TRGP,"Targa Resources,",Energy,Oil & Gas Midstream,316.52,1.72,28.0,158.0,67882274816,318.2,173.57,98.8,Buy,0.77,18.2,13.5,17.79,501.05,73.42,38.2
-TGT,Targetoration,Consumer Defensive,Discount Stores,157.95,-1.52,14.7,294.0,71510622208,180.86,96.54,72.8,Hold,0.88,109.5,4.5,3.89,104.36,29.02,75.5
-TEL,TE Connectivity plc,Technology,Electronic Components,220.36,1.02,20.0,142.0,63176134656,252.56,190.27,48.3,Buy,1.14,19.9,16.4,4.67,45.81,24.61,39.1
-TDY,Teledyne Technologiesorpora,Technology,Scientific & Technical Instruments,667.25,-0.4,30.6,0.0,30717798400,697.67,510.7,83.7,Buy,0.87,6.5,15.8,2.77,18.21,9.47,25.2
-TFX,Teleflexorporated,Healthcare,Medical Instruments & Supplies,164.58,0.07,81.1,83.0,6527450112,170.8,100.18,91.2,Buy,0.75,2.3,13.5,1.91,49.19,2.4,0.1
-TER,"Teradyne,",Technology,Semiconductor Equipment & Materials,220.35,-2.67,25.3,24.0,34402091008,487.91,190.91,9.9,Buy,1.78,5.0,27.5,9.33,3.67,42.72,189.3
-TSLA,"Tesla,",Consumer Cyclical,Auto Manufacturers,393.52,-0.13,437.2,0.0,1555489226752,489.09,297.38,50.1,Buy,1.71,103.6,3.1,17.42,18.3,3.84,-43.6
-TXN,Texas Instrumentsorporated,Technology,Semiconductors,293.69,-0.0,38.1,207.0,268365201408,334.03,173.44,74.9,Buy,1.39,20.8,34.3,13.99,70.65,39.72,77.0
-TXT,Textron,Industrials,Aerospace & Defense,82.41,0.02,14.8,10.0,13960253440,101.57,71.87,35.5,Buy,0.88,15.4,6.3,1.72,51.86,12.48,19.1
-TMO,Thermo Fisher Scientific,Healthcare,Diagnostics & Research,728.27,1.18,38.4,26.0,269835599872,728.27,435.27,100.0,Buy,0.84,47.4,14.9,4.93,75.36,13.38,8.7
-TJX,"TJX Companies, (The)",Consumer Cyclical,Apparel Retail,139.58,0.46,25.3,138.0,152720490496,170.0,122.78,35.6,Buy,0.59,63.2,9.8,14.23,125.01,61.4,8.6
-TSCO,Tractor Supply Company,Consumer Cyclical,Specialty Retail,36.53,3.31,19.6,263.0,18943496192,56.28,28.36,29.3,Buy,0.43,15.9,6.1,7.13,252.59,37.35,-12.1
-TT,Trane Technologies plc,Industrials,Building Products & Equipment,397.33,-0.04,27.8,106.0,86973685760,505.87,348.06,31.2,Buy,1.18,23.2,13.6,9.56,46.18,36.94,25.4
-TDG,Transdigm Grouporporated,Industrials,Aerospace & Defense,1298.29,0.47,36.6,0.0,70873440256,1463.03,1071.25,58.0,Buy,0.93,10.6,20.0,,,,33.6
-TRV,"The Travelers Companies,",Financial Services,Insurance - Property & Casualty,385.98,0.74,10.2,130.0,79105196032,418.0,268.0,78.7,Hold,0.39,48.9,17.0,2.73,33.84,27.5,9.7
-TRMB,Trimble,Technology,Scientific & Technical Instruments,58.29,3.31,14.5,0.0,13362575360,81.95,47.92,30.5,Buy,1.36,3.8,-4.1,2.69,30.82,-2.92,-45.7
-TFC,Truist Financialoration,Financial Services,Banks - Regional,42.85,0.97,11.0,485.0,51355230208,56.2,39.75,18.8,Hold,0.87,18.3,28.4,0.92,,8.16,-46.2
-TYL,"Tyler Technologies,",Technology,Software - Application,409.25,1.02,51.1,0.0,16271585280,464.38,270.71,71.5,Buy,0.7,2.5,13.5,5.84,52.16,10.49,20.7
-TSN,"Tyson Foods,",Consumer Defensive,Farm Products,63.68,0.92,49.8,327.0,21986764800,69.48,49.96,70.3,Buy,0.34,56.4,0.8,1.25,49.12,2.63,5.2
-USB,U.S. Bancorp,Financial Services,Banks - Regional,53.56,1.08,10.4,403.0,83457662976,66.08,50.09,21.7,Buy,1.02,27.9,30.0,1.4,,12.84,10.2
-UBER,"Uber Technologies,",Technology,Software - Application,61.67,0.74,37.2,0.0,125923852288,88.24,56.13,17.3,Buy,1.29,56.5,6.1,4.55,61.24,12.33,-92.0
-UDR,"UDR,",Real Estate,REIT - Residential,38.71,1.95,18.3,450.0,14051295232,42.0,33.1,63.0,Buy,0.68,1.8,39.9,4.03,151.14,18.46,462.6
-ULTA,"Ulta Beauty,",Consumer Cyclical,Specialty Retail,612.46,-0.09,21.7,0.0,25714843648,714.97,443.6,62.2,Buy,0.83,13.2,9.3,10.2,116.99,47.67,14.8
-UNP,Union Pacificoration,Industrials,Railroads,290.1,0.42,22.6,196.0,172392054784,315.99,219.98,73.0,Buy,0.84,26.4,28.9,7.83,141.3,38.75,15.9
-UAL,"United Airlines Holdings,",Industrials,Airlines,108.29,0.92,9.9,0.0,35182813184,138.77,84.64,43.7,Buy,1.35,65.6,5.5,1.98,193.16,22.31,8.3
-UPS,"United Parcel Service,",Industrials,Integrated Freight & Logistics,115.13,1.01,22.0,570.0,98029666304,122.41,91.56,76.4,Buy,0.92,91.4,4.8,6.53,203.12,28.64,-11.6
-URI,"United Rentals,",Industrials,Rental & Leasing Services,1139.31,0.7,25.1,69.0,70542188544,1202.12,701.59,87.5,Buy,1.82,17.5,16.3,7.28,163.66,30.56,35.4
-UNH,UnitedHealth Grouporporated,Healthcare,Healthcare Plans,350.35,1.17,20.0,265.0,313921536000,461.62,255.97,45.9,Buy,0.56,450.1,3.5,3.2,70.43,15.77,76.1
-UHS,"Universal Health Services,",Healthcare,Medical Care Facilities,198.05,1.31,8.6,40.0,11418001408,243.86,140.08,55.9,Buy,1.08,18.4,8.0,1.5,79.78,19.74,-10.9
-VLO,Valero Energyoration,Energy,Oil & Gas Refining & Marketing,365.52,-0.48,8.3,131.0,101937831936,461.52,160.97,68.1,Buy,0.61,146.5,8.8,3.64,35.39,46.87,576.8
-VTR,"Ventas,",Real Estate,REIT - Healthcare Facilities,93.13,1.5,179.1,223.0,49249005568,101.6,73.82,69.5,Buy,0.75,6.7,3.9,3.12,77.46,1.86,-9.1
-VLTO,Veralto,Industrials,Pollution & Treatment Controls,117.65,1.14,29.3,51.0,28605636608,122.0,80.03,89.6,Buy,0.57,5.8,17.3,8.86,96.69,32.96,8.4
-V,Visa,Financial Services,Credit Services,447.41,1.51,36.3,70.0,834106097664,447.54,293.89,99.9,Buy,0.77,45.9,51.2,23.34,63.57,63.51,21.9
-VST,Vistra,Utilities,Utilities - Independent Power Producers,148.74,0.55,20.1,62.0,50481569792,182.56,110.89,52.8,Buy,1.4,20.6,13.1,13.0,336.81,46.33,84.6
-VFC,V.F.oration,Consumer Cyclical,Apparel Manufacturing,17.83,1.19,19.8,202.0,7018584576,22.41,12.46,54.0,Buy,1.45,9.4,3.9,3.45,245.95,21.06,47.9
-VICI,VICI Properties,Real Estate,REIT - Diversified,24.09,1.35,11.2,764.0,26525151232,30.485,22.425,20.7,Buy,0.64,4.2,56.5,0.91,60.55,8.28,-56.3
-VRSN,"VeriSign,",Technology,Software - Infrastructure,342.37,1.28,36.3,95.0,30710589440,343.88,208.86,98.9,Buy,0.65,1.7,49.1,,,,3.5
-VRSK,"Verisk Analytics,",Industrials,Consulting Services,215.45,1.4,32.6,93.0,27639308288,226.39,155.94,84.5,Buy,0.65,3.2,27.7,,,,5.4
-VZ,Verizon Communications,Communication Services,Telecom Services,51.29,0.85,13.1,552.0,212576452608,51.68,38.68,97.0,Buy,0.24,139.4,11.8,2.01,182.02,15.79,6.8
-VRTX,Vertex Pharmaceuticalsorpor,Healthcare,Biotechnology,525.41,0.59,34.2,0.0,133211226112,571.75,412.27,70.9,Buy,0.31,13.0,30.7,6.37,30.99,20.8,-39.0
-VTRS,Viatris,Healthcare,Drug Manufacturers - Specialty & Generic,19.58,0.31,6.9,245.0,22447585280,21.2,12.19,82.0,Buy,0.84,14.7,-4.1,1.64,99.22,-4.21,-0.3
-VICI,VICI Properties,Real Estate,REIT - Diversified,24.09,1.35,11.2,764.0,26525151232,30.485,22.425,20.7,Buy,0.64,4.2,56.5,0.91,60.55,8.28,-56.3
-VMC,Vulcan Materials Company (Holdi,Basic Materials,Building Materials,286.24,0.98,33.9,73.0,36737306624,331.09,237.03,52.3,Buy,0.97,8.0,13.8,4.37,63.13,12.88,-0.7
-WRB,W.R. Berkleyoration,Financial Services,Insurance - Property & Casualty,74.86,1.19,15.8,53.0,27811672064,79.78,62.87,70.9,Hold,0.2,14.9,12.5,3.03,32.22,19.26,-10.9
-GWW,"W.W. Grainger,",Industrials,Industrial Distribution,1433.16,0.48,31.5,70.0,67092164608,1521.41,996.28,83.2,Hold,0.93,19.4,11.2,15.48,64.75,52.33,102.9
-WAB,Westinghouse Air Brake Technolo,Industrials,Railroads,290.83,0.46,36.1,43.0,48801964032,307.96,213.11,81.9,Buy,0.91,12.2,11.2,4.31,59.61,12.24,33.7
+PNC,"PNC Financial Services Group, I",Financial Services,Banks - Regional,203.37,0.18,10.8,394.0,80690765824,258.96,188.7,20.9,Buy,0.91,24.9,31.7,1.43,,13.1,14.3
+POOL,Pooloration,Industrials,Industrial Distribution,198.96,-0.87,18.3,259.0,7107269120,278.17,152.7,36.9,N/A,0.91,5.4,7.3,5.79,123.76,30.38,3.7
+PPG,"PPG Industries,",Basic Materials,Specialty Chemicals,117.66,0.58,16.4,253.0,25991094272,133.43,96.06,57.8,Buy,0.96,16.7,9.4,3.06,86.61,19.49,1.1
+PPL,PPLoration,Utilities,Utilities - Regulated Electric,33.52,0.18,19.3,341.0,25232107520,40.11,31.56,22.9,Buy,0.56,9.7,13.6,1.66,137.69,8.88,13.1
+PFG,Principal Financial Group,Financial Services,Asset Management,99.51,0.03,11.1,342.0,21133582336,121.18,84.95,40.2,Hold,0.88,16.6,11.9,1.79,39.48,16.11,206.3
+PG,Procter & Gamble Company (The),Consumer Defensive,Household & Personal Products,176.01,-0.27,26.5,247.0,407952982016,178.24,137.62,94.5,Buy,0.33,87.9,18.2,7.51,70.34,29.61,0.8
+PGR,Progressiveoration (The),Financial Services,Insurance - Property & Casualty,231.64,0.51,11.7,603.0,133725765632,241.02,189.2,81.9,Hold,0.21,91.7,12.7,3.89,24.33,33.24,-1.8
+PRU,"Prudential Financial,",Financial Services,Insurance - Life,112.01,0.64,10.2,503.0,38419431424,128.78,91.89,54.5,Hold,0.8,61.8,6.3,1.3,175.9,11.85,-1.2
+PEG,Public Service Enterprise Group,Utilities,Utilities - Regulated Electric,75.85,0.36,21.4,355.0,37812396032,87.63,66.15,45.2,Buy,0.48,12.3,14.3,2.18,148.4,10.28,-39.1
+PTC,PTC,Technology,Software - Application,196.82,-0.06,22.0,0.0,21458436096,197.15,108.5,99.6,Hold,0.9,2.7,37.8,6.27,52.66,28.55,-50.0
+PSA,Public Storage,Real Estate,REIT - Industrial,327.52,0.1,34.4,367.0,61194964992,345.89,256.54,79.4,Hold,0.85,5.0,37.7,6.26,80.11,15.6,-35.4
+PHM,"PulteGroup,",Consumer Cyclical,Residential Construction,113.45,-0.42,12.1,95.0,20885563392,144.5,107.16,16.9,Buy,1.16,16.0,11.2,1.6,18.43,13.86,-14.5
+QRVO,"Qorvo,",Technology,Semiconductors,114.17,0.0,26.5,0.0,10072263680,121.09,74.92,85.0,Hold,1.42,3.6,11.0,2.9,44.62,11.56,255.6
+PWR,"Quanta Services,",Industrials,Engineering & Construction,667.98,0.02,60.5,8.0,100648566784,788.75,408.36,68.2,Buy,1.29,37.3,4.5,9.55,70.72,18.02,103.1
+QCOM,QUALCOMMorporated,Technology,Semiconductors,162.12,-1.66,12.8,223.0,173468729344,259.92,121.99,29.1,Hold,1.73,43.1,31.6,5.72,52.6,52.81,-8.4
+DGX,Quest Diagnosticsorporated,Healthcare,Diagnostics & Research,272.66,0.53,27.2,127.0,29997801472,274.88,171.18,97.9,Buy,0.53,11.8,9.5,3.93,79.65,15.32,28.7
+RL,Ralph Laurenoration,Consumer Cyclical,Apparel Manufacturing,383.94,0.82,22.0,105.0,22691510272,421.6,317.23,63.9,Buy,1.29,8.5,12.6,8.31,110.0,40.36,46.7
+RJF,"Raymond James Financial,",Financial Services,Asset Management,154.81,-0.05,13.0,155.0,29588551680,182.73,138.82,36.4,Buy,0.92,15.8,15.0,2.26,46.31,18.42,15.1
+RTX,RTXoration,Industrials,Aerospace & Defense,211.0,-0.18,34.3,138.0,284731932672,226.88,170.78,71.7,Buy,0.29,96.0,8.8,4.11,54.76,12.85,34.0
+O,Realtyomeoration,Real Estate,REIT - Retail,60.31,0.63,41.3,550.0,57516654592,67.94,53.15,48.4,Hold,0.62,6.2,21.8,1.45,75.24,3.48,23.8
+REG,Regency Centersoration,Real Estate,REIT - Retail,73.81,0.32,26.5,435.0,13798823936,83.66,67.35,39.6,Buy,0.81,1.7,30.6,2.04,72.25,7.67,-29.3
+REGN,"Regeneron Pharmaceuticals,",Healthcare,Biotechnology,1047.71,-0.17,23.2,36.0,108383870976,1068.0,591.52,95.7,Buy,0.08,16.9,28.5,3.14,8.08,14.95,35.5
+RF,Regions Financialoration,Financial Services,Banks - Regional,24.64,0.35,9.7,489.0,20911355904,32.47,23.17,15.8,Hold,1.02,7.3,31.3,1.27,,12.38,16.4
+RSG,"Republic Services,",Industrials,Waste Management,251.37,1.18,34.8,108.0,76577267712,256.79,196.41,91.0,Buy,0.31,17.2,12.9,6.26,116.61,18.48,9.7
+RMD,ResMed,Healthcare,Medical Instruments & Supplies,242.76,-0.19,22.1,109.0,34145910784,277.67,180.27,64.2,Buy,0.74,5.7,27.8,5.74,10.27,26.4,23.2
+RVTY,"Revvity,",Healthcare,Diagnostics & Research,158.37,-0.11,70.4,18.0,17680230400,171.74,81.22,85.2,Buy,1.08,2.9,8.6,2.43,38.03,3.45,37.8
+ROK,"Rockwell Automation,",Industrials,Specialty Industrial Machinery,405.33,0.25,32.3,143.0,44489031680,497.36,347.53,38.6,Buy,1.53,9.0,15.7,12.54,102.39,38.73,152.0
+ROL,"Rollins,",Consumer Cyclical,Personal Services,38.88,0.56,35.7,207.0,18588790784,66.14,29.29,26.0,Buy,0.68,4.0,13.2,13.37,80.96,36.0,-2.3
+ROP,"Roper Technologies,",Technology,Software - Application,455.74,0.8,18.0,88.0,45134864384,507.24,305.96,74.4,Buy,0.64,8.4,30.7,2.35,50.7,13.23,32.6
+ROST,"Ross Stores,",Consumer Cyclical,Apparel Retail,195.32,0.82,22.6,92.0,62119931904,257.0,179.02,20.9,Buy,0.86,25.2,10.9,8.98,71.07,43.01,20.9
+RCL,Royal Caribbean Cruises Ltd.,Consumer Cyclical,Travel Services,302.81,-2.14,17.9,194.0,80992870400,356.39,222.22,60.1,Buy,1.84,19.1,23.8,6.91,194.49,41.29,12.4
+SPGI,S&P Global,Financial Services,Financial Data & Stock Exchanges,471.44,0.27,28.2,83.0,136670453760,522.46924,361.03122,68.4,Buy,1.02,16.3,30.6,6.93,53.95,17.88,10.1
+CRM,"Salesforce,",Technology,Software - Application,155.16,-0.96,13.8,112.0,123507359744,269.11,146.32,7.2,Buy,1.27,45.3,21.2,3.02,103.17,19.03,12.8
+SBAC,SBA Communicationsoration,Real Estate,REIT - Specialty,193.29,0.38,20.9,260.0,20185147392,224.46,156.6,54.1,N/A,0.97,2.9,34.5,,,,-0.5
+SLB,SLB Limited,Energy,Oil & Gas Equipment & Services,47.43,0.84,23.0,251.0,70000844800,60.46,37.69,42.8,Buy,0.81,36.9,8.4,2.69,47.08,11.66,-2.0
+STX,Seagate Technology Holdings PLC,Technology,Computer Hardware,602.21,0.2,31.6,51.0,138243997696,1145.0,274.27,37.7,Buy,2.23,13.8,31.9,40.06,77.38,259.35,212.3
+SRE,DBA Sempra,Utilities,Utilities - Diversified,79.16,-0.23,17.1,331.0,51776835584,101.04,75.97,12.7,Buy,0.57,13.6,22.5,1.55,84.83,8.73,1036.3
+NOW,"ServiceNow,",Technology,Software - Application,79.62,-0.79,57.3,0.0,82641543168,159.5,74.24,6.3,Buy,1.02,15.4,9.4,6.31,64.26,11.85,-44.2
+SHW,Sherwin-Williams Company (The),Basic Materials,Specialty Chemicals,346.31,-0.15,31.9,92.0,83664363520,377.77,289.86,64.2,Buy,1.01,24.9,10.7,20.91,372.16,63.7,0.9
+SPG,"Simon Property Group,",Real Estate,REIT - Retail,224.58,0.43,16.2,411.0,85011202048,238.5,177.88,77.0,Buy,1.27,7.2,63.1,17.9,540.11,125.2,-17.1
+SWKS,"Skyworks Solutions,",Technology,Semiconductors,78.96,0.66,69.3,0.0,18544121856,93.24,51.93,65.4,Hold,1.48,4.0,4.3,2.06,46.38,3.0,-84.1
+SJM,The J.M. Smucker Company,Consumer Defensive,Packaged Foods,131.44,1.16,59.7,345.0,14057686016,138.68,88.25,85.6,Buy,0.25,9.1,2.6,2.38,117.18,3.96,2.7
+SNA,Snap-Onorporated,Industrials,Tools & Accessories,353.85,0.44,18.2,286.0,18252019712,423.02,328.86,26.5,N/A,0.74,5.3,19.2,2.99,21.38,17.32,-7.6
+SOLV,Solventumoration,Healthcare,Medical Instruments & Supplies,90.12,-0.12,101.3,0.0,15316515840,94.16,62.38,87.3,Buy,0.66,8.2,1.9,3.19,110.18,3.19,-7.0
+SO,Southern Company (The),Utilities,Utilities - Regulated Electric,94.86,0.51,21.9,322.0,110440751104,99.58,81.69,73.6,Hold,0.28,31.2,16.0,2.63,168.49,11.9,14.3
+LUV,Southwest Airlines Company,Industrials,Airlines,43.17,-1.09,21.1,165.0,21138581504,55.11,35.73,38.4,Buy,1.17,31.5,3.3,2.88,93.75,13.94,450.0
+SWK,"Stanley Black & Decker,",Industrials,Tools & Accessories,102.23,0.06,18.3,329.0,15201215488,122.68,65.76,64.1,Hold,1.12,15.2,5.5,1.72,58.25,9.44,438.8
+SBUX,Starbucksoration,Consumer Cyclical,Restaurants,107.81,1.08,48.8,236.0,122919878656,112.12,83.02,85.2,Buy,0.98,37.9,6.7,,,,405.3
+STT,State Streetoration,Financial Services,Asset Management,158.74,-0.05,13.0,232.0,43188310016,195.93,116.15,53.4,Buy,1.37,15.5,23.8,1.76,,13.08,32.7
+STLD,"Steel Dynamics,",Basic Materials,Steel,224.1,0.6,16.6,95.0,31870584832,288.74,162.16,48.9,Buy,1.48,22.2,8.8,3.24,45.12,20.81,92.0
+STE,STERIS plc (Ireland),Healthcare,Medical Devices,252.3,-0.04,30.0,109.0,24500103168,269.44,195.14,76.9,Buy,0.8,6.2,13.4,3.38,28.19,11.61,12.9
+SYK,Strykeroration,Healthcare,Medical Devices,301.06,0.7,32.9,123.0,114612740096,389.33,267.0,27.8,Buy,0.72,26.3,13.8,4.89,65.79,16.02,-11.7
+SMCI,"Super Micro Computer,",Technology,Computer Hardware,26.57,-4.03,5.6,0.0,17512376320,51.4,19.48,22.2,Hold,2.27,54.0,6.8,1.48,57.12,32.37,581.3
+SYF,Synchrony Financial,Financial Services,Credit Services,63.94,-0.27,6.7,212.0,19911227392,88.77,58.81,17.1,Buy,1.41,9.8,34.1,1.34,,19.83,-6.3
+SNPS,"Synopsys,",Technology,Software - Infrastructure,419.23,-1.53,102.0,0.0,79773810688,539.48,362.55,32.0,Buy,1.2,9.8,8.1,2.61,35.36,2.68,-64.9
+SYY,Sysco Holdingsoration,Consumer Defensive,Food Distribution,79.29,0.9,21.1,280.0,39032147968,91.85,68.19,46.9,Buy,0.65,85.1,2.1,9.65,382.58,58.74,10.1
+TMUS,"T-Mobile US,",Communication Services,Telecom Services,172.52,-0.21,16.6,271.0,182745710592,224.75,143.75,35.5,Buy,0.35,93.8,12.0,3.26,211.32,19.35,33.6
+TROW,"T. Rowe Price Group,",Financial Services,Asset Management,95.31,0.2,9.6,547.0,20332093440,122.0,85.22,27.4,Hold,1.42,7.7,28.4,1.79,6.67,18.2,-2.8
+TTWO,"Take-Two Interactive Software, ",Communication Services,Electronic Gaming & Multimedia,210.98,-0.13,20.2,0.0,39498301440,265.94,183.86,33.0,Buy,0.82,6.4,-3.8,10.75,79.25,-6.77,-15.6
+TPR,"Tapestry,",Consumer Cyclical,Luxury Goods,131.33,1.12,16.9,142.0,25808510976,164.8,109.13,39.9,Buy,1.41,8.2,19.7,75.52,1236.63,433.81,37.5
+TRGP,"Targa Resources,",Energy,Oil & Gas Midstream,317.23,0.22,28.1,158.0,68034547712,318.61,173.57,99.0,Buy,0.77,18.2,13.5,17.83,501.05,73.42,38.2
+TGT,Targetoration,Consumer Defensive,Discount Stores,161.61,2.32,14.7,294.0,73167659008,180.86,97.06,77.0,Hold,0.88,109.5,4.5,3.98,104.36,29.02,75.5
+TEL,TE Connectivity plc,Technology,Electronic Components,221.58,0.55,20.0,142.0,63525900288,252.56,190.27,50.3,Buy,1.14,19.9,16.4,4.69,45.81,24.61,39.1
+TDY,Teledyne Technologiesorpora,Technology,Scientific & Technical Instruments,666.56,-0.1,30.5,0.0,30686033920,697.67,510.7,83.4,Buy,0.87,6.5,15.8,2.77,18.21,9.47,25.2
+TFX,Teleflexorporated,Healthcare,Medical Instruments & Supplies,165.18,0.36,81.4,83.0,6551246848,170.8,100.18,92.0,Buy,0.75,2.3,13.5,1.91,49.19,2.4,0.1
+TER,"Teradyne,",Technology,Semiconductor Equipment & Materials,222.02,0.76,25.5,24.0,34662817792,487.91,190.91,10.5,Buy,1.78,5.0,27.5,9.4,3.67,42.72,189.3
+TSLA,"Tesla,",Consumer Cyclical,Auto Manufacturers,382.06,-2.91,419.8,0.0,1510190743552,469.4,297.38,49.2,Buy,1.71,103.6,3.1,16.91,18.3,3.84,-43.6
+TXN,Texas Instrumentsorporated,Technology,Semiconductors,292.55,-0.39,37.9,207.0,267323490304,334.03,173.44,74.2,Buy,1.39,20.8,34.3,13.94,70.65,39.72,77.0
+TXT,Textron,Industrials,Aerospace & Defense,82.47,0.07,14.8,10.0,13970416640,101.57,71.87,35.7,Buy,0.88,15.4,6.3,1.72,51.86,12.48,19.1
+TMO,Thermo Fisher Scientific,Healthcare,Diagnostics & Research,727.42,-0.12,38.4,26.0,269522501632,729.68,435.27,99.2,Buy,0.84,47.4,14.9,4.92,75.36,13.38,8.7
+TJX,"TJX Companies, (The)",Consumer Cyclical,Apparel Retail,140.66,0.78,25.6,138.0,153906741248,170.0,122.78,37.9,Buy,0.59,63.2,9.8,14.34,125.01,61.4,8.6
+TSCO,Tractor Supply Company,Consumer Cyclical,Specialty Retail,37.06,1.46,19.9,263.0,19220932608,56.28,28.36,31.2,Buy,0.43,15.9,6.1,7.24,252.59,37.35,-12.1
+TT,Trane Technologies plc,Industrials,Building Products & Equipment,394.06,-0.82,27.4,106.0,86257901568,505.87,348.06,29.1,Buy,1.18,23.2,13.6,9.48,46.18,36.94,25.4
+TDG,Transdigm Grouporporated,Industrials,Aerospace & Defense,1306.02,0.6,36.8,0.0,71295328256,1463.03,1071.25,59.9,Buy,0.93,10.6,20.0,,,,33.6
+TRV,"The Travelers Companies,",Financial Services,Insurance - Property & Casualty,387.1,0.29,10.2,130.0,79334219776,418.0,268.0,79.4,Hold,0.39,48.9,17.0,2.74,33.84,27.5,9.7
+TRMB,Trimble,Technology,Scientific & Technical Instruments,57.47,-1.41,14.3,0.0,13174595584,81.95,47.92,28.1,Buy,1.36,3.8,-4.1,2.65,30.82,-2.92,-45.7
+TFC,Truist Financialoration,Financial Services,Banks - Regional,42.85,0.0,11.0,485.0,51355230208,56.2,39.75,18.8,Hold,0.87,18.3,28.4,0.92,,8.16,-46.2
+TYL,"Tyler Technologies,",Technology,Software - Application,410.43,0.29,51.2,0.0,16318500864,464.38,270.71,72.1,Buy,0.7,2.5,13.5,5.86,52.16,10.49,20.7
+TSN,"Tyson Foods,",Consumer Defensive,Farm Products,64.27,0.93,50.2,327.0,22190471168,69.48,49.96,73.3,Buy,0.34,56.4,0.8,1.27,49.12,2.63,5.2
+USB,U.S. Bancorp,Financial Services,Banks - Regional,53.53,-0.05,10.4,403.0,83418710016,66.08,50.09,21.5,Buy,1.02,27.9,30.0,1.4,,12.84,10.2
+UBER,"Uber Technologies,",Technology,Software - Application,60.67,-1.61,35.7,0.0,123892162560,88.24,56.13,14.2,Buy,1.29,56.5,6.1,4.47,61.24,12.33,-92.0
+UDR,"UDR,",Real Estate,REIT - Residential,38.74,0.08,18.3,450.0,14062185472,42.0,33.1,63.4,Buy,0.68,1.8,39.9,4.03,151.14,18.46,462.6
+ULTA,"Ulta Beauty,",Consumer Cyclical,Specialty Retail,604.04,-1.37,22.0,0.0,25361528832,714.97,443.6,59.1,Buy,0.83,13.2,9.3,9.78,116.99,47.67,14.8
+UNP,Union Pacificoration,Industrials,Railroads,292.8,0.93,22.8,196.0,173996523520,315.99,219.98,75.8,Buy,0.84,26.4,28.9,7.9,141.3,38.75,15.9
+UAL,"United Airlines Holdings,",Industrials,Airlines,107.95,-0.31,9.9,0.0,35073970176,138.77,84.64,43.1,Buy,1.35,65.6,5.5,1.98,193.16,22.31,8.3
+UPS,"United Parcel Service,",Industrials,Integrated Freight & Logistics,115.22,0.08,22.2,570.0,98106302464,122.41,91.56,76.7,Buy,0.92,91.4,4.8,6.54,203.12,28.64,-11.6
+URI,"United Rentals,",Industrials,Rental & Leasing Services,1137.95,-0.12,25.1,69.0,70457974784,1202.12,701.59,87.2,Buy,1.82,17.5,16.3,7.28,163.66,30.56,35.4
+UNH,UnitedHealth Grouporporated,Healthcare,Healthcare Plans,354.6,1.21,20.2,265.0,317698244608,461.62,255.97,48.0,Buy,0.56,450.1,3.5,3.24,70.43,15.77,76.1
+UHS,"Universal Health Services,",Healthcare,Medical Care Facilities,200.47,1.22,8.3,40.0,11557519360,243.86,140.08,58.2,N/A,1.08,18.4,8.0,1.52,79.78,19.74,-10.9
+VLO,Valero Energyoration,Energy,Oil & Gas Refining & Marketing,363.81,-0.47,8.3,131.0,101460934656,461.52,160.97,67.5,Buy,0.61,146.5,8.8,3.63,35.39,46.87,576.8
+VTR,"Ventas,",Real Estate,REIT - Healthcare Facilities,92.89,-0.26,178.6,223.0,49122091008,101.6,73.82,68.6,Buy,0.75,6.7,3.9,3.11,77.46,1.86,-9.1
+VLTO,Veralto,Industrials,Pollution & Treatment Controls,118.25,0.51,29.4,51.0,28750305280,122.0,80.03,91.1,Buy,0.57,5.8,17.3,8.91,96.69,32.96,8.4
+V,Visa,Financial Services,Credit Services,448.06,0.15,36.0,70.0,835317858304,448.63,293.89,99.6,Buy,0.77,45.9,51.2,23.38,63.57,63.51,21.9
+VST,Vistra,Utilities,Utilities - Independent Power Producers,147.12,-1.09,19.9,62.0,49930051584,182.56,110.89,50.5,Buy,1.4,20.6,13.1,12.86,336.81,46.33,84.6
+VFC,V.F.oration,Consumer Cyclical,Apparel Manufacturing,17.82,-0.03,19.4,202.0,7016616960,22.41,12.46,53.9,Buy,1.45,9.4,3.9,3.45,245.95,21.06,47.9
+VICI,VICI Properties,Real Estate,REIT - Diversified,24.21,0.48,11.3,764.0,26651885568,30.485,22.425,22.1,Buy,0.64,4.2,56.5,0.92,60.55,8.28,-56.3
+VRSN,"VeriSign,",Technology,Software - Infrastructure,342.69,0.09,36.3,95.0,30739294208,343.88,208.86,99.1,Buy,0.65,1.7,49.1,,,,3.5
+VRSK,"Verisk Analytics,",Industrials,Consulting Services,215.18,-0.13,32.6,93.0,27604029440,226.39,155.94,84.1,Buy,0.65,3.2,27.7,,,,5.4
+VZ,Verizon Communications,Communication Services,Telecom Services,51.56,0.54,13.1,552.0,213714141184,51.68,38.68,99.1,Buy,0.24,139.4,11.8,2.02,182.02,15.79,6.8
+VRTX,Vertex Pharmaceuticalsorpor,Healthcare,Biotechnology,524.27,-0.22,34.1,0.0,132922204160,571.75,412.27,70.2,Buy,0.31,13.0,30.7,6.36,30.99,20.8,-39.0
+VTRS,Viatris,Healthcare,Drug Manufacturers - Specialty & Generic,19.43,-0.79,6.8,245.0,22269882368,21.2,12.19,80.3,Buy,0.84,14.7,-4.1,1.63,99.22,-4.21,-0.3
+VICI,VICI Properties,Real Estate,REIT - Diversified,24.21,0.48,11.3,764.0,26651885568,30.485,22.425,22.1,Buy,0.64,4.2,56.5,0.92,60.55,8.28,-56.3
+VMC,Vulcan Materials Company (Holdi,Basic Materials,Building Materials,287.87,0.57,34.1,73.0,36946509824,331.09,237.03,54.1,Buy,0.97,8.0,13.8,4.39,63.13,12.88,-0.7
+WRB,W.R. Berkleyoration,Financial Services,Insurance - Property & Casualty,75.14,0.38,15.9,53.0,27917441024,79.78,62.87,72.6,Hold,0.2,14.9,12.5,3.04,32.22,19.26,-10.9
+GWW,"W.W. Grainger,",Industrials,Industrial Distribution,1426.76,-0.45,31.4,70.0,66792321024,1521.41,996.28,82.0,Hold,0.93,19.4,11.2,15.41,64.75,52.33,102.9
+WAB,Westinghouse Air Brake Technolo,Industrials,Railroads,290.57,-0.09,36.1,43.0,48758341632,307.96,213.11,81.7,Buy,0.91,12.2,11.2,4.31,59.61,12.24,33.7
 WBA,WBA,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-WMT,Walmart,Consumer Defensive,Discount Stores,124.71,1.1,47.4,79.0,987512373248,135.16,102.15,68.3,Buy,0.51,745.2,2.8,9.86,77.31,20.55,-19.5
-DIS,Walt Disney Company (The),Communication Services,Entertainment,136.27,0.99,24.2,147.0,232753217536,136.64,92.19,99.2,Buy,1.35,102.3,9.7,2.12,40.34,9.13,107.3
+WMT,Walmart,Consumer Defensive,Discount Stores,124.47,-0.19,45.1,79.0,985611960320,135.16,102.15,67.6,Buy,0.51,745.2,2.8,10.06,77.31,20.55,-19.5
+DIS,Walt Disney Company (The),Communication Services,Entertainment,135.47,-0.59,24.1,147.0,231378239488,136.64,92.19,97.4,Buy,1.35,102.3,9.7,2.11,40.34,9.13,107.3
 WBD,"Warner Bros. Discovery, - ",Communication Services,Entertainment,30.95,0.0,,0.0,77595885568,30.99,17.995,99.7,Hold,1.54,36.1,-8.8,2.36,94.2,-8.79,-90.6
-WM,"Waste Management,",Industrials,Waste Management,241.52,1.1,31.7,157.0,96036782080,249.92,200.58,83.0,Buy,0.37,26.1,11.8,9.74,237.25,31.68,37.6
-WAT,Watersoration,Healthcare,Diagnostics & Research,486.12,0.86,203.4,0.0,47778611200,492.17,282.77,97.1,Buy,1.13,5.6,1.8,3.12,36.07,1.12,-67.0
-WEC,"WEC Energy Group,",Utilities,Utilities - Regulated Electric,117.86,1.05,21.4,346.0,38775033856,121.5,99.8,83.2,Buy,0.41,10.3,17.5,2.66,154.39,12.49,42.2
-WFC,Wells Fargo & Company,Financial Services,Banks - Diversified,79.84,0.54,11.2,251.0,239667724288,97.76,72.52,29.0,Buy,0.92,83.1,27.6,1.51,,12.91,12.7
-WELL,Welltower,Real Estate,REIT - Healthcare Facilities,266.81,1.52,113.1,127.0,195734437888,266.83,181.47,100.0,Buy,0.77,13.8,12.1,4.02,42.49,3.92,30.3
-WST,"West Pharmaceutical Services, I",Healthcare,Medical Instruments & Supplies,383.56,1.25,42.8,27.0,26719188992,438.27,223.83,74.5,Buy,1.16,3.4,18.8,9.02,10.57,21.23,57.3
-WDC,Western Digitaloration,Technology,Computer Hardware,359.77,-0.79,12.7,19.0,134670278656,799.87,171.26,30.0,Buy,2.37,14.5,69.2,14.39,9.86,129.6,50.9
+WM,"Waste Management,",Industrials,Waste Management,243.25,0.72,31.9,157.0,96726679552,249.92,200.58,86.5,Buy,0.37,26.1,11.8,9.81,237.25,31.68,37.6
+WAT,Watersoration,Healthcare,Diagnostics & Research,486.06,-0.01,203.4,0.0,47772712960,492.17,282.77,97.1,Buy,1.13,5.6,1.8,3.12,36.07,1.12,-67.0
+WEC,"WEC Energy Group,",Utilities,Utilities - Regulated Electric,118.47,0.52,21.5,346.0,38975721472,121.5,99.8,86.0,Buy,0.41,10.3,17.5,2.67,154.39,12.49,42.2
+WFC,Wells Fargo & Company,Financial Services,Banks - Diversified,79.66,-0.23,11.2,251.0,239127412736,97.76,72.52,28.3,Buy,0.92,83.1,27.6,1.51,,12.91,12.7
+WELL,Welltower,Real Estate,REIT - Healthcare Facilities,267.1,0.11,113.2,127.0,195947200512,267.615,181.47,99.4,Buy,0.77,13.8,12.1,4.02,42.49,3.92,30.3
+WST,"West Pharmaceutical Services, I",Healthcare,Medical Instruments & Supplies,384.11,0.14,44.8,27.0,26757328896,438.27,223.83,74.7,Buy,1.16,3.4,18.8,9.03,10.57,21.23,57.3
+WDC,Western Digitaloration,Technology,Computer Hardware,356.47,-0.92,12.5,19.0,133435015168,799.87,171.26,29.5,Buy,2.37,14.5,69.2,14.26,9.86,129.6,50.9
 WRK,WRK,Other,,0.0,0.0,,0.0,0,,,,N/A,,,0.0,,,,0.0
-WY,Weyerhaeuser Company,Real Estate,REIT - Specialty,19.36,0.78,30.7,434.0,13945860096,27.75,18.26,11.6,Buy,0.93,7.0,6.5,1.49,57.31,4.81,-27.3
-WHR,Whirlpooloration,Consumer Cyclical,"Furnishings, Fixtures & Appliances",21.15,-1.12,53.1,0.0,1390331392,94.82,19.38,2.3,Hold,1.19,14.6,-0.8,0.37,207.73,-3.81,-8.8
-WMB,"Williams Companies, (The)",Energy,Oil & Gas Midstream,74.81,1.33,29.5,281.0,93527646208,80.08,58.49,75.6,Buy,0.66,12.7,24.7,5.96,157.88,18.31,5.9
-WTW,Willis Towers Watson Public Lim,Financial Services,Insurance Brokers,355.69,1.6,21.8,108.0,32800391168,361.84,240.61,94.9,Buy,0.4,10.3,15.2,4.23,90.54,20.18,4.4
-WYNN,"Wynn Resorts, Limited",Consumer Cyclical,Resorts & Casinos,80.87,2.51,22.8,124.0,8293348864,125.81,70.79,18.3,Buy,0.88,7.3,5.2,,,,-80.0
-XEL,Xcel Energy,Utilities,Utilities - Regulated Electric,80.22,1.03,18.7,295.0,51491168256,84.23,68.72,74.1,Buy,0.34,14.9,17.9,2.0,167.65,11.44,72.7
-XYL,Xylem,Industrials,Specialty Industrial Machinery,98.51,1.19,21.8,175.0,22591750144,146.55,87.4,18.8,Buy,0.97,9.1,11.9,2.21,28.79,9.76,34.4
-YUM,"Yum! Brands,",Consumer Cyclical,Restaurants,167.88,1.3,13.5,179.0,45035266048,171.65,134.26,89.9,Buy,0.5,8.8,39.1,,,,319.9
-ZBRA,Zebra Technologiesoration,Technology,Communication Equipment,325.92,0.38,26.3,0.0,15346744320,392.78,199.05,65.5,Buy,1.64,6.1,9.8,4.31,77.8,16.46,74.1
-ZBH,"Zimmer Biomet Holdings,",Healthcare,Medical Devices,106.63,0.57,27.4,90.0,20180142080,112.55,79.12,82.3,Buy,0.41,8.6,9.0,1.59,60.17,6.03,-13.8
-ZTS,Zoetis,Healthcare,Drug Manufacturers - Specialty & Generic,84.35,1.74,14.3,261.0,34272768000,132.49,68.77,24.5,Hold,0.66,9.5,26.4,10.41,280.26,57.63,-11.8
+WY,Weyerhaeuser Company,Real Estate,REIT - Specialty,19.39,0.16,30.8,434.0,13967542272,27.75,18.26,11.9,Buy,0.93,7.0,6.5,1.49,57.31,4.81,-27.3
+WHR,Whirlpooloration,Consumer Cyclical,"Furnishings, Fixtures & Appliances",21.27,0.59,53.4,0.0,1398548480,94.82,19.38,2.5,Hold,1.19,14.6,-0.8,0.38,207.73,-3.81,-8.8
+WMB,"Williams Companies, (The)",Energy,Oil & Gas Midstream,74.55,-0.35,29.4,281.0,93202595840,80.08,58.49,74.4,Buy,0.66,12.7,24.7,5.94,157.88,18.31,5.9
+WTW,Willis Towers Watson Public Lim,Financial Services,Insurance Brokers,357.88,0.62,22.0,108.0,33002346496,361.84,240.61,96.7,Buy,0.4,10.3,15.2,4.26,90.54,20.18,4.4
+WYNN,"Wynn Resorts, Limited",Consumer Cyclical,Resorts & Casinos,80.17,-0.87,22.6,124.0,8221562368,123.96,70.79,17.6,Buy,0.88,7.3,5.2,,,,-80.0
+XEL,Xcel Energy,Utilities,Utilities - Regulated Electric,80.04,0.52,18.7,295.0,51375628288,84.23,68.72,73.0,Buy,0.34,14.9,17.9,1.99,167.65,11.44,72.7
+XYL,Xylem,Industrials,Specialty Industrial Machinery,98.71,0.2,21.9,175.0,22637617152,146.55,87.4,19.1,Buy,0.97,9.1,11.9,2.21,28.79,9.76,34.4
+YUM,"Yum! Brands,",Consumer Cyclical,Restaurants,167.81,-0.04,13.5,179.0,45016485888,171.65,134.26,89.7,Buy,0.5,8.8,39.1,,,,319.9
+ZBRA,Zebra Technologiesoration,Technology,Communication Equipment,329.82,1.2,26.7,0.0,15530620928,392.78,199.05,67.5,Buy,1.64,6.1,9.8,4.36,77.8,16.46,74.1
+ZBH,"Zimmer Biomet Holdings,",Healthcare,Medical Devices,106.69,0.06,27.4,90.0,20191498240,112.55,79.12,82.5,Buy,0.41,8.6,9.0,1.6,60.17,6.03,-13.8
+ZTS,Zoetis,Healthcare,Drug Manufacturers - Specialty & Generic,84.66,0.37,14.4,261.0,34398728192,132.49,68.77,24.9,Hold,0.66,9.5,26.4,10.44,280.26,57.63,-11.8
